@@ -1,0 +1,240 @@
+{
+  "date": "2026-11-29",
+  "final": false,
+  "updated": "09:05",
+  "headline": "قمة أرسنال ومانشستر سيتي في الدوري الإنكليزي، وجويا يستقبل الصفاء في قمة ثنائي صدارة بطولة فانتازيا",
+  "groups": [
+    {
+      "scope": "محلية",
+      "competition": "بطولة فانتازيا لكرة القدم – المرحلة الثامنة",
+      "matches": [
+        {
+          "time": "14:15",
+          "home": "الرياضي العباسية",
+          "away": "شباب الساحل",
+          "status": "upcoming",
+          "venue": "ملعب عباس ناصر",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "14:15",
+          "home": "النجمة",
+          "away": "الحكمة",
+          "status": "upcoming",
+          "venue": "ملعب مدينة كميل شمعون الرياضية",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "20:00",
+          "home": "جويا",
+          "away": "الصفاء",
+          "status": "upcoming",
+          "venue": "ملعب محمد سعيد سعد – جويا",
+          "channel": "",
+          "note": "قمة ثنائي الصدارة (16 نقطة لكل منهما)"
+        },
+        {
+          "time": "21:00",
+          "home": "الأنصار",
+          "away": "طرابلس",
+          "status": "upcoming",
+          "venue": "ملعب جونيه",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإنكليزي الممتاز – المرحلة 12",
+      "matches": [
+        {
+          "time": "14:00",
+          "home": "إيفرتون",
+          "away": "ليفربول",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 1",
+          "note": "دربي ميرسيسايد"
+        },
+        {
+          "time": "16:05",
+          "home": "سندرلاند",
+          "away": "توتنهام",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 1",
+          "note": ""
+        },
+        {
+          "time": "16:05",
+          "home": "برايتون",
+          "away": "نيوكاسل يونايتد",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 5",
+          "note": ""
+        },
+        {
+          "time": "18:30",
+          "home": "أرسنال",
+          "away": "مانشستر سيتي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 1",
+          "note": "المتصدر أمام الثالث"
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإسباني – المرحلة 14",
+      "matches": [
+        {
+          "time": "17:15",
+          "home": "ديبورتيفو لا كورونيا",
+          "away": "برشلونة",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 2",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "ريال سوسيداد",
+          "away": "إشبيلية",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 6",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإيطالي – المرحلة 13",
+      "matches": [
+        {
+          "time": "16:00",
+          "home": "ساسوولو",
+          "away": "نابولي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "19:00",
+          "home": "روما",
+          "away": "مونزا",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "21:45",
+          "home": "كومو",
+          "away": "يوفنتوس",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الألماني – المرحلة 11",
+      "matches": [
+        {
+          "time": "20:30",
+          "home": "بوروسيا دورتموند",
+          "away": "باير ليفركوزن",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الفرنسي – المرحلة 12",
+      "matches": [
+        {
+          "time": "16:00",
+          "home": "أوكسير",
+          "away": "مرسيليا",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 9",
+          "note": ""
+        },
+        {
+          "time": "21:45",
+          "home": "ليون",
+          "away": "موناكو",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 4",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "كأس الكونفدرالية الأفريقية – دور المجموعات",
+      "matches": [
+        {
+          "time": "18:00",
+          "home": "الأهلي المصري",
+          "away": "بريميرو دي أغوستو",
+          "status": "upcoming",
+          "venue": "استاد القاهرة الدولي",
+          "channel": "beIN Sports 3",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "دوري أبطال أفريقيا – دور المجموعات",
+      "matches": [
+        {
+          "time": "21:00",
+          "home": "الهلال السوداني",
+          "away": "حوريا",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 5",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "AS Goal – أهم مباريات الأحد",
+      "url": "https://as-goal.net/koora-news/european-football/most-important-matches-today-sunday-november-29-2026/"
+    },
+    {
+      "name": "الوطن اليوم – مواعيد مباريات الأحد والقنوات",
+      "url": "https://elwatanelyoum.com/2026/11/matches-today-sunday-29-november-2026/"
+    },
+    {
+      "name": "Sky Sports – مباريات 29 تشرين الثاني",
+      "url": "https://www.skysports.com/football-scores-fixtures/2026-11-29"
+    },
+    {
+      "name": "365Scores – النجمة والحكمة",
+      "url": "https://www.365scores.com/ar/football/match/premier-league-566/al-hikma-nejmeh-sc-8291-27420-566"
+    },
+    {
+      "name": "365Scores – ترتيب الدوري اللبناني",
+      "url": "https://www.365scores.com/ar/football/league/premier-league-566/standings"
+    }
+  ]
+}
