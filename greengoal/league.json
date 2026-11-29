@@ -1,7 +1,7 @@
 {
   "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى",
   "season": "2026-2027",
-  "updated": "2026-11-28 16:24",
+  "updated": "2026-11-29 08:30",
   "standings": [
     {
       "team": "جويا",
@@ -74,6 +74,16 @@
       "pts": 8
     },
     {
+      "team": "المبرة",
+      "p": 8,
+      "w": 2,
+      "d": 1,
+      "l": 5,
+      "gf": 4,
+      "ga": 10,
+      "pts": 7
+    },
+    {
       "team": "الحكمة",
       "p": 7,
       "w": 1,
@@ -95,22 +105,12 @@
     },
     {
       "team": "الإخاء الأهلي عاليه",
-      "p": 7,
+      "p": 8,
       "w": 1,
       "d": 1,
-      "l": 5,
+      "l": 6,
       "gf": 4,
-      "ga": 12,
-      "pts": 4
-    },
-    {
-      "team": "المبرة",
-      "p": 7,
-      "w": 1,
-      "d": 1,
-      "l": 5,
-      "gf": 2,
-      "ga": 10,
+      "ga": 14,
       "pts": 4
     },
     {
@@ -219,8 +219,10 @@
         "time": "14:15",
         "home": "المبرة",
         "away": "الإخاء الأهلي عاليه",
-        "status": "unknown",
-        "venue": "ملعب الإمام الصدر – أنصار"
+        "status": "finished",
+        "venue": "ملعب الإمام الصدر – أنصار",
+        "home_score": 2,
+        "away_score": 0
       },
       {
         "date": "2026-11-29",
@@ -240,23 +242,31 @@
       },
       {
         "date": "2026-11-29",
-        "time": "21:00",
-        "home": "الأنصار",
-        "away": "طرابلس",
-        "status": "upcoming",
-        "venue": "ملعب جونيه"
-      },
-      {
-        "date": "2026-11-29",
         "time": "20:00",
         "home": "جويا",
         "away": "الصفاء",
         "status": "upcoming",
         "venue": "ملعب محمد سعيد سعد – جويا"
+      },
+      {
+        "date": "2026-11-29",
+        "time": "21:00",
+        "home": "الأنصار",
+        "away": "طرابلس",
+        "status": "upcoming",
+        "venue": "ملعب جونيه"
       }
     ]
   },
   "sources": [
+    {
+      "name": "اللواء",
+      "url": "https://aliwaa.com.lb/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D9%85%D8%A8%D8%B1%D8%A9-%D9%8A%D8%AD%D9%82%D9%82-%D9%81%D9%88%D8%B2%D9%87-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A8%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D8%B9%D9%84%D9%89-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%A7%D9%84%D8%A7%D8%AE%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D9%87%D9%84%D9%8A"
+    },
+    {
+      "name": "FlashScore",
+      "url": "https://www.flashscore.com/match/football/al-akhaa-al-ahli-aley-h6OKhG2C/al-ghazieh-6ZIScJd4/"
+    },
     {
       "name": "winwin",
       "url": "https://www.winwin.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2/%D8%A7%D9%84%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8"
