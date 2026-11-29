@@ -1,8 +1,8 @@
 {
   "date": "2026-11-29",
   "final": false,
-  "updated": "09:05",
-  "headline": "قمة أرسنال ومانشستر سيتي في الدوري الإنكليزي، وجويا يستقبل الصفاء في قمة ثنائي صدارة بطولة فانتازيا",
+  "updated": "18:55",
+  "headline": "النجمة يتعثّر أمام الحكمة 1-1 قبل قمة جويا والصفاء الليلة، وليفربول يكتفي بالتعادل في دربي ميرسيسايد",
   "groups": [
     {
       "scope": "محلية",
@@ -12,19 +12,23 @@
           "time": "14:15",
           "home": "الرياضي العباسية",
           "away": "شباب الساحل",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "ملعب عباس ناصر",
           "channel": "",
-          "note": ""
+          "note": "بابا سيسيه (31) للعباسية، ومحمد درويش (90+8) للساحل",
+          "home_score": 1,
+          "away_score": 1
         },
         {
           "time": "14:15",
           "home": "النجمة",
           "away": "الحكمة",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "ملعب مدينة كميل شمعون الرياضية",
           "channel": "",
-          "note": ""
+          "note": "علي الفضل للنجمة، وعيسى ندياي للحكمة",
+          "home_score": 1,
+          "away_score": 1
         },
         {
           "time": "20:00",
@@ -54,37 +58,45 @@
           "time": "14:00",
           "home": "إيفرتون",
           "away": "ليفربول",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 1",
-          "note": "دربي ميرسيسايد"
+          "note": "دربي ميرسيسايد: سوبوسلاي لليفربول، وهدف عكسي لفريمبونغ",
+          "home_score": 1,
+          "away_score": 1
         },
         {
           "time": "16:05",
           "home": "سندرلاند",
           "away": "توتنهام",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 1",
-          "note": ""
+          "note": "ثنائية لماديسون",
+          "home_score": 0,
+          "away_score": 2
         },
         {
           "time": "16:05",
           "home": "برايتون",
           "away": "نيوكاسل يونايتد",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 5",
-          "note": ""
+          "note": "ركلة جزاء لهارفي بارنز",
+          "home_score": 0,
+          "away_score": 1
         },
         {
           "time": "18:30",
           "home": "أرسنال",
           "away": "مانشستر سيتي",
-          "status": "upcoming",
+          "status": "live",
           "venue": "",
           "channel": "beIN Sports 1",
-          "note": "المتصدر أمام الثالث"
+          "note": "الشوط الأول",
+          "home_score": 0,
+          "away_score": 0
         }
       ]
     },
@@ -96,10 +108,12 @@
           "time": "17:15",
           "home": "ديبورتيفو لا كورونيا",
           "away": "برشلونة",
-          "status": "upcoming",
+          "status": "live",
           "venue": "",
           "channel": "beIN Sports 2",
-          "note": ""
+          "note": "الدقيقة 66 تقريباً: يامال وأولمو ورافينيا لبرشلونة، وأوباميانغ لديبورتيفو",
+          "home_score": 1,
+          "away_score": 3
         },
         {
           "time": "22:00",
@@ -120,10 +134,12 @@
           "time": "16:00",
           "home": "ساسوولو",
           "away": "نابولي",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 0,
+          "away_score": 0
         },
         {
           "time": "19:00",
@@ -168,10 +184,10 @@
           "time": "16:00",
           "home": "أوكسير",
           "away": "مرسيليا",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "beIN Sports 9",
-          "note": ""
+          "note": "انتهت المباراة، والنتيجة بانتظار التأكيد"
         },
         {
           "time": "21:45",
@@ -192,10 +208,12 @@
           "time": "18:00",
           "home": "الأهلي المصري",
           "away": "بريميرو دي أغوستو",
-          "status": "upcoming",
+          "status": "live",
           "venue": "استاد القاهرة الدولي",
           "channel": "beIN Sports 3",
-          "note": ""
+          "note": "قرابة نهاية الشوط الأول: محمود صلاح وأشرف بن شرقي",
+          "home_score": 2,
+          "away_score": 0
         }
       ]
     },
@@ -235,9 +253,37 @@
     {
       "name": "365Scores – ترتيب الدوري اللبناني",
       "url": "https://www.365scores.com/ar/football/league/premier-league-566/standings"
+    },
+    {
+      "name": "MTV – الحكمة يفرض التعادل على النجمة",
+      "url": "https://www.mtv.com.lb/news/1763096"
+    },
+    {
+      "name": "اللواء – الحكمة يعرقل النجمة والساحل يحرم العباسية",
+      "url": "https://aliwaa.com.lb/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D8%AD%D9%83%D9%85%D8%A9-%D9%8A%D8%B9%D8%B1%D9%82%D9%84-%D8%A7%D9%84%D9%86%D8%AC%D9%85%D8%A9-%D8%A8%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D9%88%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84-%D9%8A%D8%AD%D8%B1%D9%85-%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A%D8%A9-%D9%81%D9%88%D8%B2%D9%87-%D8%A7%D9%84%D8%A7%D9%88%D9%84"
+    },
+    {
+      "name": "AP – نتائج الدوري الإنكليزي",
+      "url": "https://www.click2houston.com/sports/2026/11/29/liverpool-draws-brighton-loses-and-bournemouth-keeps-on-winning-in-premier-league/"
+    },
+    {
+      "name": "Sky Sports – برايتون 0-1 نيوكاسل",
+      "url": "https://www.skysports.com/football/news/13613240/brighton-0-1-newcastle-harvey-barnes-penalty-inflicts-back-to-back-premier-league-defeats-on-seagulls"
+    },
+    {
+      "name": "Football Italia – ساسوولو 0-0 نابولي",
+      "url": "https://football-italia.net/serie-a-sassuolo-0-0-napoli-disappointing-draw/"
+    },
+    {
+      "name": "الجزيرة – مباشر ديبورتيفو وبرشلونة",
+      "url": "https://www.aljazeera.net/sport/liveblog/2026/11/29/%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%AF%D9%8A%D8%A8%D9%88%D8%B1%D8%AA%D9%8A%D9%81%D9%88-%D9%84%D8%A7%D9%83%D9%88%D8%B1%D9%88%D9%86%D9%8A%D8%A7-vs-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9"
+    },
+    {
+      "name": "يلا كورة – الأهلي وبريميرو دي أغوستو",
+      "url": "https://www.yallakora.com/african-confederation-cup/3051/match/114175/"
     }
   ],
   "post_url": "https://www.greengoal.net/2026/11/29-2026.html",
-  "title": "مباريات اليوم الأحد 29 تشرين الثاني 2026",
-  "phase": "fixtures"
+  "title": "مباريات اليوم الأحد 29 تشرين الثاني 2026: النتائج أولاً بأول",
+  "phase": "partial"
 }
