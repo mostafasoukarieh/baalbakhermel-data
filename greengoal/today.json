@@ -1,83 +1,48 @@
 {
-  "date": "2026-11-28",
-  "final": true,
-  "updated": "00:55",
-  "headline": "بالميراس بطل ليبرتادوريس للمرة الرابعة، وألافيس يصدم ريال مدريد 2-1 في البرنابيو، وبرنتفورد يكتسح مانشستر يونايتد برباعية",
+  "date": "2026-11-29",
+  "final": false,
+  "updated": "09:05",
+  "headline": "قمة أرسنال ومانشستر سيتي في الدوري الإنكليزي، وجويا يستقبل الصفاء في قمة ثنائي صدارة بطولة فانتازيا",
   "groups": [
-    {
-      "scope": "محلية",
-      "competition": "كأس آسيا للكرة الشاطئية – مباراة المركز الثالث",
-      "matches": [
-        {
-          "time": "12:00",
-          "home": "عُمان",
-          "away": "لبنان",
-          "status": "finished",
-          "venue": "ملعب بان نام خيم الشاطئي، فانغ نغا (تايلاند)",
-          "channel": "قناة كأس آسيا على يوتيوب",
-          "note": "عُمان تحرز البرونزية وتتأهل إلى كأس العالم، ولبنان رابع آسيا",
-          "home_score": 8,
-          "away_score": 6
-        }
-      ]
-    },
     {
       "scope": "محلية",
       "competition": "بطولة فانتازيا لكرة القدم – المرحلة الثامنة",
       "matches": [
         {
           "time": "14:15",
-          "home": "المبرة",
-          "away": "الإخاء الأهلي عاليه",
-          "status": "unknown",
-          "venue": "ملعب الإمام الصدر – أنصار",
+          "home": "الرياضي العباسية",
+          "away": "شباب الساحل",
+          "status": "upcoming",
+          "venue": "ملعب عباس ناصر",
           "channel": "",
-          "note": "انتهت المباراة، والنتيجة لم تتأكد من مصدرين بعد"
-        }
-      ]
-    },
-    {
-      "scope": "دولية",
-      "competition": "كأس ليبرتادوريس – النهائي",
-      "matches": [
-        {
-          "time": "22:00",
-          "home": "بالميراس",
-          "away": "إستوديانتس دي لا بلاتا",
-          "status": "finished",
-          "venue": "",
-          "channel": "",
-          "note": "بالميراس يحرز اللقب للمرة الرابعة في تاريخه",
-          "home_score": 1,
-          "away_score": 0
-        }
-      ]
-    },
-    {
-      "scope": "دولية",
-      "competition": "الدوري الإسباني – المرحلة 14",
-      "matches": [
-        {
-          "time": "19:30",
-          "home": "إلتشي",
-          "away": "أتلتيكو مدريد",
-          "status": "finished",
-          "venue": "",
-          "channel": "beIN Sports",
-          "note": "",
-          "home_score": 2,
-          "away_score": 3
+          "note": ""
         },
         {
-          "time": "22:00",
-          "home": "ريال مدريد",
-          "away": "ألافيس",
-          "status": "finished",
-          "venue": "",
-          "channel": "beIN Sports",
-          "note": "خسارة مفاجئة لريال مدريد على أرضه",
-          "home_score": 1,
-          "away_score": 2
+          "time": "14:15",
+          "home": "النجمة",
+          "away": "الحكمة",
+          "status": "upcoming",
+          "venue": "ملعب مدينة كميل شمعون الرياضية",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "20:00",
+          "home": "جويا",
+          "away": "الصفاء",
+          "status": "upcoming",
+          "venue": "ملعب محمد سعيد سعد – جويا",
+          "channel": "",
+          "note": "قمة ثنائي الصدارة (16 نقطة لكل منهما)"
+        },
+        {
+          "time": "21:00",
+          "home": "الأنصار",
+          "away": "طرابلس",
+          "status": "upcoming",
+          "venue": "ملعب جونيه",
+          "channel": "",
+          "note": ""
         }
       ]
     },
@@ -86,26 +51,64 @@
       "competition": "الدوري الإنكليزي الممتاز – المرحلة 12",
       "matches": [
         {
-          "time": "17:00",
-          "home": "مانشستر يونايتد",
-          "away": "برنتفورد",
-          "status": "finished",
+          "time": "14:00",
+          "home": "إيفرتون",
+          "away": "ليفربول",
+          "status": "upcoming",
           "venue": "",
-          "channel": "beIN Sports",
-          "note": "برنتفورد يكتسح يونايتد في أولد ترافورد",
-          "home_score": 0,
-          "away_score": 4
+          "channel": "beIN Sports 1",
+          "note": "دربي ميرسيسايد"
         },
         {
-          "time": "19:30",
-          "home": "إيبسويتش تاون",
-          "away": "أستون فيلا",
-          "status": "finished",
+          "time": "16:05",
+          "home": "سندرلاند",
+          "away": "توتنهام",
+          "status": "upcoming",
           "venue": "",
-          "channel": "beIN Sports",
-          "note": "",
-          "home_score": 2,
-          "away_score": 2
+          "channel": "beIN Sports 1",
+          "note": ""
+        },
+        {
+          "time": "16:05",
+          "home": "برايتون",
+          "away": "نيوكاسل يونايتد",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 5",
+          "note": ""
+        },
+        {
+          "time": "18:30",
+          "home": "أرسنال",
+          "away": "مانشستر سيتي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 1",
+          "note": "المتصدر أمام الثالث"
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإسباني – المرحلة 14",
+      "matches": [
+        {
+          "time": "17:15",
+          "home": "ديبورتيفو لا كورونيا",
+          "away": "برشلونة",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 2",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "ريال سوسيداد",
+          "away": "إشبيلية",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 6",
+          "note": ""
         }
       ]
     },
@@ -114,26 +117,31 @@
       "competition": "الدوري الإيطالي – المرحلة 13",
       "matches": [
         {
-          "time": "19:00",
-          "home": "تورينو",
-          "away": "لاتسيو",
-          "status": "finished",
+          "time": "16:00",
+          "home": "ساسوولو",
+          "away": "نابولي",
+          "status": "upcoming",
           "venue": "",
           "channel": "",
-          "note": "لاتسيو يواصل الصدارة",
-          "home_score": 1,
-          "away_score": 2
+          "note": ""
+        },
+        {
+          "time": "19:00",
+          "home": "روما",
+          "away": "مونزا",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
         },
         {
           "time": "21:45",
-          "home": "إنتر",
-          "away": "جنوى",
-          "status": "finished",
+          "home": "كومو",
+          "away": "يوفنتوس",
+          "status": "upcoming",
           "venue": "",
           "channel": "",
-          "note": "",
-          "home_score": 4,
-          "away_score": 0
+          "note": ""
         }
       ]
     },
@@ -142,26 +150,13 @@
       "competition": "الدوري الألماني – المرحلة 11",
       "matches": [
         {
-          "time": "16:30",
-          "home": "هامبورغ",
-          "away": "بايرن ميونيخ",
-          "status": "finished",
+          "time": "20:30",
+          "home": "بوروسيا دورتموند",
+          "away": "باير ليفركوزن",
+          "status": "upcoming",
           "venue": "",
           "channel": "",
-          "note": "",
-          "home_score": 0,
-          "away_score": 0
-        },
-        {
-          "time": "19:30",
-          "home": "شتوتغارت",
-          "away": "أينتراخت فرانكفورت",
-          "status": "finished",
-          "venue": "",
-          "channel": "",
-          "note": "",
-          "home_score": 2,
-          "away_score": 2
+          "note": ""
         }
       ]
     },
@@ -170,71 +165,37 @@
       "competition": "الدوري الفرنسي – المرحلة 12",
       "matches": [
         {
+          "time": "16:00",
+          "home": "أوكسير",
+          "away": "مرسيليا",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 9",
+          "note": ""
+        },
+        {
           "time": "21:45",
-          "home": "باريس سان جيرمان",
-          "away": "لوريان",
-          "status": "finished",
+          "home": "ليون",
+          "away": "موناكو",
+          "status": "upcoming",
           "venue": "",
-          "channel": "beIN Sports",
-          "note": "باريس يبتعد بفارق 6 نقاط في الصدارة",
-          "home_score": 2,
-          "away_score": 0
+          "channel": "beIN Sports 4",
+          "note": ""
         }
       ]
     },
     {
       "scope": "دولية",
-      "competition": "دوري روشن السعودي – المرحلة 13",
+      "competition": "كأس الكونفدرالية الأفريقية – دور المجموعات",
       "matches": [
         {
-          "time": "14:15",
-          "home": "الحزم",
-          "away": "النصر",
-          "status": "finished",
-          "venue": "",
-          "channel": "",
-          "note": "هدف سامو كوستا",
-          "home_score": 0,
-          "away_score": 1
-        },
-        {
-          "time": "16:20",
-          "home": "الاتفاق",
-          "away": "الهلال",
-          "status": "finished",
-          "venue": "",
-          "channel": "",
-          "note": "ثنائية واتكينز، والهلال يستعيد الصدارة",
-          "home_score": 1,
-          "away_score": 3
-        },
-        {
-          "time": "19:30",
-          "home": "الأهلي",
-          "away": "التعاون",
-          "status": "finished",
-          "venue": "",
-          "channel": "",
-          "note": "الأهلي يقلب تأخره، وإيفان توني يعزّز صدارة الهدافين",
-          "home_score": 3,
-          "away_score": 1
-        }
-      ]
-    },
-    {
-      "scope": "دولية",
-      "competition": "كأس آسيا للكرة الشاطئية – النهائي",
-      "matches": [
-        {
-          "time": "13:30",
-          "home": "إيران",
-          "away": "اليابان",
-          "status": "finished",
-          "venue": "ملعب بان نام خيم الشاطئي، فانغ نغا (تايلاند)",
-          "channel": "قناة كأس آسيا على يوتيوب",
-          "note": "إيران بطلة آسيا للمرة الخامسة",
-          "home_score": 3,
-          "away_score": 1
+          "time": "18:00",
+          "home": "الأهلي المصري",
+          "away": "بريميرو دي أغوستو",
+          "status": "upcoming",
+          "venue": "استاد القاهرة الدولي",
+          "channel": "beIN Sports 3",
+          "note": ""
         }
       ]
     },
@@ -243,122 +204,40 @@
       "competition": "دوري أبطال أفريقيا – دور المجموعات",
       "matches": [
         {
-          "time": "18:00",
-          "home": "الزمالك",
-          "away": "النادي الأفريقي",
-          "status": "finished",
+          "time": "21:00",
+          "home": "الهلال السوداني",
+          "away": "حوريا",
+          "status": "upcoming",
           "venue": "",
-          "channel": "",
-          "note": "هدف شيكو بانزا (د5)",
-          "home_score": 1,
-          "away_score": 0
+          "channel": "beIN Sports 5",
+          "note": ""
         }
       ]
     }
   ],
   "sources": [
     {
-      "name": "صحيفة عُمان – مباراة المركز الثالث والنهائي",
-      "url": "https://www.omandaily.om/article/1215816"
+      "name": "AS Goal – أهم مباريات الأحد",
+      "url": "https://as-goal.net/koora-news/european-football/most-important-matches-today-sunday-november-29-2026/"
     },
     {
-      "name": "Beach Soccer Worldwide – اليابان وإيران في النهائي",
-      "url": "https://beachsoccer.com/japan-and-iran-to-discuss-afc-beach-soccer-asian-cup-title"
+      "name": "الوطن اليوم – مواعيد مباريات الأحد والقنوات",
+      "url": "https://elwatanelyoum.com/2026/11/matches-today-sunday-29-november-2026/"
     },
     {
-      "name": "futbol24 – الدوري اللبناني",
-      "url": "https://www.futbol24.com/national/Lebanon/Premier-League/2026-2027"
+      "name": "Sky Sports – مباريات 29 تشرين الثاني",
+      "url": "https://www.skysports.com/football-scores-fixtures/2026-11-29"
     },
     {
-      "name": "winwin – الدوري اللبناني",
-      "url": "https://www.winwin.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2/%D8%A7%D9%84%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8"
+      "name": "365Scores – النجمة والحكمة",
+      "url": "https://www.365scores.com/ar/football/match/premier-league-566/al-hikma-nejmeh-sc-8291-27420-566"
     },
     {
-      "name": "الشرق للرياضة – مواعيد مباريات السبت",
-      "url": "https://sports.asharq.com/football/124360/%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D9%83%D8%A3%D8%B3-%D9%84%D9%8A%D8%A8%D8%B1%D8%AA%D8%A7%D8%AF%D9%88%D8%B1%D9%8A%D8%B3-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-28-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-2026/"
-    },
-    {
-      "name": "AS Goal – أهم مباريات السبت",
-      "url": "https://as-goal.net/koora-news/european-football/most-important-matches-today-saturday-november-28-2026/"
-    },
-    {
-      "name": "الاتحاد الآسيوي لكرة القدم – عُمان ولبنان",
-      "url": "https://www.the-afc.com/en/national/afc_beach_soccer_asian_cup.html/news/oman-beat-lebanon-to-finish-third-1"
-    },
-    {
-      "name": "اللواء – منتخب الكرة الشاطئية",
-      "url": "https://aliwaa.com.lb/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D9%84%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B4%D8%A7%D8%B7%D9%8A%D9%8A%D8%A9-%D8%A7%D8%AE%D9%81%D9%82-%D8%A8%D8%A7%D9%84%D8%AA%D8%A7%D9%87%D9%84-%D9%84%D9%83%D8%A7%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%84%D9%83%D9%86%D9%87-%D9%83%D8%B3%D8%A8-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%85-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D8%B1"
-    },
-    {
-      "name": "الاتحاد الآسيوي – نهائي إيران واليابان",
-      "url": "https://www.the-afc.com/en/national/afc_beach_soccer_asian_cup.html/news/ir-iran-fight-back-to-lift-fifth-title"
-    },
-    {
-      "name": "The National – النصر والهلال",
-      "url": "https://www.thenationalnews.com/sport/football/2026/11/28/cristiano-ronaldos-al-nassr-win-but-al-hilal-regain-top-spot/"
-    },
-    {
-      "name": "365Scores – هامبورغ وبايرن",
-      "url": "https://www.365scores.com/en-us/football/match/bundesliga-25/bayern-munich-hamburger-sv-331-334-25"
-    },
-    {
-      "name": "مصراوي – الزمالك والأفريقي",
-      "url": "https://www.masrawy.com/sports/sports_news/details/2026/11/28/3085914/"
-    },
-    {
-      "name": "Buenos Aires Herald – نهائي ليبرتادوريس",
-      "url": "https://buenosairesherald.com/sports/football/copa-libertadores/copa-libertadores-2026-palmeiras-beats-estudiantes-1-0-to-claim-its-fourth-title"
-    },
-    {
-      "name": "Mediotiempo – بالميراس وإستوديانتس",
-      "url": "https://www.mediotiempo.com/futbol/copa-libertadores/resumen-palmeiras-vs-estudiantes-final-copa-libertadores-2026"
-    },
-    {
-      "name": "ESPN – ريال مدريد وألافيس",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401882789"
-    },
-    {
-      "name": "VAVEL – ريال مدريد وألافيس",
-      "url": "https://www.vavel.com/en-us/soccer/2026/11/28/1281097-real-madrid-vs-alaves-live-score-laliga.html"
-    },
-    {
-      "name": "ESPN – إلتشي وأتلتيكو",
-      "url": "https://www.espn.com/soccer/report/_/gameId/401882793"
-    },
-    {
-      "name": "NBC Sports – مانشستر يونايتد وبرنتفورد",
-      "url": "https://www.nbcsports.com/soccer/live/manchester-united-vs-brentford-live-updates-score-goals-highlights-stats-2026-november-28"
-    },
-    {
-      "name": "Aston Villa – إيبسويتش وأستون فيلا",
-      "url": "https://www.avfc.co.uk/news/2026/november/28/report-ipswich-v-villa/"
-    },
-    {
-      "name": "Football Italia – تورينو ولاتسيو",
-      "url": "https://football-italia.net/serie-a-torino-1-2-lazio-aquile-refuse-to-stop/"
-    },
-    {
-      "name": "beIN Sports – إنتر وجنوى",
-      "url": "https://www.beinsports.com/en-us/soccer/serie-a/articles/inter-4-0-genoa-scudetto-holders-keep-pressure-on-lazio-with-big-home-win-2026-11-28"
-    },
-    {
-      "name": "Bundesliga.com – شتوتغارت وفرانكفورت",
-      "url": "https://www.bundesliga.com/de/bundesliga/news/vfb-stuttgart-eintracht-frankfurt-spieltag-11-spielbericht-highlights-40193"
-    },
-    {
-      "name": "PSG – باريس ولوريان",
-      "url": "https://www.psg.fr/en/matches/mens-football/20262027/paris-vs-lorient-2026-11-28"
-    },
-    {
-      "name": "اليوم السابع – الأهلي والتعاون",
-      "url": "https://www.youm7.com/story/2026/11/28/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D8%AA%D8%AE%D8%B7%D9%89-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A8%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%81%D9%8A%D8%AF%D9%8A%D9%88/7635995"
-    },
-    {
-      "name": "عكاظ – الزمالك والأفريقي",
-      "url": "https://www.okaz.com.sa/sport/arabian/2277832"
+      "name": "365Scores – ترتيب الدوري اللبناني",
+      "url": "https://www.365scores.com/ar/football/league/premier-league-566/standings"
     }
   ],
-  "post_url": "https://www.greengoal.net/2026/11/28-2026.html",
-  "title": "نتائج مباريات السبت 28 تشرين الثاني 2026",
-  "phase": "results"
+  "post_url": "https://www.greengoal.net/2026/11/29-2026.html",
+  "title": "مباريات اليوم الأحد 29 تشرين الثاني 2026",
+  "phase": "fixtures"
 }
