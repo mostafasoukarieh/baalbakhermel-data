@@ -1,26 +1,26 @@
 {
   "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى",
   "season": "2026-2027",
-  "updated": "2026-11-29 20:25",
+  "updated": "2026-11-29 22:25",
   "standings": [
     {
-      "team": "جويا",
-      "p": 7,
-      "w": 5,
+      "team": "الصفاء",
+      "p": 8,
+      "w": 6,
       "d": 1,
       "l": 1,
-      "gf": 15,
-      "ga": 2,
-      "pts": 16
+      "gf": 18,
+      "ga": 6,
+      "pts": 19
     },
     {
-      "team": "الصفاء",
-      "p": 7,
+      "team": "جويا",
+      "p": 8,
       "w": 5,
       "d": 1,
-      "l": 1,
-      "gf": 14,
-      "ga": 4,
+      "l": 2,
+      "gf": 17,
+      "ga": 6,
       "pts": 16
     },
     {
@@ -249,15 +249,17 @@
         "time": "20:00",
         "home": "جويا",
         "away": "الصفاء",
-        "status": "upcoming",
-        "venue": "ملعب محمد سعيد سعد – جويا"
+        "status": "finished",
+        "venue": "ملعب محمد سعيد سعد – جويا",
+        "home_score": 2,
+        "away_score": 4
       },
       {
         "date": "2026-11-29",
         "time": "21:00",
         "home": "الأنصار",
         "away": "طرابلس",
-        "status": "upcoming",
+        "status": "unknown",
         "venue": "ملعب جونيه"
       }
     ]
@@ -330,6 +332,14 @@
     {
       "name": "مركز بيروت للأخبار",
       "url": "https://beirutnewscenter.com/sports/93710/%D8%A7%D9%84%D9%86%D8%AC%D9%85%D8%A9-%D9%88%D8%A7%D9%84%D8%AD%D9%83%D9%85%D8%A9-%D9%8A%D8%AA%D8%B9%D8%A7%D8%AF%D9%84%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A%D8%A9-%D9%8A%D8%AE%D8%B7%D9%81-%D9%86%D9%82%D8%B7%D8%A9-%D9%82%D8%A7%D8%AA%D9%84%D8%A9"
+    },
+    {
+      "name": "MTV",
+      "url": "https://www.mtv.com.lb/news/1763169"
+    },
+    {
+      "name": "Sporty",
+      "url": "https://sporty.com/football/premier-league/match/jwaaya-fc-vs-safa-sc/sr:match:75019734"
     }
   ]
 }
