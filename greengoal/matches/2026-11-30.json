@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-30",
+  "final": false,
+  "updated": "08:55",
+  "headline": "ديربي إسطنبول بين بشكتاش وغلطة سراي، وميلان في ضيافة كالياري، والسعودية والمغرب في دور الـ32 من مونديال الناشئين",
+  "groups": [
+    {
+      "scope": "دولية",
+      "competition": "الدوري التركي – المرحلة 13",
+      "matches": [
+        {"time": "18:00", "home": "غوزتيبي", "away": "طرابزون سبور", "status": "upcoming", "venue": "", "channel": "beIN Sports 2", "note": ""},
+        {"time": "20:00", "home": "بشكتاش", "away": "غلطة سراي", "status": "upcoming", "venue": "", "channel": "beIN Sports", "note": "ديربي إسطنبول"}
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإيطالي – المرحلة 13",
+      "matches": [
+        {"time": "19:30", "home": "ليتشي", "away": "أتالانتا", "status": "upcoming", "venue": "", "channel": "", "note": ""},
+        {"time": "21:45", "home": "كالياري", "away": "ميلان", "status": "upcoming", "venue": "", "channel": "", "note": ""}
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإسباني – المرحلة 14",
+      "matches": [
+        {"time": "22:00", "home": "إسبانيول", "away": "خيتافي", "status": "upcoming", "venue": "", "channel": "beIN Sports 2", "note": ""}
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "كأس العالم للناشئين تحت 17 سنة – دور الـ32",
+      "matches": [
+        {"time": "15:30", "home": "بلجيكا", "away": "السعودية", "status": "upcoming", "venue": "", "channel": "الكاس 3", "note": ""},
+        {"time": "17:30", "home": "تشيلي", "away": "المغرب", "status": "upcoming", "venue": "", "channel": "الكاس 3", "note": ""}
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري المغربي – المرحلة الثامنة",
+      "matches": [
+        {"time": "22:00", "home": "اتحاد طنجة", "away": "حسنية أكادير", "status": "upcoming", "venue": "", "channel": "الرياضية المغربية", "note": ""}
+      ]
+    }
+  ],
+  "sources": [
+    {"name": "Goal – جدول مباريات الإثنين 30 تشرين الثاني", "url": "https://www.goal.com/ar-eg/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A7%D9%95%D8%AB%D9%86%D9%8A%D9%86-30-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt7dbd1c771fb50447"},
+    {"name": "المشهد – مواعيد مباريات الإثنين", "url": "https://www.almashhad.news/news/510461"},
+    {"name": "LiveSoccerTV – برنامج 30 تشرين الثاني", "url": "https://www.livesoccertv.com/schedules/2026-11-30/"}
+  ]
+}
