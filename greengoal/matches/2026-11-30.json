@@ -1,8 +1,8 @@
 {
   "date": "2026-11-30",
-  "final": false,
-  "updated": "18:50",
-  "headline": "ديربي إسطنبول بين بشكتاش وغلطة سراي، وميلان في ضيافة كالياري، والسعودية والمغرب في دور الـ32 من مونديال الناشئين",
+  "final": true,
+  "updated": "00:55",
+  "headline": "تعادل في ديربي إسطنبول، فوز ميلان على كالياري، والمغرب يكتسح تشيلي إلى ثمن نهائي مونديال الناشئين",
   "groups": [
     {
       "scope": "دولية",
@@ -12,21 +12,23 @@
           "time": "18:00",
           "home": "غوزتيبي",
           "away": "طرابزون سبور",
-          "status": "live",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 2",
-          "note": "الدقيقة 42 من الشوط الأول عند التحديث",
+          "note": "هدف موتشي (47) بتمريرة من محمد صلاح",
           "home_score": 0,
-          "away_score": 0
+          "away_score": 1
         },
         {
           "time": "20:00",
           "home": "بشكتاش",
           "away": "غلطة سراي",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports",
-          "note": "ديربي إسطنبول"
+          "note": "ديربي إسطنبول – باريش ألبير يلماز لغلطة سراي وفلاهوفيتش لبشكتاش",
+          "home_score": 1,
+          "away_score": 1
         }
       ]
     },
@@ -38,19 +40,23 @@
           "time": "19:30",
           "home": "ليتشي",
           "away": "أتالانتا",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 2
         },
         {
           "time": "21:45",
           "home": "كالياري",
           "away": "ميلان",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "هدف رابيو",
+          "home_score": 0,
+          "away_score": 1
         }
       ]
     },
@@ -62,10 +68,12 @@
           "time": "22:00",
           "home": "إسبانيول",
           "away": "خيتافي",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 2",
-          "note": ""
+          "note": "",
+          "home_score": 0,
+          "away_score": 0
         }
       ]
     },
@@ -88,12 +96,12 @@
           "time": "17:30",
           "home": "تشيلي",
           "away": "المغرب",
-          "status": "live",
+          "status": "finished",
           "venue": "",
           "channel": "الكاس 3",
-          "note": "الشوط الثاني جارٍ – النتيجة المؤكدة حتى نهاية الشوط الأول",
+          "note": "المغرب إلى ثمن النهائي",
           "home_score": 1,
-          "away_score": 2
+          "away_score": 4
         }
       ]
     },
@@ -105,10 +113,12 @@
           "time": "22:00",
           "home": "اتحاد طنجة",
           "away": "حسنية أكادير",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "الرياضية المغربية",
-          "note": ""
+          "note": "هدف في الوقت القاتل",
+          "home_score": 1,
+          "away_score": 0
         }
       ]
     }
@@ -135,12 +145,48 @@
       "url": "https://www.akhbrna.ae/sports/mlkhs-ahdaf-mbaraa-alsawdya-wbljyka/"
     },
     {
-      "name": "فيتو – المغرب يتقدّم 2-1 على تشيلي",
-      "url": "https://www.vetogate.com/5781653"
+      "name": "خلف الحدث – بشكتاش وغلطة سراي 1-1",
+      "url": "https://khalfelhadth.com/166897"
     },
     {
-      "name": "Futbolperuano – غوزتيبي وطرابزون سبور مباشر",
-      "url": "https://www.futbolperuano.com/futbol-internacional/goztepe-vs-trabzonspor-30-noviembre-2026-superliga-de-turquia-m3258035"
+      "name": "المصدر 24 – ديربي إسطنبول 1-1",
+      "url": "https://almasdar24.news/%D8%A8%D8%AB-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A8%D8%B4%D9%83%D8%AA%D8%A7%D8%B4-%D8%B6%D8%AF-%D8%AC%D9%84%D8%B7%D8%A9-%D8%B3%D8%B1%D8%A7%D9%8A/"
+    },
+    {
+      "name": "القاهرة 24 – طرابزون سبور يهزم غوزتيبي 1-0",
+      "url": "https://www.cairo24.com/2538767"
+    },
+    {
+      "name": "الجزيرة – فوز طرابزون سبور على غوزتيبي",
+      "url": "https://www.aljazeera.net/sport/liveblog/2026/11/30/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%B7%D8%B1%D8%A7%D8%A8%D8%B2%D9%88%D9%86-%D8%B3%D8%A8%D9%88%D8%B1-%D8%B6%D8%AF-%D8%AC%D9%88%D8%B2%D8%AA%D9%8A%D8%A8%D9%8A"
+    },
+    {
+      "name": "بوابة الأهرام – أتالانتا يهزم ليتشي 2-1",
+      "url": "https://gate.ahram.org.eg/News/5994754.aspx"
+    },
+    {
+      "name": "فيتو – أتالانتا يفوز على ليتشي 2-1",
+      "url": "https://www.vetogate.com/5781751"
+    },
+    {
+      "name": "فيتو – ميلان يهزم كالياري بهدف رابيو",
+      "url": "https://www.vetogate.com/5781845"
+    },
+    {
+      "name": "Championat – كالياري 0-1 ميلان",
+      "url": "https://championat.com/football/news-6721020-kalyari-milan-rezultat-matcha-30-noyabrya-2026-schet-0-1-13-j-tur-serii-a-2026-2027.html"
+    },
+    {
+      "name": "فيتو – إسبانيول وخيتافي سلبياً",
+      "url": "https://www.vetogate.com/5781760"
+    },
+    {
+      "name": "المشهد – المغرب 4-1 تشيلي",
+      "url": "https://www.almashhad.com/article/218257510540304-sports/918357834081798-%D9%86%D8%AA%D9%8A%D8%AC%D8%A9-%D9%88%D9%85%D9%84%D8%AE%D8%B5-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%88%D8%AA%D8%B4%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%84%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D9%8A%D9%86-%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1-%D8%B9%D8%B1%D9%8A%D8%B6/"
+    },
+    {
+      "name": "Maroc24 – اتحاد طنجة 1-0 حسنية أكادير",
+      "url": "https://www.maroc24.com/231874-%D8%A7%D9%84%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A%D8%A9-%D8%A7%D9%95%D9%86%D9%88%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%85%D9%86%D8%A9-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%B7%D9%86%D8%AC%D8%A9-%D9%8A%D8%AA%D8%BA%D9%84%D8%A8-%D8%B9%D9%84%D9%89-%D8%AD%D8%B3%D9%86%D9%8A%D8%A9-%D8%A7%D9%94%D9%83%D8%A7%D8%AF%D9%8A%D8%B1-1-0/"
     }
   ]
 }
