@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "final": false,
-  "updated": "08:55",
+  "updated": "18:50",
   "headline": "ديربي إسطنبول بين بشكتاش وغلطة سراي، وميلان في ضيافة كالياري، والسعودية والمغرب في دور الـ32 من مونديال الناشئين",
   "groups": [
     {
@@ -12,10 +12,12 @@
           "time": "18:00",
           "home": "غوزتيبي",
           "away": "طرابزون سبور",
-          "status": "upcoming",
+          "status": "live",
           "venue": "",
           "channel": "beIN Sports 2",
-          "note": ""
+          "note": "الدقيقة 42 من الشوط الأول عند التحديث",
+          "home_score": 0,
+          "away_score": 0
         },
         {
           "time": "20:00",
@@ -75,19 +77,23 @@
           "time": "15:30",
           "home": "بلجيكا",
           "away": "السعودية",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "الكاس 3",
-          "note": ""
+          "note": "بلجيكا إلى ثمن النهائي، ووداع السعودية",
+          "home_score": 2,
+          "away_score": 0
         },
         {
           "time": "17:30",
           "home": "تشيلي",
           "away": "المغرب",
-          "status": "upcoming",
+          "status": "live",
           "venue": "",
           "channel": "الكاس 3",
-          "note": ""
+          "note": "الشوط الثاني جارٍ – النتيجة المؤكدة حتى نهاية الشوط الأول",
+          "home_score": 1,
+          "away_score": 2
         }
       ]
     },
@@ -119,9 +125,25 @@
     {
       "name": "LiveSoccerTV – برنامج 30 تشرين الثاني",
       "url": "https://www.livesoccertv.com/schedules/2026-11-30/"
+    },
+    {
+      "name": "عرب نيوز – خروج السعودية أمام بلجيكا",
+      "url": "https://www.arabnews.com/saudi-football/saudi-exit-2026-fifa-u-17-world-cup-after-loss-to-belgium-3014643"
+    },
+    {
+      "name": "أخبارنا – السعودية وبلجيكا 0-2",
+      "url": "https://www.akhbrna.ae/sports/mlkhs-ahdaf-mbaraa-alsawdya-wbljyka/"
+    },
+    {
+      "name": "فيتو – المغرب يتقدّم 2-1 على تشيلي",
+      "url": "https://www.vetogate.com/5781653"
+    },
+    {
+      "name": "Futbolperuano – غوزتيبي وطرابزون سبور مباشر",
+      "url": "https://www.futbolperuano.com/futbol-internacional/goztepe-vs-trabzonspor-30-noviembre-2026-superliga-de-turquia-m3258035"
     }
   ],
   "post_url": "https://www.greengoal.net/2026/11/30-2026.html",
-  "title": "مباريات اليوم الإثنين 30 تشرين الثاني 2026",
-  "phase": "fixtures"
+  "title": "مباريات اليوم الإثنين 30 تشرين الثاني 2026: النتائج أولاً بأول",
+  "phase": "partial"
 }
