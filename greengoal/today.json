@@ -1,195 +1,172 @@
 {
-  "date": "2026-11-30",
-  "final": true,
-  "updated": "00:55",
-  "headline": "تعادل في ديربي إسطنبول، فوز ميلان على كالياري، والمغرب يكتسح تشيلي إلى ثمن نهائي مونديال الناشئين",
+  "date": "2026-12-01",
+  "final": false,
+  "updated": "08:55",
+  "headline": "بايرن مع هيرتا في كأس ألمانيا، وإنتر مع جنوى في كأس إيطاليا، ومصر والجزائر في مونديال الناشئين",
   "groups": [
-    {
-      "scope": "دولية",
-      "competition": "الدوري التركي – المرحلة 13",
-      "matches": [
-        {
-          "time": "18:00",
-          "home": "غوزتيبي",
-          "away": "طرابزون سبور",
-          "status": "finished",
-          "venue": "",
-          "channel": "beIN Sports 2",
-          "note": "هدف موتشي (47) بتمريرة من محمد صلاح",
-          "home_score": 0,
-          "away_score": 1
-        },
-        {
-          "time": "20:00",
-          "home": "بشكتاش",
-          "away": "غلطة سراي",
-          "status": "finished",
-          "venue": "",
-          "channel": "beIN Sports",
-          "note": "ديربي إسطنبول – باريش ألبير يلماز لغلطة سراي وفلاهوفيتش لبشكتاش",
-          "home_score": 1,
-          "away_score": 1
-        }
-      ]
-    },
-    {
-      "scope": "دولية",
-      "competition": "الدوري الإيطالي – المرحلة 13",
-      "matches": [
-        {
-          "time": "19:30",
-          "home": "ليتشي",
-          "away": "أتالانتا",
-          "status": "finished",
-          "venue": "",
-          "channel": "",
-          "note": "",
-          "home_score": 1,
-          "away_score": 2
-        },
-        {
-          "time": "21:45",
-          "home": "كالياري",
-          "away": "ميلان",
-          "status": "finished",
-          "venue": "",
-          "channel": "",
-          "note": "هدف رابيو",
-          "home_score": 0,
-          "away_score": 1
-        }
-      ]
-    },
-    {
-      "scope": "دولية",
-      "competition": "الدوري الإسباني – المرحلة 14",
-      "matches": [
-        {
-          "time": "22:00",
-          "home": "إسبانيول",
-          "away": "خيتافي",
-          "status": "finished",
-          "venue": "",
-          "channel": "beIN Sports 2",
-          "note": "",
-          "home_score": 0,
-          "away_score": 0
-        }
-      ]
-    },
     {
       "scope": "دولية",
       "competition": "كأس العالم للناشئين تحت 17 سنة – دور الـ32",
       "matches": [
         {
-          "time": "15:30",
-          "home": "بلجيكا",
-          "away": "السعودية",
-          "status": "finished",
+          "time": "17:00",
+          "home": "مصر",
+          "away": "كولومبيا",
+          "status": "upcoming",
           "venue": "",
-          "channel": "الكاس 3",
-          "note": "بلجيكا إلى ثمن النهائي، ووداع السعودية",
-          "home_score": 2,
-          "away_score": 0
+          "channel": "الكأس",
+          "note": ""
         },
         {
           "time": "17:30",
-          "home": "تشيلي",
-          "away": "المغرب",
-          "status": "finished",
+          "home": "فنزويلا",
+          "away": "الجزائر",
+          "status": "upcoming",
           "venue": "",
-          "channel": "الكاس 3",
-          "note": "المغرب إلى ثمن النهائي",
-          "home_score": 1,
-          "away_score": 4
+          "channel": "الكأس",
+          "note": ""
+        },
+        {
+          "time": "17:30",
+          "home": "فرنسا",
+          "away": "أوغندا",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "الكأس",
+          "note": ""
         }
       ]
     },
     {
       "scope": "دولية",
-      "competition": "الدوري المغربي – المرحلة الثامنة",
+      "competition": "الدوري الإنكليزي الممتاز",
       "matches": [
         {
           "time": "22:00",
-          "home": "اتحاد طنجة",
-          "away": "حسنية أكادير",
-          "status": "finished",
+          "home": "كوفنتري سيتي",
+          "away": "إيبسويتش تاون",
+          "status": "upcoming",
           "venue": "",
-          "channel": "الرياضية المغربية",
-          "note": "هدف في الوقت القاتل",
-          "home_score": 1,
-          "away_score": 0
+          "channel": "beIN Sports 1",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "كأس ألمانيا – ثمن النهائي",
+      "matches": [
+        {
+          "time": "19:00",
+          "home": "هولشتاين كيل",
+          "away": "كولن",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "19:00",
+          "home": "شتوتغارت",
+          "away": "دينامو دريسدن",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "21:45",
+          "home": "بايرن ميونيخ",
+          "away": "هيرتا برلين",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "21:45",
+          "home": "بوروسيا مونشنغلادباخ",
+          "away": "دارمشتات",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "كأس إيطاليا – ثمن النهائي",
+      "matches": [
+        {
+          "time": "22:00",
+          "home": "إنتر ميلان",
+          "away": "جنوى",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "كأس ملك إسبانيا – الدور الثاني",
+      "matches": [
+        {
+          "time": "20:30",
+          "home": "هويسكا",
+          "away": "جيرونا",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "إكستريمادورا",
+          "away": "ريال بيتيس",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "نومانسيا",
+          "away": "أتلتيك بلباو",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "أوروبا",
+          "away": "رايو فاليكانو",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
         }
       ]
     }
   ],
   "sources": [
     {
-      "name": "Goal – جدول مباريات الإثنين 30 تشرين الثاني",
-      "url": "https://www.goal.com/ar-eg/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A7%D9%95%D8%AB%D9%86%D9%8A%D9%86-30-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt7dbd1c771fb50447"
+      "name": "مصراوي – مواعيد مباريات الثلاثاء 1 كانون الأول",
+      "url": "https://www.masrawy.com/sports/sports-arab-international/details/2026/12/1/3087151/%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-1-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D9%88%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9"
     },
     {
-      "name": "المشهد – مواعيد مباريات الإثنين",
-      "url": "https://www.almashhad.news/news/510461"
+      "name": "صدى البلد – مواعيد مباريات الثلاثاء",
+      "url": "https://www.elbalad.news/7200923"
     },
     {
-      "name": "LiveSoccerTV – برنامج 30 تشرين الثاني",
-      "url": "https://www.livesoccertv.com/schedules/2026-11-30/"
-    },
-    {
-      "name": "عرب نيوز – خروج السعودية أمام بلجيكا",
-      "url": "https://www.arabnews.com/saudi-football/saudi-exit-2026-fifa-u-17-world-cup-after-loss-to-belgium-3014643"
-    },
-    {
-      "name": "أخبارنا – السعودية وبلجيكا 0-2",
-      "url": "https://www.akhbrna.ae/sports/mlkhs-ahdaf-mbaraa-alsawdya-wbljyka/"
-    },
-    {
-      "name": "خلف الحدث – بشكتاش وغلطة سراي 1-1",
-      "url": "https://khalfelhadth.com/166897"
-    },
-    {
-      "name": "المصدر 24 – ديربي إسطنبول 1-1",
-      "url": "https://almasdar24.news/%D8%A8%D8%AB-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A8%D8%B4%D9%83%D8%AA%D8%A7%D8%B4-%D8%B6%D8%AF-%D8%AC%D9%84%D8%B7%D8%A9-%D8%B3%D8%B1%D8%A7%D9%8A/"
-    },
-    {
-      "name": "القاهرة 24 – طرابزون سبور يهزم غوزتيبي 1-0",
-      "url": "https://www.cairo24.com/2538767"
-    },
-    {
-      "name": "الجزيرة – فوز طرابزون سبور على غوزتيبي",
-      "url": "https://www.aljazeera.net/sport/liveblog/2026/11/30/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%B7%D8%B1%D8%A7%D8%A8%D8%B2%D9%88%D9%86-%D8%B3%D8%A8%D9%88%D8%B1-%D8%B6%D8%AF-%D8%AC%D9%88%D8%B2%D8%AA%D9%8A%D8%A8%D9%8A"
-    },
-    {
-      "name": "بوابة الأهرام – أتالانتا يهزم ليتشي 2-1",
-      "url": "https://gate.ahram.org.eg/News/5994754.aspx"
-    },
-    {
-      "name": "فيتو – أتالانتا يفوز على ليتشي 2-1",
-      "url": "https://www.vetogate.com/5781751"
-    },
-    {
-      "name": "فيتو – ميلان يهزم كالياري بهدف رابيو",
-      "url": "https://www.vetogate.com/5781845"
-    },
-    {
-      "name": "Championat – كالياري 0-1 ميلان",
-      "url": "https://championat.com/football/news-6721020-kalyari-milan-rezultat-matcha-30-noyabrya-2026-schet-0-1-13-j-tur-serii-a-2026-2027.html"
-    },
-    {
-      "name": "فيتو – إسبانيول وخيتافي سلبياً",
-      "url": "https://www.vetogate.com/5781760"
-    },
-    {
-      "name": "المشهد – المغرب 4-1 تشيلي",
-      "url": "https://www.almashhad.com/article/218257510540304-sports/918357834081798-%D9%86%D8%AA%D9%8A%D8%AC%D8%A9-%D9%88%D9%85%D9%84%D8%AE%D8%B5-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%88%D8%AA%D8%B4%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%84%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D9%8A%D9%86-%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1-%D8%B9%D8%B1%D9%8A%D8%B6/"
-    },
-    {
-      "name": "Maroc24 – اتحاد طنجة 1-0 حسنية أكادير",
-      "url": "https://www.maroc24.com/231874-%D8%A7%D9%84%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A%D8%A9-%D8%A7%D9%95%D9%86%D9%88%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%85%D9%86%D8%A9-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%B7%D9%86%D8%AC%D8%A9-%D9%8A%D8%AA%D8%BA%D9%84%D8%A8-%D8%B9%D9%84%D9%89-%D8%AD%D8%B3%D9%86%D9%8A%D8%A9-%D8%A7%D9%94%D9%83%D8%A7%D8%AF%D9%8A%D8%B1-1-0/"
+      "name": "Sky Sports – مباريات 1 كانون الأول",
+      "url": "https://www.skysports.com/football-scores-fixtures/2026-12-01"
     }
   ],
-  "post_url": "https://www.greengoal.net/2026/11/30-2026.html",
-  "title": "نتائج مباريات الإثنين 30 تشرين الثاني 2026",
-  "phase": "results"
+  "post_url": "https://www.greengoal.net/2026/11/1-2026.html",
+  "title": "مباريات اليوم الثلاثاء 1 كانون الأول 2026",
+  "phase": "fixtures"
 }
