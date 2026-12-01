@@ -1,8 +1,8 @@
 {
   "date": "2026-12-01",
   "final": false,
-  "updated": "08:55",
-  "headline": "بايرن مع هيرتا في كأس ألمانيا، وإنتر مع جنوى في كأس إيطاليا، ومصر والجزائر في مونديال الناشئين",
+  "updated": "19:21",
+  "headline": "كولومبيا تُقصي مصر من مونديال الناشئين، وبايرن مع هيرتا في كأس ألمانيا وإنتر مع جنوى في كأس إيطاليا",
   "groups": [
     {
       "scope": "دولية",
@@ -12,28 +12,30 @@
           "time": "17:00",
           "home": "مصر",
           "away": "كولومبيا",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "الكأس",
-          "note": ""
+          "note": "كولومبيا إلى دور الـ16",
+          "home_score": 1,
+          "away_score": 2
         },
         {
           "time": "17:30",
           "home": "فنزويلا",
           "away": "الجزائر",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "الكأس",
-          "note": ""
+          "note": "فنزويلا متقدمة 2-0 في الوقت بدل الضائع، والنتيجة النهائية غير مؤكدة بعد"
         },
         {
           "time": "17:30",
           "home": "فرنسا",
           "away": "أوغندا",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "الكأس",
-          "note": ""
+          "note": "النتيجة النهائية غير مؤكدة بعد"
         }
       ]
     },
@@ -164,9 +166,21 @@
     {
       "name": "Sky Sports – مباريات 1 كانون الأول",
       "url": "https://www.skysports.com/football-scores-fixtures/2026-12-01"
+    },
+    {
+      "name": "بوابة الأهرام – مصر تودّع مونديال الناشئين أمام كولومبيا",
+      "url": "https://gate.ahram.org.eg/News/6015285.aspx"
+    },
+    {
+      "name": "القاهرة 24 – مصر تخسر أمام كولومبيا 2-1",
+      "url": "https://www.cairo24.com/2539335"
+    },
+    {
+      "name": "ESPN – فنزويلا والجزائر",
+      "url": "https://africa.espn.com/football/match/_/gameId/401937018"
     }
   ],
   "post_url": "https://www.greengoal.net/2026/11/1-2026.html",
-  "title": "مباريات اليوم الثلاثاء 1 كانون الأول 2026",
-  "phase": "fixtures"
+  "title": "مباريات اليوم الثلاثاء 1 كانون الأول 2026: النتائج أولاً بأول",
+  "phase": "partial"
 }
