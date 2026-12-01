@@ -1,8 +1,8 @@
 {
   "date": "2026-12-01",
   "final": false,
-  "updated": "19:21",
-  "headline": "كولومبيا تُقصي مصر من مونديال الناشئين، وبايرن مع هيرتا في كأس ألمانيا وإنتر مع جنوى في كأس إيطاليا",
+  "updated": "00:55",
+  "headline": "بايرن يكتسح هيرتا 6-1 وكيل يُقصي كولن ودارمشتات يفاجئ غلادباخ في كأس ألمانيا، وإنتر يتخطى جنوى",
   "groups": [
     {
       "scope": "دولية",
@@ -23,19 +23,23 @@
           "time": "17:30",
           "home": "فنزويلا",
           "away": "الجزائر",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "الكأس",
-          "note": "فنزويلا متقدمة 2-0 في الوقت بدل الضائع، والنتيجة النهائية غير مؤكدة بعد"
+          "note": "فنزويلا إلى دور الـ16",
+          "home_score": 2,
+          "away_score": 0
         },
         {
           "time": "17:30",
           "home": "فرنسا",
           "away": "أوغندا",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "الكأس",
-          "note": "النتيجة النهائية غير مؤكدة بعد"
+          "note": "فرنسا إلى دور الـ16",
+          "home_score": 1,
+          "away_score": 0
         }
       ]
     },
@@ -47,10 +51,12 @@
           "time": "22:00",
           "home": "كوفنتري سيتي",
           "away": "إيبسويتش تاون",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 1",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 0
         }
       ]
     },
@@ -62,37 +68,45 @@
           "time": "19:00",
           "home": "هولشتاين كيل",
           "away": "كولن",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "كيل إلى ربع النهائي",
+          "home_score": 5,
+          "away_score": 2
         },
         {
           "time": "19:00",
           "home": "شتوتغارت",
           "away": "دينامو دريسدن",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "شتوتغارت إلى ربع النهائي",
+          "home_score": 2,
+          "away_score": 1
         },
         {
           "time": "21:45",
           "home": "بايرن ميونيخ",
           "away": "هيرتا برلين",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "بايرن إلى ربع النهائي",
+          "home_score": 6,
+          "away_score": 1
         },
         {
           "time": "21:45",
           "home": "بوروسيا مونشنغلادباخ",
           "away": "دارمشتات",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "دارمشتات إلى ربع النهائي",
+          "home_score": 1,
+          "away_score": 2
         }
       ]
     },
@@ -104,10 +118,12 @@
           "time": "22:00",
           "home": "إنتر ميلان",
           "away": "جنوى",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "إنتر إلى ربع النهائي",
+          "home_score": 1,
+          "away_score": 0
         }
       ]
     },
@@ -119,37 +135,43 @@
           "time": "20:30",
           "home": "هويسكا",
           "away": "جيرونا",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "جيرونا إلى الدور التالي",
+          "home_score": 2,
+          "away_score": 3
         },
         {
           "time": "22:00",
           "home": "إكستريمادورا",
           "away": "ريال بيتيس",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "بيتيس إلى الدور التالي",
+          "home_score": 1,
+          "away_score": 3
         },
         {
           "time": "22:00",
           "home": "نومانسيا",
           "away": "أتلتيك بلباو",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "أتلتيك إلى الدور التالي",
+          "home_score": 0,
+          "away_score": 2
         },
         {
           "time": "22:00",
           "home": "أوروبا",
           "away": "رايو فاليكانو",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "امتدت المباراة إلى الأشواط الإضافية، والنتيجة النهائية غير مؤكدة بعد"
         }
       ]
     }
@@ -178,6 +200,94 @@
     {
       "name": "ESPN – فنزويلا والجزائر",
       "url": "https://africa.espn.com/football/match/_/gameId/401937018"
+    },
+    {
+      "name": "القاهرة 24 – بايرن ميونخ 6-1 هيرتا برلين",
+      "url": "https://www.cairo24.com/2539519"
+    },
+    {
+      "name": "صحيفة أخبارنا – بايرن ميونخ وهيرتا برلين 6-1",
+      "url": "https://www.akhbrna.ae/sports/mlkhs-ahdaf-mbaraa-bayrn-mywnkh-4/"
+    },
+    {
+      "name": "Sportschau – كيل 5-2 كولن",
+      "url": "https://www.sportschau.de/fussball/dfbpokal/kiel-erlebt-grossen-pokalabend-gegen-koeln,spielbericht-dfb-pokal-hoelstein-kiel-fc-koeln-100.html"
+    },
+    {
+      "name": "sport.de – كيل 5-2 كولن",
+      "url": "https://www.sport.de/fussball/deutschland-dfb-pokal/ma12102636/holstein-kiel_1-fc-koeln/liveticker/"
+    },
+    {
+      "name": "ad-hoc-news – شتوتغارت يتخطى دريسدن",
+      "url": "https://www.ad-hoc-news.de/sport/ueberblick/dfb-pokal-kiel-schlaegt-koeln-5-2-stuttgart-bezwingt-dresden/70573480"
+    },
+    {
+      "name": "headtopics – شتوتغارت 2-1 دريسدن",
+      "url": "https://de.headtopics.com/news/vfb-stuttgart-besiegt-dynamo-dresden-mit-2-1-im-dfb-pokal-90359849"
+    },
+    {
+      "name": "absolutfussball – غلادباخ 1-2 دارمشتات",
+      "url": "https://www.absolutfussball.com/deutschland/borussia-moenchengladbach/dfb-pokal-gladbach-blamiert-sich-gegen-darmstadt-98-94617985.html"
+    },
+    {
+      "name": "sport.de – غلادباخ 1-2 دارمشتات",
+      "url": "https://www.sport.de/fussball/deutschland-dfb-pokal/ma12102630/borussia-moenchengladbach_sv-darmstadt-98/liveticker/"
+    },
+    {
+      "name": "اليوم السابع – الإنتر يفوز على جنوى 1-0",
+      "url": "https://www.youm7.com/story/2026/12/1/%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%B1-%D9%8A%D9%81%D9%88%D8%B2-%D8%B9%D9%84%D9%89-%D8%AC%D9%86%D9%88%D9%89-1-0-%D9%81%D9%89-%D9%83%D8%A3%D8%B3-%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A7/7639897"
+    },
+    {
+      "name": "فيتو – الإنتر يهزم جنوى 1-0",
+      "url": "https://www.vetogate.com/5782559"
+    },
+    {
+      "name": "ESPN – كوفنتري 2-0 إيبسويتش",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879221"
+    },
+    {
+      "name": "Sky Sports – كوفنتري 2-0 إيبسويتش",
+      "url": "https://www.skysports.com/football/coventry-city-vs-ipswich-town/559568"
+    },
+    {
+      "name": "صحيفة أخبارنا – الجزائر وفنزويلا 0-2",
+      "url": "https://www.akhbrna.ae/sports/mlkhs-ahdaf-mbaraa-aljzayr-wfnzwyla/"
+    },
+    {
+      "name": "بوابة الأهرام – الجزائر تخسر أمام فنزويلا",
+      "url": "https://gate.ahram.org.eg/News/6015324.aspx"
+    },
+    {
+      "name": "الوفد – فرنسا تتخطى أوغندا بهدف",
+      "url": "https://www.alwafd.news/6014498"
+    },
+    {
+      "name": "Daily Express (أوغندا) – أوغندا تخسر 1-0 أمام فرنسا",
+      "url": "https://dailyexpress.co.ug/2026/12/01/uganda-cubs-eliminated-france-u17-world-cup/"
+    },
+    {
+      "name": "Infobae – هويسكا 2-3 جيرونا",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/01/2-3-un-gol-de-pyshchur-en-la-prolongacion-clasifica-al-girona-en-huesca/"
+    },
+    {
+      "name": "ESPN – هويسكا 2-3 جيرونا",
+      "url": "https://africa.espn.com/football/match/_/gameId/401936417/girona-huesca"
+    },
+    {
+      "name": "Infobae – إكستريمادورا 1-3 بيتيس",
+      "url": "https://www.infobae.com/america/agencias/2026/12/01/1-3-el-betis-pasa-de-ronda-en-la-copa-del-rey-ante-un-extremadura-a-la-altura/"
+    },
+    {
+      "name": "101TV – إكستريمادورا 1-3 بيتيس",
+      "url": "https://www.101tv.es/realbetis/extremadura-real-betis-copa-del-rey-directo-resultado-resumen/"
+    },
+    {
+      "name": "EITB – نومانسيا 0-2 أتلتيك",
+      "url": "https://kirolakeitb.eus/es/futbol/equipos/athletic-club/2026/12/01/nico-serrano-jauregizar-llevan-athletic-dieciseisavos-copa-rey-ante-numancia-0-2/"
+    },
+    {
+      "name": "Soria Noticias – نومانسيا 0-2 أتلتيك",
+      "url": "https://sorianoticias.com/noticia/2026-12-01-numancia-0-2-athletic-club-de-bilbao-los-rojillos-caen-con-honores-139550"
     }
   ]
 }
