@@ -299,7 +299,7 @@ def cmd_page():
 
 # ---------------------------------------------------------------- القالب المشترك للتدوينة
 
-def wrap(title, kicker, body, cover_url=None):
+def wrap(title, kicker, body, cover_url=None, arena=False):
     share = urllib.parse.quote(f"{title}\n{SHARE_URL}")
     cover = (f"<div class='gg-cover'><a href='{cover_url}'><img src='{cover_url}' alt='{e(title)}' /></a></div>"
              if cover_url else "")
@@ -310,9 +310,11 @@ def wrap(title, kicker, body, cover_url=None):
         f"{body}"
         "<div class='gg-closing'>"
         f"<a class='gg-cta gg-wa' href='https://wa.me/?text={share}' target='_blank' rel='noopener'>شارك الخبر عبر واتساب</a>"
-        f"<p>⚽ <b>Green Goal Arena</b> – ملعب ميني فوتبول في الفاكهة – الجديدة. "
-        f"للحجز: <a href='https://wa.me/{WHATSAPP}' target='_blank' rel='noopener'>واتساب 76705190</a> · "
-        f"<a href='{SHARE_URL}'>كل الأخبار</a></p>"
+        # تفاصيل الحجز فقط في أخبار الملعب نفسه ("arena": true في meta.json)
+        + (f"<p>⚽ <b>Green Goal Arena</b> – للحجز: <a href='https://wa.me/{WHATSAPP}' target='_blank' rel='noopener'>"
+           f"واتساب 76705190</a> · <a href='{SHARE_URL}'>كل الأخبار</a></p>" if arena
+           else f"<p><a href='{SHARE_URL}'>كل الأخبار</a></p>")
+        +
         "</div></div></div>\n" + style)
 
 
@@ -440,7 +442,8 @@ def cmd_publish():
     for d, name, meta in news:
         _, post = validate_news(d, name, meta)
         cov = raw + f"{d}/cover.png".replace("\\", "/") if os.path.exists(os.path.join(d, "cover.png")) else None
-        content = wrap(meta["title"], meta["label"] + " · " + meta["kicker"], news_body(meta, post), cov)
+        content = wrap(meta["title"], meta["label"] + " · " + meta["kicker"], news_body(meta, post), cov,
+                       arena=bool(meta.get("arena")))
         p = api("POST", f"blogs/{bid}/posts/", t, query={"isDraft": "true"} if mode == "draft" else None,
                 body={"kind": "blogger#post", "title": meta["title"], "content": content, "labels": [meta["label"]]})
         state["posts"][name] = {"post_id": p.get("id"), "status": p.get("status"), "url": p.get("url"),
@@ -490,9 +493,9 @@ FB_HOURS = (8, 22)            # لا نشر قبل 8 صباحاً ولا بعد 
 FB_MATCHES_UNTIL = 18         # منشور مباريات اليوم لا يُنشر بعد السادسة مساءً
 FB_BANNED = ["إسرائيل", "اسرائيل", "الإسرائيلي", "الاسرائيلي"]
 FB_SCOPE_TITLE = {"بعلبك-الهرمل": "🏟️ بعلبك-الهرمل", "محلية": "🇱🇧 لبنان", "دولية": "🌍 العالم"}
-FB_FOOTER = ("\n\n⚽ Green Goal Arena – الجديدة، حسكتا"
-             "\n📞 للحجز: 76705190 (اتصال وواتساب)"
-             "\n🔗 التفاصيل والأخبار الكاملة على موقعنا: الرابط في بايو الصفحة")
+FB_FOOTER = "\n\n🔗 المزيد من الأخبار على موقعنا: الرابط في بايو الصفحة"
+# تفاصيل الحجز تُضاف فقط لأخبار الملعب نفسه ("arena": true في meta.json)
+FB_ARENA_FOOTER = "\n📞 للحجز: 76705190 (اتصال وواتساب)"
 
 
 def beirut_now():
@@ -520,7 +523,8 @@ def fb_news_text(d, meta):
     src = "، ".join(s["name"].split(" – ")[0] for s in meta.get("sources", []))
     src = "، ".join(dict.fromkeys(x.strip() for x in src.split("، ") if x.strip()))
     return (f"{meta['title']}\n\n{html_to_text(post)}"
-            + (f"\n\nالمصدر: {src}" if src else "") + FB_FOOTER)
+            + (f"\n\nالمصدر: {src}" if src else "") + FB_FOOTER
+            + (FB_ARENA_FOOTER if meta.get("arena") else ""))
 
 
 def fb_matches_text(data):
