@@ -309,23 +309,62 @@ def fb_text(locs):
     return "\n".join(lines)
 
 
+def daily_image(locs):
+    """يرسم صورة اليوم ويُرجع مسارها، أو None إذا تعذّر الرسم."""
+    try:
+        import re as _re
+        from weather_image import render
+        b, h = locs[0]["daily"], locs[1]["daily"]
+        al = alerts(locs)
+        alert = ""
+        if al:
+            a = al[0]
+            label = _re.sub(r"^[^\w\u0600-\u06FF]+", "", a["label"].split(" — ")[0]).strip()
+            alert = f"{label}: {'، '.join(a['towns'][:3])}" + (" وغيرها" if len(a["towns"]) > 3 else "")
+        r = round
+        out = "/tmp/weather-fb.jpg"
+        render(ar_date(b["time"][0]) + " " + b["time"][0][:4], w(b["weather_code"][0])[0], b["weather_code"][0],
+               [("بعلبك", r(b["temperature_2m_min"][0]), r(b["temperature_2m_max"][0])),
+                ("الهرمل", r(h["temperature_2m_min"][0]), r(h["temperature_2m_max"][0]))], alert, out)
+        return out
+    except Exception as e:  # noqa: BLE001
+        print("تعذّر رسم صورة اليوم، أستعمل الصورة الثابتة:", e)
+        return None
+
+
+def _multipart(fields, file_field, file_path):
+    boundary = "----bhw" + str(int(time.time() * 1000))
+    parts = []
+    for k, v in fields.items():
+        parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
+    parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{file_field}"; filename="weather.jpg"\r\n'
+                 f'Content-Type: image/jpeg\r\n\r\n'.encode() + open(file_path, "rb").read() + b"\r\n")
+    parts.append(f"--{boundary}--\r\n".encode())
+    return b"".join(parts), f"multipart/form-data; boundary={boundary}"
+
+
 def post_facebook(locs, published=True):
-    """ينشر النص على صفحة فيسبوك. يُرجع رقم المنشور أو None إذا لم تُضبط الأسرار."""
+    """ينشر صورة اليوم مع النص على صفحة فيسبوك. يُرجع رقم المنشور أو None."""
     if not (FB_PAGE_ID and FB_PAGE_TOKEN):
         print("أسرار فيسبوك غير موجودة، تخطّي فيسبوك")
         return None
-    # منشور صورة: صورة نشرة الطقس الثابتة + النص الكامل (بلا روابط)
-    data = {"url": IMAGE_URL, "caption": fb_text(locs), "access_token": FB_PAGE_TOKEN}
+    fields = {"caption": fb_text(locs), "access_token": FB_PAGE_TOKEN}
     if not published:
-        data["published"] = "false"
-    req = urllib.request.Request(f"https://graph.facebook.com/{FB_PAGE_ID}/photos", method="POST",
-                                 data=urllib.parse.urlencode(data).encode())
+        fields["published"] = "false"
+    url = f"https://graph.facebook.com/{FB_PAGE_ID}/photos"
+    img = daily_image(locs)
+    if img:
+        body, ctype = _multipart(fields, "source", img)
+    else:   # الصورة الثابتة احتياطاً
+        body, ctype = urllib.parse.urlencode({**fields, "url": IMAGE_URL}).encode(), "application/x-www-form-urlencoded"
+    req = urllib.request.Request(url, method="POST", data=body, headers={"Content-Type": ctype})
     try:
-        res = json.loads(urllib.request.urlopen(req, timeout=60).read())
+        res = json.loads(urllib.request.urlopen(req, timeout=90).read())
     except urllib.error.HTTPError as e:
         print(f"فشل النشر على فيسبوك: {e.code} {e.read().decode()[:400]}")
         return None
-    print("تم النشر على فيسبوك:", res.get("id"), "(غير منشور للعامة)" if not published else "")
+    print("تم النشر على فيسبوك:", res.get("post_id") or res.get("id"),
+          "(صورة اليوم)" if img else "(الصورة الثابتة)", "(غير منشور للعامة)" if not published else "")
     return res.get("post_id") or res.get("id")
 
 
