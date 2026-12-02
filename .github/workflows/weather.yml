@@ -5,10 +5,10 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "draft = مسودة للتجربة، publish = نشر فعلي، snapshot = تحديث weather.json لصفحة الطقس"
+        description: "draft = مسودة للتجربة، publish = نشر فعلي، snapshot = تحديث weather.json، fbtest = منشور فيسبوك مخفي للتجربة"
         default: draft
         type: choice
-        options: [draft, publish, snapshot]
+        options: [draft, publish, snapshot, fbtest]
       source:
         description: "auto = Open-Meteo ثم الاحتياطي، met = تجربة المصدر الاحتياطي"
         default: auto
@@ -35,6 +35,8 @@ jobs:
           BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
           BLOGGER_MODE: ${{ github.event.inputs.mode || 'publish' }}
           FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           WEATHER_SOURCE: ${{ github.event.inputs.source || 'auto' }}
           WEATHER_PAGE_URL: "https://www.baalbakhermel.com/p/weather-page.html"
         run: python scripts/weather.py

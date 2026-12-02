@@ -274,10 +274,79 @@ def build(locs):
     return today, title, "<div dir='rtl'>" + "".join(p) + "</div>"
 
 
+# ===== فيسبوك: منشور نصّي كامل بلا روابط (الصفحة جديدة وفيسبوك يقيّد الروابط) =====
+FB_PAGE_ID = os.environ.get("FB_PAGE_ID", "")
+FB_PAGE_TOKEN = os.environ.get("FB_PAGE_TOKEN", "")
+
+
+def fb_text(locs):
+    b, h = locs[0]["daily"], locs[1]["daily"]
+    r = round
+    bt, bi = w(b["weather_code"][0])
+    lines = [f"{bi} طقس بعلبك والهرمل — {ar_date(b['time'][0])}", "",
+             f"الطقس اليوم في بعلبك {bt}، والحرارة بين {r(b['temperature_2m_min'][0])} "
+             f"و{r(b['temperature_2m_max'][0])} درجة. وفي الهرمل {w(h['weather_code'][0])[0]}، "
+             f"والحرارة بين {r(h['temperature_2m_min'][0])} و{r(h['temperature_2m_max'][0])} درجة."]
+    if (b["precipitation_probability_max"][0] or 0) >= 40:
+        lines.append(f"☔ احتمال هطول الأمطار في بعلبك اليوم {b['precipitation_probability_max'][0]}%.")
+    al = alerts(locs)
+    if al:
+        lines += ["", "⚠️ تنبيهات:"]
+        lines += [f"• {a['label']} — {'، '.join(a['days'])}: {'، '.join(a['towns'])}" for a in al]
+    lines += ["", "🌡️ الطقس اليوم في البلدات (الصغرى / العظمى):"]
+    for (town, *_), loc in zip(TOWNS, locs):
+        d = loc["daily"]
+        t, ic = w(d["weather_code"][0])
+        lines.append(f"• {town}: {ic} {t}، {r(d['temperature_2m_min'][0])}° / {r(d['temperature_2m_max'][0])}°")
+    tt, ti = w(b["weather_code"][1])
+    diff = b["temperature_2m_max"][1] - b["temperature_2m_max"][0]
+    trend = "، مع انخفاض ملحوظ في الحرارة" if diff <= -3 else "، مع ارتفاع ملحوظ في الحرارة" if diff >= 3 else ""
+    lines += ["", f"📅 غداً: {ti} {tt} في بعلبك، والحرارة بين {r(b['temperature_2m_min'][1])} "
+                  f"و{r(b['temperature_2m_max'][1])} درجة{trend}.",
+              f"🌅 شروق الشمس {b['sunrise'][0][11:16]} وغروبها {b['sunset'][0][11:16]}.",
+              "", "لمزيد من التفاصيل وتوقعات الأسبوع، زوروا موقع دليل بعلبك والهرمل — الرابط في بايو الصفحة.",
+              "", "#طقس_بعلبك_الهرمل #دليل_بعلبك_والهرمل"]
+    return "\n".join(lines)
+
+
+def post_facebook(locs, published=True):
+    """ينشر النص على صفحة فيسبوك. يُرجع رقم المنشور أو None إذا لم تُضبط الأسرار."""
+    if not (FB_PAGE_ID and FB_PAGE_TOKEN):
+        print("أسرار فيسبوك غير موجودة، تخطّي فيسبوك")
+        return None
+    data = {"message": fb_text(locs), "access_token": FB_PAGE_TOKEN}
+    if not published:
+        data["published"] = "false"
+    req = urllib.request.Request(f"https://graph.facebook.com/{FB_PAGE_ID}/feed", method="POST",
+                                 data=urllib.parse.urlencode(data).encode())
+    try:
+        res = json.loads(urllib.request.urlopen(req, timeout=60).read())
+    except urllib.error.HTTPError as e:
+        print(f"فشل النشر على فيسبوك: {e.code} {e.read().decode()[:400]}")
+        return None
+    print("تم النشر على فيسبوك:", res.get("id"), "(غير منشور للعامة)" if not published else "")
+    return res.get("id")
+
+
+def facebook_step(locs, state, today):
+    """ينشر على فيسبوك مرة واحدة في اليوم، ويسجّل ذلك في ملف الحالة."""
+    if state.get("fb_date") == today:
+        return
+    fid = post_facebook(locs)
+    if fid:
+        state.update({"fb_date": today, "fb_post_id": fid})
+        json.dump(state, open(STATE_FILE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+
+
 def main():
     mode = os.environ.get("BLOGGER_MODE", "publish")
     if mode == "snapshot":
         snapshot()
+        return
+    if mode == "fbtest":        # تجربة: منشور مخفي على فيسبوك لا يراه المتابعون
+        locs = fetch()
+        print(fb_text(locs))
+        post_facebook(locs, published=False)
         return
     force = os.environ.get("FORCE") == "1"
     now = datetime.now(TZ)
@@ -287,10 +356,13 @@ def main():
     state = json.load(open(STATE_FILE, encoding="utf-8")) if os.path.exists(STATE_FILE) else {}
     if mode == "publish" and state.get("date") == now.strftime("%Y-%m-%d"):
         print("نُشرت نشرة اليوم سابقاً، تحديث النسخة الاحتياطية فقط")
+        if FB_PAGE_TOKEN and state.get("fb_date") != state["date"] and now.hour < 12:
+            facebook_step(fetch(), state, state["date"])   # مثلاً إذا فشل فيسبوك في المرة الأولى
         snapshot()
         return
 
-    today, title, content = build(fetch())
+    locs = fetch()
+    today, title, content = build(locs)
     if os.environ.get("DRY_RUN") == "1":
         print(title)
         print(content)
@@ -310,8 +382,12 @@ def main():
         sys.exit(f"فشل النشر على بلوغر: {e.code} {e.read().decode()[:500]}")
     print("تم:", post.get("status"), post.get("url") or post.get("id"))
     if mode == "publish":   # المسودات التجريبية لا تمنع نشر نشرة اليوم
-        json.dump({"date": today, "post_id": post.get("id"), "url": post.get("url")},
-                  open(STATE_FILE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+        state = {"date": today, "post_id": post.get("id"), "url": post.get("url")}
+        json.dump(state, open(STATE_FILE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+        try:
+            facebook_step(locs, state, today)
+        except Exception as e:  # noqa: BLE001 — فشل فيسبوك لا يُفشل نشرة الموقع
+            print("خطأ فيسبوك:", e)
         try:
             snapshot()
         except Exception as e:  # noqa: BLE001
