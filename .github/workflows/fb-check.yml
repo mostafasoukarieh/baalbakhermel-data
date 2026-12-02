@@ -1,0 +1,30 @@
+name: فحص رموز فيسبوك
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: فحص الرموز (لا تُطبع الرموز)
+        env:
+          T1: ${{ secrets.FB_PAGE_TOKEN }}
+          I1: ${{ secrets.FB_PAGE_ID }}
+          T2: ${{ secrets.FB_LAPT_TOKEN }}
+          I2: ${{ secrets.FB_LAPT_PAGE_ID }}
+          T3: ${{ secrets.FB_GREENGOAL_TOKEN }}
+          I3: ${{ secrets.FB_GREENGOAL_PAGE_ID }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.parse, datetime
+          for n in ("1","2","3"):
+              t, i = os.environ.get("T"+n,""), os.environ.get("I"+n,"")
+              if not t: print(n, "لا يوجد رمز"); continue
+              try:
+                  me = json.load(urllib.request.urlopen("https://graph.facebook.com/me?fields=id,name&access_token="+urllib.parse.quote(t)))
+                  d = json.load(urllib.request.urlopen("https://graph.facebook.com/debug_token?input_token="+urllib.parse.quote(t)+"&access_token="+urllib.parse.quote(t)))["data"]
+                  exp = d.get("expires_at", 0)
+                  print(n, me.get("name"), "| id يطابق:", me.get("id")==i, "| النوع:", d.get("type"),
+                        "| ينتهي:", "أبداً" if not exp else datetime.datetime.utcfromtimestamp(exp).isoformat(),
+                        "| صلاحيات:", ",".join(d.get("scopes", [])))
+              except urllib.error.HTTPError as e:
+                  print(n, "خطأ:", e.code, e.read().decode()[:300])
+          PY
