@@ -314,10 +314,11 @@ def post_facebook(locs, published=True):
     if not (FB_PAGE_ID and FB_PAGE_TOKEN):
         print("أسرار فيسبوك غير موجودة، تخطّي فيسبوك")
         return None
-    data = {"message": fb_text(locs), "access_token": FB_PAGE_TOKEN}
+    # منشور صورة: صورة نشرة الطقس الثابتة + النص الكامل (بلا روابط)
+    data = {"url": IMAGE_URL, "caption": fb_text(locs), "access_token": FB_PAGE_TOKEN}
     if not published:
         data["published"] = "false"
-    req = urllib.request.Request(f"https://graph.facebook.com/{FB_PAGE_ID}/feed", method="POST",
+    req = urllib.request.Request(f"https://graph.facebook.com/{FB_PAGE_ID}/photos", method="POST",
                                  data=urllib.parse.urlencode(data).encode())
     try:
         res = json.loads(urllib.request.urlopen(req, timeout=60).read())
@@ -325,7 +326,7 @@ def post_facebook(locs, published=True):
         print(f"فشل النشر على فيسبوك: {e.code} {e.read().decode()[:400]}")
         return None
     print("تم النشر على فيسبوك:", res.get("id"), "(غير منشور للعامة)" if not published else "")
-    return res.get("id")
+    return res.get("post_id") or res.get("id")
 
 
 def facebook_step(locs, state, today):
