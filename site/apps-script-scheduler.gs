@@ -25,7 +25,7 @@ function dispatch_(workflow, inputs) {
   console.log('تم تشغيل ' + workflow);
 }
 
-/** يعمل كل ساعة: أسعار المحروقات + نسخة الطقس الاحتياطية + إعادة محاولة نشرة الطقس */
+/** يعمل كل ساعة: أسعار المحروقات + نسخة الطقس الاحتياطية + إعادة محاولة نشرة الطقس + فيسبوك Green Goal */
 function runFuel() {
   var h = Number(Utilities.formatDate(new Date(), 'Asia/Beirut', 'H'));
   var jobs = [];
@@ -34,6 +34,9 @@ function runFuel() {
   if (h >= 8 && h <= 13) jobs.push(['weather.yml', { mode: 'publish' }]);
   // نسخة احتياطية لصفحة الطقس المباشر
   else if (h >= 6 && h <= 23) jobs.push(['weather.yml', { mode: 'snapshot' }]);
+  // صفحة Green Goal على فيسبوك: السكربت ينشر منشوراً واحداً على الأكثر،
+  // بحدّ 4 في اليوم وبفاصل ساعتين ونصف (مباريات اليوم صباحاً ثم الأخبار)
+  if (h >= 9 && h <= 21) jobs.push(['greengoal.yml', { mode: 'facebook' }]);
   jobs.forEach(function (j) {
     try { dispatch_(j[0], j[1]); } catch (e) { console.error(e); }
   });

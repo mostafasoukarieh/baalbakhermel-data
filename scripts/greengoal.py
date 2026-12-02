@@ -10,9 +10,12 @@
   publish   ينشر الأخبار الجديدة (مرة واحدة لكل خبر)، وينشئ تدوينة مباريات اليوم أو يحدّثها
   preview   يكتب greengoal/_preview/*.html لمعاينة التدوينات محلياً
   check     يتأكد من الوصول إلى مدونة Green Goal ويعرض آخر التدوينات ووسومها
+  facebook  ينشر على صفحة Green Goal في فيسبوك منشوراً واحداً على الأكثر في كل تشغيل
+            (مباريات اليوم صباحاً ثم الأخبار)، بحدّ أقصى 4 منشورات في اليوم وبفاصل ساعتين ونصف
+  fbtest    مثل facebook لكن المنشور مخفي (published=false) ولا يُسجَّل في الحالة
 """
-import hashlib, html, json, os, re, sys, urllib.parse
-from datetime import datetime
+import hashlib, html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
@@ -478,7 +481,165 @@ def cmd_publish():
     save_json(STATE_FILE, state)
 
 
+# ---------------------------------------------------------------- فيسبوك
+
+FB_STATE = os.path.join(ROOT, "fb.json")
+FB_MAX_PER_DAY = 4            # مباريات اليوم + 3 أخبار
+FB_GAP_MIN = 150              # أقل فاصل بين منشورين (دقائق)
+FB_HOURS = (8, 22)            # لا نشر قبل 8 صباحاً ولا بعد 10 ليلاً
+FB_MATCHES_UNTIL = 18         # منشور مباريات اليوم لا يُنشر بعد السادسة مساءً
+FB_BANNED = ["إسرائيل", "اسرائيل", "الإسرائيلي", "الاسرائيلي"]
+FB_SCOPE_TITLE = {"بعلبك-الهرمل": "🏟️ بعلبك-الهرمل", "محلية": "🇱🇧 لبنان", "دولية": "🌍 العالم"}
+FB_FOOTER = ("\n\n⚽ Green Goal Arena – الجديدة، حسكتا"
+             "\n📞 للحجز: 76705190 (اتصال وواتساب)"
+             "\n🔗 التفاصيل والأخبار الكاملة على موقعنا: الرابط في بايو الصفحة")
+
+
+def beirut_now():
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.now(ZoneInfo("Asia/Beirut"))
+    except Exception:
+        return datetime.now(timezone(timedelta(hours=2)))
+
+
+def html_to_text(h):
+    h = re.sub(r"(?is)<h[1-6][^>]*>(.*?)</h[1-6]>", lambda m: "\n\n▪️ " + m.group(1).strip() + "\n", h)
+    h = re.sub(r"(?is)<li[^>]*>(.*?)</li>", lambda m: "\n• " + m.group(1).strip(), h)
+    h = re.sub(r"(?is)</p>|<br\s*/?>|</ul>|</ol>", "\n\n", h)
+    h = re.sub(r"(?s)<[^>]+>", "", h)
+    h = html.unescape(h)
+    h = re.sub(r"[ \t]+", " ", h)
+    h = re.sub(r" *\n *", "\n", h)
+    h = re.sub(r"\n{2,}•", "\n•", h)
+    return re.sub(r"\n{3,}", "\n\n", h).strip()
+
+
+def fb_news_text(d, meta):
+    post = open(os.path.join(d, "post.html"), encoding="utf-8").read()
+    src = "، ".join(s["name"].split(" – ")[0] for s in meta.get("sources", []))
+    src = "، ".join(dict.fromkeys(x.strip() for x in src.split("، ") if x.strip()))
+    return (f"{meta['title']}\n\n{html_to_text(post)}"
+            + (f"\n\nالمصدر: {src}" if src else "") + FB_FOOTER)
+
+
+def fb_matches_text(data):
+    lines = [f"⚽ مباريات اليوم – {ar_date(data['date'], year=False)}"]
+    if data.get("headline"):
+        lines.append(data["headline"])
+    for s in SCOPES:
+        groups = [g for g in data["groups"] if g["scope"] == s and g.get("matches")]
+        if not groups:
+            continue
+        lines.append("\n" + FB_SCOPE_TITLE[s])
+        for g in groups:
+            lines.append(f"🏆 {g['competition']}")
+            for m in g["matches"]:
+                st = m.get("status", "upcoming")
+                if st in ("finished", "live"):
+                    mid = f"{m['home']} {m['home_score']} – {m['away_score']} {m['away']}"
+                    mid += " (انتهت)" if st == "finished" else " (جارية)"
+                else:
+                    mid = f"{m['home']} – {m['away']}"
+                    if st != "upcoming":
+                        mid += f" ({STATUS[st]})"
+                t = m.get("time") if st == "upcoming" and m.get("time") else ""
+                extra = f" 📺 {m['channel']}" if m.get("channel") else ""
+                lines.append(f"• {t + ' ' if t else ''}{mid}{extra}")
+    lines.append("\nالمواعيد بتوقيت بيروت.")
+    return "\n".join(lines) + FB_FOOTER
+
+
+def fb_post_photo(page_id, token, caption, img, published=True):
+    fields = {"caption": caption, "access_token": token}
+    if not published:
+        fields["published"] = "false"
+    url = f"https://graph.facebook.com/{page_id}/photos"
+    if img and os.path.exists(img):
+        boundary = "----gg" + str(int(time.time() * 1000))
+        parts = [f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
+                 for k, v in fields.items()]
+        parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="source"; filename="cover.png"\r\n'
+                     f'Content-Type: image/png\r\n\r\n'.encode() + open(img, "rb").read() + b"\r\n")
+        parts.append(f"--{boundary}--\r\n".encode())
+        body, ctype = b"".join(parts), f"multipart/form-data; boundary={boundary}"
+    else:   # بلا صورة: منشور نصّي
+        url = f"https://graph.facebook.com/{page_id}/feed"
+        fields["message"] = fields.pop("caption")
+        body, ctype = urllib.parse.urlencode(fields).encode(), "application/x-www-form-urlencoded"
+    req = urllib.request.Request(url, method="POST", data=body, headers={"Content-Type": ctype})
+    try:
+        res = json.loads(urllib.request.urlopen(req, timeout=90).read())
+    except urllib.error.HTTPError as err:
+        print(f"فشل النشر على فيسبوك: {err.code} {err.read().decode()[:400]}")
+        return None
+    return res.get("post_id") or res.get("id")
+
+
+def fb_candidate(fb, now):
+    """المنشور التالي: مباريات اليوم أولاً، ثم أحدث خبر لم يُنشر (بعلبك-الهرمل ثم لبنان ثم العالم)."""
+    today = now.strftime("%Y-%m-%d")
+    yesterday = (now - timedelta(days=1)).strftime("%Y-%m-%d")
+    state = load_state()
+    mpath = os.path.join(MATCHES, today + ".json")
+    if (today not in fb["matches"] and now.hour < FB_MATCHES_UNTIL and os.path.exists(mpath)
+            and state["matches"].get(today, {}).get("status") == "LIVE"):
+        data = load_json(mpath)
+        if all_matches(data) and day_phase(data) != "results":
+            return ("matches", today, fb_matches_text(data), os.path.join(MATCHES, today + ".png"))
+    news = [(d, n, m) for d, n, m in news_items()
+            if n[:10] in (today, yesterday) and n not in fb["posts"]
+            and state["posts"].get(n, {}).get("status") == "LIVE"]
+    # اليوم قبل الأمس، ثم بعلبك-الهرمل فلبنان فالعالم، ثم ترتيب الخبر
+    news.sort(key=lambda x: (x[1][:10] != today, SCOPES.index(x[2]["label"]) if x[2]["label"] in SCOPES else 9, x[1]))
+    for d, n, m in news:
+        text = fb_news_text(d, m)
+        if any(w in text for w in FB_BANNED):
+            fb["posts"][n] = {"skipped": "banned-word"}
+            continue
+        return ("news", n, text, os.path.join(d, "cover.png"))
+    return None
+
+
+def cmd_facebook(test=False):
+    page_id, token = os.environ.get("FB_PAGE_ID"), os.environ.get("FB_PAGE_TOKEN")
+    if not (page_id and token):
+        print("أسرار فيسبوك غير موجودة، تخطّي فيسبوك")
+        return
+    now = beirut_now()
+    today = now.strftime("%Y-%m-%d")
+    fb = load_json(FB_STATE) if os.path.exists(FB_STATE) else {}
+    fb.setdefault("posts", {}); fb.setdefault("matches", {}); fb.setdefault("days", {})
+    if not test:
+        if not (FB_HOURS[0] <= now.hour < FB_HOURS[1]):
+            print("خارج ساعات النشر:", now.strftime("%H:%M")); return
+        if fb["days"].get(today, 0) >= FB_MAX_PER_DAY:
+            print("بلغنا الحدّ اليومي:", FB_MAX_PER_DAY); return
+        last = fb.get("last")
+        if last and (now - datetime.fromisoformat(last)).total_seconds() < FB_GAP_MIN * 60:
+            print("آخر منشور كان قبل أقل من", FB_GAP_MIN, "دقيقة"); return
+    c = fb_candidate(fb, now)
+    if not c:
+        print("لا جديد لفيسبوك")
+        save_json(FB_STATE, fb)
+        return
+    kind, key, text, img = c
+    print(f"--- {kind} {key}\n{text}\n---")
+    fid = fb_post_photo(page_id, token, text, img, published=not test)
+    if not fid:
+        return
+    print("تم النشر على فيسبوك:", fid, "(مخفي للتجربة)" if test else "")
+    if test:
+        return
+    (fb["matches"] if kind == "matches" else fb["posts"])[key] = {"fb_id": fid, "at": now.isoformat(timespec="minutes")}
+    fb["days"][today] = fb["days"].get(today, 0) + 1
+    fb["days"] = dict(sorted(fb["days"].items())[-14:])
+    fb["last"] = now.isoformat(timespec="minutes")
+    save_json(FB_STATE, fb)
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "validate"
     {"validate": cmd_validate, "build": cmd_build, "publish": cmd_publish,
-     "preview": cmd_preview, "check": cmd_check, "page": cmd_page}[cmd]()
+     "preview": cmd_preview, "check": cmd_check, "page": cmd_page,
+     "facebook": cmd_facebook, "fbtest": lambda: cmd_facebook(test=True)}[cmd]()
