@@ -1,5 +1,5 @@
 /**
- * مُشغِّل مواعيد «دليل بعلبك والهرمل»
+ * مُشغِّل مواعيد «دليل بعلبك والهرمل» و«Green Goal»
  * يشغّل سكربتات GitHub في مواعيدها لأن الجدولة في GitHub لا تعمل على هذا المستودع.
  *
  * الإعداد مرة واحدة:
@@ -34,8 +34,7 @@ function runFuel() {
   if (h >= 8 && h <= 13) jobs.push(['weather.yml', { mode: 'publish' }]);
   // نسخة احتياطية لصفحة الطقس المباشر
   else if (h >= 6 && h <= 23) jobs.push(['weather.yml', { mode: 'snapshot' }]);
-  // صفحة Green Goal على فيسبوك: السكربت ينشر منشوراً واحداً على الأكثر،
-  // بحدّ 4 في اليوم وبفاصل ساعتين ونصف (مباريات اليوم صباحاً ثم الأخبار)
+  // صفحة Green Goal على فيسبوك: منشور واحد على الأكثر كل مرة، 4 في اليوم، بفاصل ساعتين ونصف
   if (h >= 9 && h <= 21) jobs.push(['greengoal.yml', { mode: 'facebook' }]);
   jobs.forEach(function (j) {
     try { dispatch_(j[0], j[1]); } catch (e) { console.error(e); }
@@ -45,6 +44,11 @@ function runFuel() {
 /** نشرة الطقس اليومية (السكربت نفسه يمنع نشر نشرتين في اليوم نفسه) */
 function runWeather() {
   dispatch_('weather.yml', { mode: 'publish' });
+}
+
+/** يمكن تشغيلها يدوياً لتجربة النشر على صفحة Green Goal فوراً */
+function runGreenGoalFacebook() {
+  dispatch_('greengoal.yml', { mode: 'facebook' });
 }
 
 /** شغّلها مرة واحدة فقط لإنشاء المواعيد */
