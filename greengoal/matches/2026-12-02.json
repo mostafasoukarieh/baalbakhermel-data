@@ -1,8 +1,8 @@
 {
   "date": "2026-12-02",
-  "final": false,
-  "updated": "18:50",
-  "headline": "قمة برشلونة وأتلتيكو مدريد، وريال مدريد في سان سيباستيان، وجولة كاملة في الدوري الإنكليزي، وشابات لبنان أمام العراق",
+  "final": true,
+  "updated": "00:55",
+  "headline": "برشلونة يتغلّب على أتلتيكو 2-1، وريال مدريد يكتسح سوسيداد برباعية، وشابات لبنان إلى نهائي غرب آسيا بثلاثية في مرمى العراق",
   "groups": [
     {
       "scope": "محلية",
@@ -12,10 +12,12 @@
           "time": "19:00",
           "home": "لبنان",
           "away": "العراق",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "العقبة – الأردن",
           "channel": "",
-          "note": "الثامنة مساءً بتوقيت الأردن"
+          "note": "لبنان إلى النهائي أمام فلسطين الجمعة 4 كانون الأول",
+          "home_score": 3,
+          "away_score": 0
         }
       ]
     },
@@ -27,19 +29,23 @@
           "time": "20:00",
           "home": "ريال سوسيداد",
           "away": "ريال مدريد",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 1",
-          "note": ""
+          "note": "",
+          "home_score": 0,
+          "away_score": 4
         },
         {
           "time": "22:30",
           "home": "برشلونة",
           "away": "أتلتيكو مدريد",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 1",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 1
         }
       ]
     },
@@ -51,73 +57,89 @@
           "time": "21:30",
           "home": "تشيلسي",
           "away": "كريستال بالاس",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 5",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 1
         },
         {
           "time": "21:30",
           "home": "ليفربول",
           "away": "سندرلاند",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 4",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 1
         },
         {
           "time": "21:30",
           "home": "مانشستر سيتي",
           "away": "ليدز يونايتد",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 6",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 0
         },
         {
           "time": "21:30",
           "home": "هال سيتي",
           "away": "نوتنغهام فورست",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 9",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 1
         },
         {
           "time": "22:15",
           "home": "برنتفورد",
           "away": "أرسنال",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 3",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 1
         },
         {
           "time": "22:15",
           "home": "نيوكاسل يونايتد",
           "away": "مانشستر يونايتد",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 2",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 1
         },
         {
           "time": "22:15",
           "home": "أستون فيلا",
           "away": "إيفرتون",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 8",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 1
         },
         {
           "time": "22:15",
           "home": "بورنموث",
           "away": "برايتون",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 7",
-          "note": ""
+          "note": "",
+          "home_score": 0,
+          "away_score": 0
         }
       ]
     },
@@ -129,37 +151,45 @@
           "time": "19:00",
           "home": "باير ليفركوزن",
           "away": "لايبزيغ",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "أبوظبي الرياضية",
-          "note": ""
+          "note": "بعد التمديد (3-3 في الوقت الأصلي)",
+          "home_score": 4,
+          "away_score": 5
         },
         {
           "time": "19:00",
           "home": "كايزرسلاوترن",
           "away": "فرايبورغ",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "أبوظبي الرياضية",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 2
         },
         {
           "time": "21:45",
           "home": "آينتراخت فرانكفورت",
           "away": "بوروسيا دورتموند",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "أبوظبي الرياضية",
-          "note": ""
+          "note": "",
+          "home_score": 5,
+          "away_score": 2
         },
         {
           "time": "21:45",
           "home": "بوخوم",
           "away": "أوغسبورغ",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "أبوظبي الرياضية",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 2
         }
       ]
     },
@@ -171,10 +201,12 @@
           "time": "22:00",
           "home": "كومو",
           "away": "كريمونيزي",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "MBC",
-          "note": ""
+          "note": "",
+          "home_score": 0,
+          "away_score": 2
         }
       ]
     }
@@ -199,6 +231,34 @@
     {
       "name": "اتحاد غرب آسيا – اكتمال عقد المتأهلين إلى نصف النهائي",
       "url": "https://the-waff.com/archives/14006"
+    },
+    {
+      "name": "اتحاد غرب آسيا – لبنان وفلسطين إلى نهائي بطولة الشابات",
+      "url": "https://the-waff.com/archives/14019"
+    },
+    {
+      "name": "ESPN – برشلونة 2-1 أتلتيكو مدريد",
+      "url": "https://www.espn.co.uk/football/match/_/gameId/401882700"
+    },
+    {
+      "name": "ESPN – ريال سوسيداد 0-4 ريال مدريد",
+      "url": "https://www.espn.co.uk/football/match/_/gameId/401882698"
+    },
+    {
+      "name": "101 Great Goals – نتائج الدوري الإنكليزي 2 كانون الأول",
+      "url": "https://www.101greatgoals.com/football/premier-league/premier-league-round-up-chelsea-stun-crystal-palace-aston-villa-beat-everton/"
+    },
+    {
+      "name": "SRF – ثمن نهائي كأس ألمانيا",
+      "url": "https://www.srf.ch/sport/fussball/internationale-ligen/achtelfinals-im-dfb-pokal-frankfurt-eliminiert-dortmund-rieder-schiesst-augsburg-weiter"
+    },
+    {
+      "name": "Der Standard – فرانكفورت يُقصي دورتموند ولايبزيغ يُقصي ليفركوزن",
+      "url": "https://www.derstandard.de/story/3000000352298/frankfurt-warf-bvb-aus-cup-leipzig-schaltete-bayer-ausleipzig-wirft-leverkusen-in-packender-partie-aus-dfb-pokal"
+    },
+    {
+      "name": "ANSA – كريمونيزي يُقصي كومو",
+      "url": "https://www.ansa.it/sito/notizie/sport/2026/12/02/coppa-italia-como-battuto-2-0-la-cremonese-ai-quarti_19f35209-c1b8-45b9-aeb6-9ed706748969.html"
     }
   ]
 }
