@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-03",
+  "final": false,
+  "updated": "09:20",
+  "headline": "البرازيل والمغرب في ثمن نهائي مونديال الناشئين، ويوفنتوس مع ساسوولو في كأس إيطاليا، وثلاث مباريات في الدوري اللبناني",
+  "groups": [
+    {
+      "scope": "محلية",
+      "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى",
+      "matches": [
+        {"time": "", "home": "الأنصار", "away": "جويا", "status": "upcoming", "venue": "جونيه", "channel": "", "note": "الموعد لم يتأكد بعد"},
+        {"time": "", "home": "النجمة", "away": "الرياضي العباسية", "status": "upcoming", "venue": "", "channel": "", "note": "الموعد لم يتأكد بعد"},
+        {"time": "", "home": "شباب الساحل", "away": "طرابلس", "status": "upcoming", "venue": "", "channel": "", "note": "الموعد لم يتأكد بعد"}
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "كأس العالم للناشئين (تحت 17 سنة) – ثمن النهائي",
+      "matches": [
+        {"time": "15:00", "home": "إيطاليا", "away": "بلجيكا", "status": "upcoming", "venue": "قطر", "channel": "الكاس", "note": ""},
+        {"time": "16:00", "home": "كرواتيا", "away": "الأرجنتين", "status": "upcoming", "venue": "قطر", "channel": "الكاس", "note": ""},
+        {"time": "17:00", "home": "البرازيل", "away": "المغرب", "status": "upcoming", "venue": "قطر", "channel": "الكاس 1", "note": ""},
+        {"time": "18:00", "home": "إسبانيا", "away": "إيرلندا", "status": "upcoming", "venue": "قطر", "channel": "الكاس", "note": ""}
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإنكليزي الممتاز",
+      "matches": [
+        {"time": "22:00", "home": "توتنهام", "away": "فولهام", "status": "upcoming", "venue": "ملعب توتنهام هوتسبر – لندن", "channel": "beIN Sports 1", "note": ""}
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "كأس إيطاليا – ثمن النهائي",
+      "matches": [
+        {"time": "22:00", "home": "يوفنتوس", "away": "ساسوولو", "status": "upcoming", "venue": "أليانز ستاديوم – تورينو", "channel": "MBC Action", "note": ""}
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري السعودي للمحترفين",
+      "matches": [
+        {"time": "16:40", "home": "الشباب", "away": "الاتفاق", "status": "upcoming", "venue": "", "channel": "ثمانية", "note": ""},
+        {"time": "16:45", "home": "التعاون", "away": "أبها", "status": "upcoming", "venue": "", "channel": "ثمانية", "note": ""},
+        {"time": "19:30", "home": "الهلال", "away": "الدرعية", "status": "upcoming", "venue": "", "channel": "ثمانية", "note": ""}
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "كأس ملك إسبانيا – الدور الثاني",
+      "matches": [
+        {"time": "20:00", "home": "أتلتيكو باسو", "away": "إشبيلية", "status": "upcoming", "venue": "", "channel": "MBC شاهد", "note": ""},
+        {"time": "20:00", "home": "ريال أفيلا", "away": "خيتافي", "status": "upcoming", "venue": "", "channel": "MBC شاهد", "note": ""},
+        {"time": "22:00", "home": "ريال خاين", "away": "فالنسيا", "status": "upcoming", "venue": "", "channel": "MBC شاهد", "note": ""}
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإماراتي",
+      "matches": [
+        {"time": "17:25", "home": "الجزيرة", "away": "العين", "status": "upcoming", "venue": "", "channel": "", "note": ""}
+      ]
+    }
+  ],
+  "sources": [
+    {"name": "Goal – جدول مباريات الخميس 3 كانون الأول", "url": "https://www.goal.com/ar-eg/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-3-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt8d0c755e5f506b85"},
+    {"name": "المشهد – مباريات الخميس 3 كانون الأول", "url": "https://www.almashhad.news/news/511030"},
+    {"name": "أهل مصر – مواعيد مباريات الخميس", "url": "https://ahlmasrnews.com/news/sport/13508936/"},
+    {"name": "صحيفة 24 – الجولة 14 من الدوري السعودي", "url": "https://sah24.co/show772619577.html"},
+    {"name": "يوفنتوس – موعد ثمن نهائي كأس إيطاليا", "url": "https://www.juventus.com/en/news/articles/coppa-italia-2026-27-date-and-kick-off-time-for-juventus-round-of-16-tie"},
+    {"name": "GidStats – توتنهام وفولهام", "url": "https://gidstats.com/football/premier-league/2026-12-03-1557496-tottenham-vs-fulham/"},
+    {"name": "الأخبار – لقاء الأسبوع في جونيه: الأنصار وجويا", "url": "https://www.al-akhbar.com/NewspaperArticles/sports/912270/"}
+  ]
+}
