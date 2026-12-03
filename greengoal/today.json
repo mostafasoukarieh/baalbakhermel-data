@@ -1,8 +1,8 @@
 {
   "date": "2026-12-03",
-  "final": false,
-  "updated": "18:50",
-  "headline": "إيطاليا والأرجنتين إلى ربع نهائي مونديال الناشئين، والنجمة والأنصار يفوزان في الدوري اللبناني، ويوفنتوس مع ساسوولو الليلة",
+  "final": true,
+  "updated": "00:55",
+  "headline": "الهلال يعزّز صدارة الدوري السعودي بثلاثية، ويوفنتوس إلى ربع نهائي كأس إيطاليا، والنجمة والأنصار يفوزان في الدوري اللبناني",
   "groups": [
     {
       "scope": "محلية",
@@ -37,7 +37,7 @@
           "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": "النتيجة لم تتأكد بعد"
+          "note": "انتهت المباراة والنتيجة لم تتأكد من مصدرين بعد"
         }
       ]
     },
@@ -71,19 +71,23 @@
           "time": "17:00",
           "home": "البرازيل",
           "away": "المغرب",
-          "status": "unknown",
+          "status": "finished",
           "venue": "قطر",
           "channel": "الكاس 1",
-          "note": "النتيجة النهائية تُثبَّت في تحديث منتصف الليل"
+          "note": "الهدفان: كاراميكو ورودريغو جونيور – البرازيل إلى ربع النهائي",
+          "home_score": 2,
+          "away_score": 0
         },
         {
           "time": "18:00",
           "home": "إسبانيا",
           "away": "إيرلندا",
-          "status": "unknown",
+          "status": "finished",
           "venue": "قطر",
           "channel": "الكاس",
-          "note": "المباراة جارية – النتيجة في تحديث منتصف الليل"
+          "note": "إسبانيا إلى ربع النهائي لملاقاة الأرجنتين",
+          "home_score": 1,
+          "away_score": 0
         }
       ]
     },
@@ -95,10 +99,12 @@
           "time": "22:00",
           "home": "توتنهام",
           "away": "فولهام",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "ملعب توتنهام هوتسبر – لندن",
           "channel": "beIN Sports 1",
-          "note": ""
+          "note": "هدف فولهام: رودريغو مونيز – التعادل: لوكاس بيرغفال",
+          "home_score": 1,
+          "away_score": 1
         }
       ]
     },
@@ -110,10 +116,12 @@
           "time": "22:00",
           "home": "يوفنتوس",
           "away": "ساسوولو",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "أليانز ستاديوم – تورينو",
           "channel": "MBC Action",
-          "note": ""
+          "note": "هدفا يوفنتوس: دوغلاس لويز وكولو مواني (ركلة جزاء) – يوفنتوس إلى ربع النهائي",
+          "home_score": 2,
+          "away_score": 1
         }
       ]
     },
@@ -136,19 +144,23 @@
           "time": "16:45",
           "home": "التعاون",
           "away": "أبها",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "ثمانية",
-          "note": "النتيجة لم تتأكد بعد"
+          "note": "الأهداف: حمد الله والمهديوي للتعاون، نكودو لأبها – أول فوز للتعاون هذا الموسم",
+          "home_score": 2,
+          "away_score": 1
         },
         {
           "time": "19:30",
           "home": "الهلال",
           "away": "الدرعية",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "ثمانية",
-          "note": ""
+          "note": "ثنائية لمارتينيلي وهدف لواتكينز – الهلال يعزّز الصدارة",
+          "home_score": 3,
+          "away_score": 0
         }
       ]
     },
@@ -160,28 +172,34 @@
           "time": "20:00",
           "home": "أتلتيكو باسو",
           "away": "إشبيلية",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "MBC شاهد",
-          "note": ""
+          "note": "إشبيلية يتأهل – ثلاثية لروبي أور",
+          "home_score": 1,
+          "away_score": 8
         },
         {
           "time": "20:00",
           "home": "ريال أفيلا",
           "away": "خيتافي",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "MBC شاهد",
-          "note": ""
+          "note": "الهدف: موها ندياي – خيتافي يودّع الكأس",
+          "home_score": 1,
+          "away_score": 0
         },
         {
           "time": "22:00",
           "home": "ريال خاين",
           "away": "فالنسيا",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "MBC شاهد",
-          "note": ""
+          "note": "فالنسيا يتأهل",
+          "home_score": 0,
+          "away_score": 2
         }
       ]
     },
@@ -193,10 +211,12 @@
           "time": "17:25",
           "home": "الجزيرة",
           "away": "العين",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": "النتيجة لم تتأكد بعد"
+          "note": "هدفا الجزيرة: روبن فيليب وتاليسكا، هدف العين: بابا إيلو",
+          "home_score": 2,
+          "away_score": 1
         }
       ]
     }
@@ -265,9 +285,69 @@
     {
       "name": "بطولات – هدف فوز الشباب على الاتفاق 1-0",
       "url": "https://www.btolat.com/video/96727"
+    },
+    {
+      "name": "Sky Sport – يوفنتوس 2-1 ساسوولو",
+      "url": "https://sport.sky.it/calcio/coppa-italia/partite/2026/ottavi/juventus-sassuolo/risultato-gol"
+    },
+    {
+      "name": "ANSA – يوفنتوس إلى ربع النهائي",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/03/coppa-italia-sassuolo-battuto-2-1-la-juventus-ai-quarti_a5fec188-d424-4185-ac9f-3374e6c6ef5d.html"
+    },
+    {
+      "name": "Sky Sports – توتنهام 1-1 فولهام",
+      "url": "https://www.skysports.com/football/spurs-vs-fulham/report/559573"
+    },
+    {
+      "name": "ESPN – توتنهام 1-1 فولهام",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401878749"
+    },
+    {
+      "name": "Le360 – البرازيل 2-0 المغرب",
+      "url": "https://es.le360.ma/deportes/mundial-sub-17-marruecos-cae-ante-brasil-y-se-despide-de-la-competicion_CR3XQXUHVNAUVEOSIY26K5Y6UE/"
+    },
+    {
+      "name": "Meridiano – نتائج ثمن نهائي مونديال الناشئين",
+      "url": "https://meridiano.net/futbol/futbol-internacional/mundial-sub-17-mira-las-cuatro-potencias-clasificadas-a-cuartos-de-final-202612314160"
+    },
+    {
+      "name": "El Crack – نتائج ثمن نهائي مونديال الناشئين",
+      "url": "https://elcrackdeportes.com/2026/12/resultado-primera-jornada-octavos-final-mundial-sub17"
+    },
+    {
+      "name": "عاجل – الهلال 3-0 الدرعية",
+      "url": "https://ajel.sa/sports/k5im0l9y2"
+    },
+    {
+      "name": "سبق – الهلال يحكم قبضته على الصدارة",
+      "url": "https://sabq.org/article/xxso7t6"
+    },
+    {
+      "name": "عاجل – التعاون 2-1 أبها",
+      "url": "https://ajel.sa/sports/38qtpnu22"
+    },
+    {
+      "name": "صدى – التعاون يهزم أبها",
+      "url": "https://slaati.com/2026/12/03/p2884096.html"
+    },
+    {
+      "name": "الإمارات 24 – الجزيرة 2-1 العين",
+      "url": "https://emirates24.net/sports/0312/145044/"
+    },
+    {
+      "name": "فيتو – الجزيرة 2-1 العين",
+      "url": "https://www.vetogate.com/5783847"
+    },
+    {
+      "name": "Infobae (EFE) – نتائج كأس ملك إسبانيا",
+      "url": "https://www.infobae.com/america/agencias/2026/12/03/cronica-el-avila-anade-al-getafe-otro-primera-eliminado-en-copa-del-rey/"
+    },
+    {
+      "name": "El Español – ريال أفيلا يقصي خيتافي",
+      "url": "https://www.elespanol.com/deportes/futbol/20261203/real-avila-hace-favor-getafe-septimo-equipo-primera-eliminado-copa/1003744483390_0.html"
     }
   ],
   "post_url": "https://www.greengoal.net/2026/12/3-2026.html",
-  "title": "مباريات اليوم الخميس 3 كانون الأول 2026: النتائج أولاً بأول",
-  "phase": "partial"
+  "title": "نتائج مباريات الخميس 3 كانون الأول 2026",
+  "phase": "results"
 }
