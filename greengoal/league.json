@@ -1,7 +1,7 @@
 {
   "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى",
   "season": "2026-2027",
-  "updated": "2026-11-30 08:35",
+  "updated": "2026-12-03 08:45",
   "standings": [
     {
       "team": "الصفاء",
@@ -240,15 +240,15 @@
       },
       {
         "date": "2026-12-04",
-        "home": "الحكمة",
-        "away": "الإخاء الأهلي عاليه",
+        "home": "العهد",
+        "away": "الصفاء",
         "status": "upcoming",
         "note": "الموعد لم يتأكد بعد"
       },
       {
-        "date": "2026-12-04",
-        "home": "العهد",
-        "away": "الصفاء",
+        "date": "2026-12-05",
+        "home": "الحكمة",
+        "away": "الإخاء الأهلي عاليه",
         "status": "upcoming",
         "note": "الموعد لم يتأكد بعد"
       }
@@ -314,6 +314,26 @@
     {
       "name": "365Scores",
       "url": "https://www.365scores.com/ar/football/league/premier-league-566/standings"
+    },
+    {
+      "name": "FlashScore",
+      "url": "https://www.flashscoreusa.com/soccer/lebanon/premier-league/fixtures/"
+    },
+    {
+      "name": "LiveSoccerTV",
+      "url": "https://www.livesoccertv.com/schedules/2026-12-03/"
+    },
+    {
+      "name": "LiveSoccerTV",
+      "url": "https://www.livesoccertv.com/schedules/2026-12-04/"
+    },
+    {
+      "name": "Soccerway",
+      "url": "https://us.soccerway.com/game/al-ansar-0nBNQR0n/jwayya-sc-ngjsT3hU/"
+    },
+    {
+      "name": "الأخبار",
+      "url": "https://www.al-akhbar.com/NewspaperArticles/sports/912270/"
     }
   ]
 }
