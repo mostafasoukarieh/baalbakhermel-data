@@ -1,7 +1,7 @@
 {
   "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى",
   "season": "2026-2027",
-  "updated": "2026-12-03 08:45",
+  "updated": "2026-12-03 16:40",
   "standings": [
     {
       "team": "الصفاء",
@@ -14,6 +14,16 @@
       "pts": 19
     },
     {
+      "team": "النجمة",
+      "p": 8,
+      "w": 5,
+      "d": 3,
+      "l": 0,
+      "gf": 14,
+      "ga": 5,
+      "pts": 18
+    },
+    {
       "team": "جويا",
       "p": 8,
       "w": 5,
@@ -22,16 +32,6 @@
       "gf": 17,
       "ga": 6,
       "pts": 16
-    },
-    {
-      "team": "النجمة",
-      "p": 7,
-      "w": 4,
-      "d": 3,
-      "l": 0,
-      "gf": 10,
-      "ga": 4,
-      "pts": 15
     },
     {
       "team": "الأنصار",
@@ -105,12 +105,12 @@
     },
     {
       "team": "الرياضي العباسية",
-      "p": 7,
+      "p": 8,
       "w": 0,
       "d": 4,
-      "l": 3,
-      "gf": 4,
-      "ga": 7,
+      "l": 4,
+      "gf": 5,
+      "ga": 11,
       "pts": 4
     },
     {
@@ -214,22 +214,23 @@
         "date": "2026-12-03",
         "home": "النجمة",
         "away": "الرياضي العباسية",
-        "status": "upcoming",
-        "note": "الموعد لم يتأكد بعد"
+        "status": "finished",
+        "home_score": 4,
+        "away_score": 1
       },
       {
         "date": "2026-12-03",
         "home": "شباب الساحل",
         "away": "طرابلس",
-        "status": "upcoming",
-        "note": "الموعد لم يتأكد بعد"
+        "status": "unknown",
+        "note": "النتيجة لم تتأكد بعد"
       },
       {
         "date": "2026-12-03",
         "home": "الأنصار",
         "away": "جويا",
-        "status": "upcoming",
-        "note": "الموعد لم يتأكد بعد"
+        "status": "unknown",
+        "note": "النتيجة لم تتأكد بعد"
       },
       {
         "date": "2026-12-04",
@@ -334,6 +335,14 @@
     {
       "name": "الأخبار",
       "url": "https://www.al-akhbar.com/NewspaperArticles/sports/912270/"
+    },
+    {
+      "name": "MTV Lebanon",
+      "url": "https://www.mtv.com.lb/news/1764566"
+    },
+    {
+      "name": "BeSoccer",
+      "url": "https://www.besoccer.com/competition/info/premier_league_lebanon"
     }
   ]
 }
