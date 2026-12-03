@@ -1,8 +1,8 @@
 {
   "date": "2026-12-03",
   "final": false,
-  "updated": "09:20",
-  "headline": "البرازيل والمغرب في ثمن نهائي مونديال الناشئين، ويوفنتوس مع ساسوولو في كأس إيطاليا، وثلاث مباريات في الدوري اللبناني",
+  "updated": "18:50",
+  "headline": "إيطاليا والأرجنتين إلى ربع نهائي مونديال الناشئين، والنجمة والأنصار يفوزان في الدوري اللبناني، ويوفنتوس مع ساسوولو الليلة",
   "groups": [
     {
       "scope": "محلية",
@@ -12,28 +12,32 @@
           "time": "",
           "home": "الأنصار",
           "away": "جويا",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "جونيه",
           "channel": "",
-          "note": "الموعد لم يتأكد بعد"
+          "note": "جويا أكمل بعشرة لاعبين",
+          "home_score": 1,
+          "away_score": 0
         },
         {
           "time": "",
           "home": "النجمة",
           "away": "الرياضي العباسية",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": "الموعد لم يتأكد بعد"
+          "note": "",
+          "home_score": 4,
+          "away_score": 1
         },
         {
           "time": "",
           "home": "شباب الساحل",
           "away": "طرابلس",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": "الموعد لم يتأكد بعد"
+          "note": "النتيجة لم تتأكد بعد"
         }
       ]
     },
@@ -45,37 +49,41 @@
           "time": "15:00",
           "home": "إيطاليا",
           "away": "بلجيكا",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "قطر",
           "channel": "الكاس",
-          "note": ""
+          "note": "الهدفان: كروتشي وبونيفاتسي – إيطاليا إلى ربع النهائي",
+          "home_score": 2,
+          "away_score": 0
         },
         {
           "time": "16:00",
           "home": "كرواتيا",
           "away": "الأرجنتين",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "قطر",
           "channel": "الكاس",
-          "note": ""
+          "note": "الأرجنتين إلى ربع النهائي",
+          "home_score": 2,
+          "away_score": 4
         },
         {
           "time": "17:00",
           "home": "البرازيل",
           "away": "المغرب",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "قطر",
           "channel": "الكاس 1",
-          "note": ""
+          "note": "النتيجة النهائية تُثبَّت في تحديث منتصف الليل"
         },
         {
           "time": "18:00",
           "home": "إسبانيا",
           "away": "إيرلندا",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "قطر",
           "channel": "الكاس",
-          "note": ""
+          "note": "المباراة جارية – النتيجة في تحديث منتصف الليل"
         }
       ]
     },
@@ -117,19 +125,21 @@
           "time": "16:40",
           "home": "الشباب",
           "away": "الاتفاق",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "ثمانية",
-          "note": ""
+          "note": "الهدف: كاراسكو من ركلة جزاء",
+          "home_score": 1,
+          "away_score": 0
         },
         {
           "time": "16:45",
           "home": "التعاون",
           "away": "أبها",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "ثمانية",
-          "note": ""
+          "note": "النتيجة لم تتأكد بعد"
         },
         {
           "time": "19:30",
@@ -183,10 +193,10 @@
           "time": "17:25",
           "home": "الجزيرة",
           "away": "العين",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "النتيجة لم تتأكد بعد"
         }
       ]
     }
@@ -219,9 +229,45 @@
     {
       "name": "الأخبار – لقاء الأسبوع في جونيه: الأنصار وجويا",
       "url": "https://www.al-akhbar.com/NewspaperArticles/sports/912270/"
+    },
+    {
+      "name": "MTV – النجمة 4-1 الرياضي العباسية",
+      "url": "https://www.mtv.com.lb/news/1764566"
+    },
+    {
+      "name": "MTV – الأنصار 1-0 جويا",
+      "url": "https://www.mtv.com.lb/news/1764577"
+    },
+    {
+      "name": "الصدى (elsport) – جويا بعشرة لاعبين يسقط أمام الأنصار",
+      "url": "https://elsport.com/news/show/804064"
+    },
+    {
+      "name": "Sky Sport Italia – إيطاليا 2-0 بلجيكا",
+      "url": "https://sport.sky.it/calcio/mondiali/2026/12/03/italia-belgio-mondiali-under-17-ottavi-risultato-gol"
+    },
+    {
+      "name": "Eurosport – إيطاليا 2-0 بلجيكا",
+      "url": "https://www.eurosport.it/calcio/mondiali-under-17-litalia-non-si-ferma-piu-2-0-al-belgio-nel-segno-di-croci-e-bonifazi-e-ai-quarti-di-finale_sto23361238/story.shtml"
+    },
+    {
+      "name": "Infobae – الأرجنتين 4-2 كرواتيا",
+      "url": "https://www.infobae.com/deportes/2026/12/03/mundial-sub-17-argentina-buscara-el-pase-a-cuartos-de-final-ante-croacia/"
+    },
+    {
+      "name": "C5N – الأرجنتين 4-2 كرواتيا",
+      "url": "https://www.c5n.com/deportes/la-seleccion-argentina-clasifico-los-cuartos-final-del-mundial-sub-17-vencio-4-2-croacia-n255999"
+    },
+    {
+      "name": "سبورت السعودية – الشباب 1-0 الاتفاق",
+      "url": "https://www.sportksa.net/main/archives/508566"
+    },
+    {
+      "name": "بطولات – هدف فوز الشباب على الاتفاق 1-0",
+      "url": "https://www.btolat.com/video/96727"
     }
   ],
   "post_url": "https://www.greengoal.net/2026/12/3-2026.html",
-  "title": "مباريات اليوم الخميس 3 كانون الأول 2026",
-  "phase": "fixtures"
+  "title": "مباريات اليوم الخميس 3 كانون الأول 2026: النتائج أولاً بأول",
+  "phase": "partial"
 }
