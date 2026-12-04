@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-04",
+  "final": false,
+  "updated": "09:05",
+  "headline": "شابات لبنان أمام فلسطين في نهائي غرب آسيا، وقمة العهد والصفاء في بطولة فانتازيا، والنصر يستقبل القادسية",
+  "groups": [
+    {"scope": "محلية", "competition": "بطولة اتحاد غرب آسيا للشابات – النهائي",
+     "matches": [
+       {"time": "19:00", "home": "لبنان", "away": "فلسطين", "status": "upcoming", "venue": "ستاد العقبة – الأردن", "channel": "", "note": ""}
+     ]},
+    {"scope": "محلية", "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى",
+     "matches": [
+       {"time": "", "home": "العهد", "away": "الصفاء", "status": "upcoming", "venue": "", "channel": "", "note": "الموعد لم يتأكد بعد"},
+       {"time": "", "home": "المبرة", "away": "التضامن صور", "status": "upcoming", "venue": "", "channel": "", "note": "الموعد لم يتأكد بعد"}
+     ]},
+    {"scope": "دولية", "competition": "الدوري الإسباني",
+     "matches": [
+       {"time": "22:00", "home": "ألافيس", "away": "إسبانيول", "status": "upcoming", "venue": "", "channel": "beIN Sports HD 3", "note": ""}
+     ]},
+    {"scope": "دولية", "competition": "الدوري الإيطالي",
+     "matches": [
+       {"time": "21:45", "home": "بولونيا", "away": "روما", "status": "upcoming", "venue": "", "channel": "", "note": ""}
+     ]},
+    {"scope": "دولية", "competition": "الدوري الألماني",
+     "matches": [
+       {"time": "21:30", "home": "بايرن ميونيخ", "away": "بادربورن", "status": "upcoming", "venue": "", "channel": "", "note": ""}
+     ]},
+    {"scope": "دولية", "competition": "الدوري الفرنسي",
+     "matches": [
+       {"time": "21:45", "home": "تولوز", "away": "باريس سان جيرمان", "status": "upcoming", "venue": "", "channel": "beIN Sports HD 2", "note": ""}
+     ]},
+    {"scope": "دولية", "competition": "الدوري السعودي للمحترفين",
+     "matches": [
+       {"time": "14:40", "home": "نيوم", "away": "الخلود", "status": "upcoming", "venue": "", "channel": "", "note": ""},
+       {"time": "14:55", "home": "الخليج", "away": "الاتحاد", "status": "upcoming", "venue": "", "channel": "", "note": ""},
+       {"time": "17:15", "home": "الأهلي", "away": "الفيصلي", "status": "upcoming", "venue": "", "channel": "", "note": ""},
+       {"time": "19:30", "home": "النصر", "away": "القادسية", "status": "upcoming", "venue": "الأول بارك – الرياض", "channel": "", "note": ""}
+     ]},
+    {"scope": "دولية", "competition": "كأس العالم للناشئين (تحت 17 سنة) – ثمن النهائي",
+     "matches": [
+       {"time": "15:00", "home": "مالي", "away": "فنزويلا", "status": "upcoming", "venue": "قطر", "channel": "", "note": ""},
+       {"time": "16:00", "home": "اليونان", "away": "السنغال", "status": "upcoming", "venue": "قطر", "channel": "", "note": ""},
+       {"time": "17:00", "home": "صربيا", "away": "فرنسا", "status": "upcoming", "venue": "قطر", "channel": "", "note": ""},
+       {"time": "18:00", "home": "اليابان", "away": "كولومبيا", "status": "upcoming", "venue": "قطر", "channel": "", "note": ""}
+     ]},
+    {"scope": "دولية", "competition": "دوري أبطال أفريقيا",
+     "matches": [
+       {"time": "21:00", "home": "مولودية الجزائر", "away": "الزمالك", "status": "upcoming", "venue": "", "channel": "beIN Sports HD 1", "note": ""}
+     ]},
+    {"scope": "دولية", "competition": "الدوري التركي",
+     "matches": [
+       {"time": "19:00", "home": "غلطة سراي", "away": "ريزه سبور", "status": "upcoming", "venue": "", "channel": "", "note": ""}
+     ]}
+  ],
+  "sources": [
+    {"name": "اليوم السابع – مواعيد مباريات الجمعة 4-12-2026", "url": "https://www.youm7.com/story/2026/12/4/%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-4-12-2026-%D9%88%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9/7641815"},
+    {"name": "LiveSoccerTV – جدول الجمعة 4 كانون الأول", "url": "https://www.livesoccertv.com/schedules/2026-12-04/"},
+    {"name": "365Scores – موعد النصر والقادسية", "url": "https://www.365scores.com/ar/news/magazine/%D9%85%D9%88%D8%B9%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%B6%D8%AF-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9-2/"},
+    {"name": "اتحاد غرب آسيا لكرة القدم", "url": "https://the-waff.com/archives/14019"}
+  ]
+}
