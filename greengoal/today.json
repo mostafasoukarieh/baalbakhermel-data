@@ -1,8 +1,8 @@
 {
   "date": "2026-12-04",
   "final": false,
-  "updated": "09:05",
-  "headline": "شابات لبنان أمام فلسطين في نهائي غرب آسيا، وقمة العهد والصفاء في بطولة فانتازيا، والنصر يستقبل القادسية",
+  "updated": "18:45",
+  "headline": "شابات لبنان أمام فلسطين في نهائي غرب آسيا، والعهد والصفاء يتعادلان 2-2 في قمة بطولة فانتازيا",
   "groups": [
     {
       "scope": "محلية",
@@ -24,22 +24,24 @@
       "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى",
       "matches": [
         {
-          "time": "",
+          "time": "16:00",
           "home": "العهد",
           "away": "الصفاء",
-          "status": "upcoming",
-          "venue": "",
+          "status": "finished",
+          "venue": "ملعب محمد سعيد سعد – جويا",
           "channel": "",
-          "note": "الموعد لم يتأكد بعد"
+          "note": "حسين عز الدين ومحمد ناصر للعهد",
+          "home_score": 2,
+          "away_score": 2
         },
         {
           "time": "",
           "home": "المبرة",
           "away": "التضامن صور",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": "الموعد لم يتأكد بعد"
+          "note": "انتهت ولم تتأكد النتيجة من مصدرين بعد"
         }
       ]
     },
@@ -111,28 +113,32 @@
           "time": "14:40",
           "home": "نيوم",
           "away": "الخلود",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 3
         },
         {
           "time": "14:55",
           "home": "الخليج",
           "away": "الاتحاد",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "ثنائية للنصيري",
+          "home_score": 2,
+          "away_score": 2
         },
         {
           "time": "17:15",
           "home": "الأهلي",
           "away": "الفيصلي",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "المباراة في دقائقها الأخيرة؛ الأهلي تقدّم 2-0 بركلتي جزاء لإيفان توني"
         },
         {
           "time": "19:30",
@@ -153,37 +159,41 @@
           "time": "15:00",
           "home": "مالي",
           "away": "فنزويلا",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "قطر",
           "channel": "",
-          "note": ""
+          "note": "مالي إلى ربع النهائي",
+          "home_score": 2,
+          "away_score": 0
         },
         {
           "time": "16:00",
           "home": "اليونان",
           "away": "السنغال",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "قطر",
           "channel": "",
-          "note": ""
+          "note": "السنغال إلى ربع النهائي لملاقاة مالي",
+          "home_score": 0,
+          "away_score": 1
         },
         {
           "time": "17:00",
           "home": "صربيا",
           "away": "فرنسا",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "قطر",
           "channel": "",
-          "note": ""
+          "note": "النتيجة لم تتأكد بعد"
         },
         {
           "time": "18:00",
           "home": "اليابان",
           "away": "كولومبيا",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "قطر",
           "channel": "",
-          "note": ""
+          "note": "المباراة جارية"
         }
       ]
     },
@@ -234,9 +244,37 @@
     {
       "name": "اتحاد غرب آسيا لكرة القدم",
       "url": "https://the-waff.com/archives/14019"
+    },
+    {
+      "name": "اللواء – الصفاء ينجو أمام العهد بالتعادل",
+      "url": "https://aliwaa.com.lb/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D8%B5%D9%81%D8%A7%D8%A1-%D9%8A%D9%86%D8%AC%D9%88-%D8%A7%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%87%D8%AF-%D8%A8%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D9%88%D8%A7%D9%84%D8%AA%D8%B6%D8%A7%D9%85%D9%86-%D9%8A%D8%B3%D9%82%D8%B7-%D8%A7%D9%84%D9%85%D8%A8%D8%B1%D8%A9-%D8%A8%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A"
+    },
+    {
+      "name": "MTV Lebanon – تعادل العهد والصفاء",
+      "url": "https://www.mtv.com.lb/news/1765023"
+    },
+    {
+      "name": "الشرق الأوسط – الخلود يستعرض بثلاثية في نيوم",
+      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/5349043-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%A7%D9%84%D8%AE%D9%84%D9%88%D8%AF-%D9%8A%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D8%A8%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9-%D9%81%D9%8A-%D9%86%D9%8A%D9%88%D9%85"
+    },
+    {
+      "name": "سبورت السعودية – الخليج والاتحاد",
+      "url": "https://www.sportksa.net/main/archives/508597"
+    },
+    {
+      "name": "كورابيا – مركز المباريات",
+      "url": "https://www.korabia.net/matches/2147279106"
+    },
+    {
+      "name": "wiwsport – السنغال تُقصي اليونان",
+      "url": "https://wiwsport.com/2026/12/04/mondial-u17-les-lionceaux-eliminent-la-grece-1-0-et-soffrent-un-premier-quart-de-finale-face-au-mali/"
+    },
+    {
+      "name": "Pan Africa Football – مالي والسنغال",
+      "url": "https://panafricafootball.com/article/mali-senegal-u17-world-cup"
     }
   ],
   "post_url": "",
-  "title": "مباريات اليوم الجمعة 4 كانون الأول 2026",
-  "phase": "fixtures"
+  "title": "مباريات اليوم الجمعة 4 كانون الأول 2026: النتائج أولاً بأول",
+  "phase": "partial"
 }
