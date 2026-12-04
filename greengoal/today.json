@@ -1,43 +1,147 @@
 {
-  "date": "2026-12-03",
-  "final": true,
-  "updated": "00:55",
-  "headline": "الهلال يعزّز صدارة الدوري السعودي بثلاثية، ويوفنتوس إلى ربع نهائي كأس إيطاليا، والنجمة والأنصار يفوزان في الدوري اللبناني",
+  "date": "2026-12-04",
+  "final": false,
+  "updated": "09:05",
+  "headline": "شابات لبنان أمام فلسطين في نهائي غرب آسيا، وقمة العهد والصفاء في بطولة فانتازيا، والنصر يستقبل القادسية",
   "groups": [
+    {
+      "scope": "محلية",
+      "competition": "بطولة اتحاد غرب آسيا للشابات – النهائي",
+      "matches": [
+        {
+          "time": "19:00",
+          "home": "لبنان",
+          "away": "فلسطين",
+          "status": "upcoming",
+          "venue": "ستاد العقبة – الأردن",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
     {
       "scope": "محلية",
       "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى",
       "matches": [
         {
           "time": "",
-          "home": "الأنصار",
-          "away": "جويا",
-          "status": "finished",
-          "venue": "جونيه",
+          "home": "العهد",
+          "away": "الصفاء",
+          "status": "upcoming",
+          "venue": "",
           "channel": "",
-          "note": "جويا أكمل بعشرة لاعبين",
-          "home_score": 1,
-          "away_score": 0
+          "note": "الموعد لم يتأكد بعد"
         },
         {
           "time": "",
-          "home": "النجمة",
-          "away": "الرياضي العباسية",
-          "status": "finished",
+          "home": "المبرة",
+          "away": "التضامن صور",
+          "status": "upcoming",
           "venue": "",
           "channel": "",
-          "note": "",
-          "home_score": 4,
-          "away_score": 1
+          "note": "الموعد لم يتأكد بعد"
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإسباني",
+      "matches": [
+        {
+          "time": "22:00",
+          "home": "ألافيس",
+          "away": "إسبانيول",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports HD 3",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإيطالي",
+      "matches": [
+        {
+          "time": "21:45",
+          "home": "بولونيا",
+          "away": "روما",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الألماني",
+      "matches": [
+        {
+          "time": "21:30",
+          "home": "بايرن ميونيخ",
+          "away": "بادربورن",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الفرنسي",
+      "matches": [
+        {
+          "time": "21:45",
+          "home": "تولوز",
+          "away": "باريس سان جيرمان",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports HD 2",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري السعودي للمحترفين",
+      "matches": [
+        {
+          "time": "14:40",
+          "home": "نيوم",
+          "away": "الخلود",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
         },
         {
-          "time": "",
-          "home": "شباب الساحل",
-          "away": "طرابلس",
-          "status": "unknown",
+          "time": "14:55",
+          "home": "الخليج",
+          "away": "الاتحاد",
+          "status": "upcoming",
           "venue": "",
           "channel": "",
-          "note": "انتهت المباراة والنتيجة لم تتأكد من مصدرين بعد"
+          "note": ""
+        },
+        {
+          "time": "17:15",
+          "home": "الأهلي",
+          "away": "الفيصلي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "19:30",
+          "home": "النصر",
+          "away": "القادسية",
+          "status": "upcoming",
+          "venue": "الأول بارك – الرياض",
+          "channel": "",
+          "note": ""
         }
       ]
     },
@@ -47,307 +151,92 @@
       "matches": [
         {
           "time": "15:00",
-          "home": "إيطاليا",
-          "away": "بلجيكا",
-          "status": "finished",
+          "home": "مالي",
+          "away": "فنزويلا",
+          "status": "upcoming",
           "venue": "قطر",
-          "channel": "الكاس",
-          "note": "الهدفان: كروتشي وبونيفاتسي – إيطاليا إلى ربع النهائي",
-          "home_score": 2,
-          "away_score": 0
+          "channel": "",
+          "note": ""
         },
         {
           "time": "16:00",
-          "home": "كرواتيا",
-          "away": "الأرجنتين",
-          "status": "finished",
+          "home": "اليونان",
+          "away": "السنغال",
+          "status": "upcoming",
           "venue": "قطر",
-          "channel": "الكاس",
-          "note": "الأرجنتين إلى ربع النهائي",
-          "home_score": 2,
-          "away_score": 4
+          "channel": "",
+          "note": ""
         },
         {
           "time": "17:00",
-          "home": "البرازيل",
-          "away": "المغرب",
-          "status": "finished",
+          "home": "صربيا",
+          "away": "فرنسا",
+          "status": "upcoming",
           "venue": "قطر",
-          "channel": "الكاس 1",
-          "note": "الهدفان: كاراميكو ورودريغو جونيور – البرازيل إلى ربع النهائي",
-          "home_score": 2,
-          "away_score": 0
+          "channel": "",
+          "note": ""
         },
         {
           "time": "18:00",
-          "home": "إسبانيا",
-          "away": "إيرلندا",
-          "status": "finished",
+          "home": "اليابان",
+          "away": "كولومبيا",
+          "status": "upcoming",
           "venue": "قطر",
-          "channel": "الكاس",
-          "note": "إسبانيا إلى ربع النهائي لملاقاة الأرجنتين",
-          "home_score": 1,
-          "away_score": 0
+          "channel": "",
+          "note": ""
         }
       ]
     },
     {
       "scope": "دولية",
-      "competition": "الدوري الإنكليزي الممتاز",
+      "competition": "دوري أبطال أفريقيا",
       "matches": [
         {
-          "time": "22:00",
-          "home": "توتنهام",
-          "away": "فولهام",
-          "status": "finished",
-          "venue": "ملعب توتنهام هوتسبر – لندن",
-          "channel": "beIN Sports 1",
-          "note": "هدف فولهام: رودريغو مونيز – التعادل: لوكاس بيرغفال",
-          "home_score": 1,
-          "away_score": 1
+          "time": "21:00",
+          "home": "مولودية الجزائر",
+          "away": "الزمالك",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports HD 1",
+          "note": ""
         }
       ]
     },
     {
       "scope": "دولية",
-      "competition": "كأس إيطاليا – ثمن النهائي",
+      "competition": "الدوري التركي",
       "matches": [
         {
-          "time": "22:00",
-          "home": "يوفنتوس",
-          "away": "ساسوولو",
-          "status": "finished",
-          "venue": "أليانز ستاديوم – تورينو",
-          "channel": "MBC Action",
-          "note": "هدفا يوفنتوس: دوغلاس لويز وكولو مواني (ركلة جزاء) – يوفنتوس إلى ربع النهائي",
-          "home_score": 2,
-          "away_score": 1
-        }
-      ]
-    },
-    {
-      "scope": "دولية",
-      "competition": "الدوري السعودي للمحترفين",
-      "matches": [
-        {
-          "time": "16:40",
-          "home": "الشباب",
-          "away": "الاتفاق",
-          "status": "finished",
-          "venue": "",
-          "channel": "ثمانية",
-          "note": "الهدف: كاراسكو من ركلة جزاء",
-          "home_score": 1,
-          "away_score": 0
-        },
-        {
-          "time": "16:45",
-          "home": "التعاون",
-          "away": "أبها",
-          "status": "finished",
-          "venue": "",
-          "channel": "ثمانية",
-          "note": "الأهداف: حمد الله والمهديوي للتعاون، نكودو لأبها – أول فوز للتعاون هذا الموسم",
-          "home_score": 2,
-          "away_score": 1
-        },
-        {
-          "time": "19:30",
-          "home": "الهلال",
-          "away": "الدرعية",
-          "status": "finished",
-          "venue": "",
-          "channel": "ثمانية",
-          "note": "ثنائية لمارتينيلي وهدف لواتكينز – الهلال يعزّز الصدارة",
-          "home_score": 3,
-          "away_score": 0
-        }
-      ]
-    },
-    {
-      "scope": "دولية",
-      "competition": "كأس ملك إسبانيا – الدور الثاني",
-      "matches": [
-        {
-          "time": "20:00",
-          "home": "أتلتيكو باسو",
-          "away": "إشبيلية",
-          "status": "finished",
-          "venue": "",
-          "channel": "MBC شاهد",
-          "note": "إشبيلية يتأهل – ثلاثية لروبي أور",
-          "home_score": 1,
-          "away_score": 8
-        },
-        {
-          "time": "20:00",
-          "home": "ريال أفيلا",
-          "away": "خيتافي",
-          "status": "finished",
-          "venue": "",
-          "channel": "MBC شاهد",
-          "note": "الهدف: موها ندياي – خيتافي يودّع الكأس",
-          "home_score": 1,
-          "away_score": 0
-        },
-        {
-          "time": "22:00",
-          "home": "ريال خاين",
-          "away": "فالنسيا",
-          "status": "finished",
-          "venue": "",
-          "channel": "MBC شاهد",
-          "note": "فالنسيا يتأهل",
-          "home_score": 0,
-          "away_score": 2
-        }
-      ]
-    },
-    {
-      "scope": "دولية",
-      "competition": "الدوري الإماراتي",
-      "matches": [
-        {
-          "time": "17:25",
-          "home": "الجزيرة",
-          "away": "العين",
-          "status": "finished",
+          "time": "19:00",
+          "home": "غلطة سراي",
+          "away": "ريزه سبور",
+          "status": "upcoming",
           "venue": "",
           "channel": "",
-          "note": "هدفا الجزيرة: روبن فيليب وتاليسكا، هدف العين: بابا إيلو",
-          "home_score": 2,
-          "away_score": 1
+          "note": ""
         }
       ]
     }
   ],
   "sources": [
     {
-      "name": "Goal – جدول مباريات الخميس 3 كانون الأول",
-      "url": "https://www.goal.com/ar-eg/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-3-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt8d0c755e5f506b85"
+      "name": "اليوم السابع – مواعيد مباريات الجمعة 4-12-2026",
+      "url": "https://www.youm7.com/story/2026/12/4/%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-4-12-2026-%D9%88%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9/7641815"
     },
     {
-      "name": "المشهد – مباريات الخميس 3 كانون الأول",
-      "url": "https://www.almashhad.news/news/511030"
+      "name": "LiveSoccerTV – جدول الجمعة 4 كانون الأول",
+      "url": "https://www.livesoccertv.com/schedules/2026-12-04/"
     },
     {
-      "name": "أهل مصر – مواعيد مباريات الخميس",
-      "url": "https://ahlmasrnews.com/news/sport/13508936/"
+      "name": "365Scores – موعد النصر والقادسية",
+      "url": "https://www.365scores.com/ar/news/magazine/%D9%85%D9%88%D8%B9%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%B6%D8%AF-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9-2/"
     },
     {
-      "name": "صحيفة 24 – الجولة 14 من الدوري السعودي",
-      "url": "https://sah24.co/show772619577.html"
-    },
-    {
-      "name": "يوفنتوس – موعد ثمن نهائي كأس إيطاليا",
-      "url": "https://www.juventus.com/en/news/articles/coppa-italia-2026-27-date-and-kick-off-time-for-juventus-round-of-16-tie"
-    },
-    {
-      "name": "GidStats – توتنهام وفولهام",
-      "url": "https://gidstats.com/football/premier-league/2026-12-03-1557496-tottenham-vs-fulham/"
-    },
-    {
-      "name": "الأخبار – لقاء الأسبوع في جونيه: الأنصار وجويا",
-      "url": "https://www.al-akhbar.com/NewspaperArticles/sports/912270/"
-    },
-    {
-      "name": "MTV – النجمة 4-1 الرياضي العباسية",
-      "url": "https://www.mtv.com.lb/news/1764566"
-    },
-    {
-      "name": "MTV – الأنصار 1-0 جويا",
-      "url": "https://www.mtv.com.lb/news/1764577"
-    },
-    {
-      "name": "الصدى (elsport) – جويا بعشرة لاعبين يسقط أمام الأنصار",
-      "url": "https://elsport.com/news/show/804064"
-    },
-    {
-      "name": "Sky Sport Italia – إيطاليا 2-0 بلجيكا",
-      "url": "https://sport.sky.it/calcio/mondiali/2026/12/03/italia-belgio-mondiali-under-17-ottavi-risultato-gol"
-    },
-    {
-      "name": "Eurosport – إيطاليا 2-0 بلجيكا",
-      "url": "https://www.eurosport.it/calcio/mondiali-under-17-litalia-non-si-ferma-piu-2-0-al-belgio-nel-segno-di-croci-e-bonifazi-e-ai-quarti-di-finale_sto23361238/story.shtml"
-    },
-    {
-      "name": "Infobae – الأرجنتين 4-2 كرواتيا",
-      "url": "https://www.infobae.com/deportes/2026/12/03/mundial-sub-17-argentina-buscara-el-pase-a-cuartos-de-final-ante-croacia/"
-    },
-    {
-      "name": "C5N – الأرجنتين 4-2 كرواتيا",
-      "url": "https://www.c5n.com/deportes/la-seleccion-argentina-clasifico-los-cuartos-final-del-mundial-sub-17-vencio-4-2-croacia-n255999"
-    },
-    {
-      "name": "سبورت السعودية – الشباب 1-0 الاتفاق",
-      "url": "https://www.sportksa.net/main/archives/508566"
-    },
-    {
-      "name": "بطولات – هدف فوز الشباب على الاتفاق 1-0",
-      "url": "https://www.btolat.com/video/96727"
-    },
-    {
-      "name": "Sky Sport – يوفنتوس 2-1 ساسوولو",
-      "url": "https://sport.sky.it/calcio/coppa-italia/partite/2026/ottavi/juventus-sassuolo/risultato-gol"
-    },
-    {
-      "name": "ANSA – يوفنتوس إلى ربع النهائي",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/03/coppa-italia-sassuolo-battuto-2-1-la-juventus-ai-quarti_a5fec188-d424-4185-ac9f-3374e6c6ef5d.html"
-    },
-    {
-      "name": "Sky Sports – توتنهام 1-1 فولهام",
-      "url": "https://www.skysports.com/football/spurs-vs-fulham/report/559573"
-    },
-    {
-      "name": "ESPN – توتنهام 1-1 فولهام",
-      "url": "https://www.espn.com/soccer/report/_/gameId/401878749"
-    },
-    {
-      "name": "Le360 – البرازيل 2-0 المغرب",
-      "url": "https://es.le360.ma/deportes/mundial-sub-17-marruecos-cae-ante-brasil-y-se-despide-de-la-competicion_CR3XQXUHVNAUVEOSIY26K5Y6UE/"
-    },
-    {
-      "name": "Meridiano – نتائج ثمن نهائي مونديال الناشئين",
-      "url": "https://meridiano.net/futbol/futbol-internacional/mundial-sub-17-mira-las-cuatro-potencias-clasificadas-a-cuartos-de-final-202612314160"
-    },
-    {
-      "name": "El Crack – نتائج ثمن نهائي مونديال الناشئين",
-      "url": "https://elcrackdeportes.com/2026/12/resultado-primera-jornada-octavos-final-mundial-sub17"
-    },
-    {
-      "name": "عاجل – الهلال 3-0 الدرعية",
-      "url": "https://ajel.sa/sports/k5im0l9y2"
-    },
-    {
-      "name": "سبق – الهلال يحكم قبضته على الصدارة",
-      "url": "https://sabq.org/article/xxso7t6"
-    },
-    {
-      "name": "عاجل – التعاون 2-1 أبها",
-      "url": "https://ajel.sa/sports/38qtpnu22"
-    },
-    {
-      "name": "صدى – التعاون يهزم أبها",
-      "url": "https://slaati.com/2026/12/03/p2884096.html"
-    },
-    {
-      "name": "الإمارات 24 – الجزيرة 2-1 العين",
-      "url": "https://emirates24.net/sports/0312/145044/"
-    },
-    {
-      "name": "فيتو – الجزيرة 2-1 العين",
-      "url": "https://www.vetogate.com/5783847"
-    },
-    {
-      "name": "Infobae (EFE) – نتائج كأس ملك إسبانيا",
-      "url": "https://www.infobae.com/america/agencias/2026/12/03/cronica-el-avila-anade-al-getafe-otro-primera-eliminado-en-copa-del-rey/"
-    },
-    {
-      "name": "El Español – ريال أفيلا يقصي خيتافي",
-      "url": "https://www.elespanol.com/deportes/futbol/20261203/real-avila-hace-favor-getafe-septimo-equipo-primera-eliminado-copa/1003744483390_0.html"
+      "name": "اتحاد غرب آسيا لكرة القدم",
+      "url": "https://the-waff.com/archives/14019"
     }
   ],
-  "post_url": "https://www.greengoal.net/2026/12/3-2026.html",
-  "title": "نتائج مباريات الخميس 3 كانون الأول 2026",
-  "phase": "results"
+  "post_url": "",
+  "title": "مباريات اليوم الجمعة 4 كانون الأول 2026",
+  "phase": "fixtures"
 }
