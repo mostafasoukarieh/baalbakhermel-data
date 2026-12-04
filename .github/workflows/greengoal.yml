@@ -11,7 +11,7 @@ on:
         description: "auto = أول نشر مسودات ثم نشر مباشر، draft = مسودة، publish = نشر، check = فحص الوصول فقط، page = صفحة الدوري اللبناني، facebook = النشر على صفحة فيسبوك فقط، fbtest = منشور فيسبوك مخفي للتجربة"
         default: auto
         type: choice
-        options: [auto, draft, publish, check, page, facebook, fbtest]
+        options: [auto, draft, publish, check, page, facebook, fbtest, unpublish]
 
 permissions:
   contents: write
@@ -40,8 +40,18 @@ jobs:
         if: env.GG_MODE == 'check'
         run: python scripts/greengoal.py check
 
+      - name: تحويل تدوينات المباريات السابقة إلى مسودات
+        if: env.GG_MODE == 'unpublish'
+        run: |
+          python scripts/greengoal.py unpublish-matches
+          git config user.name "greengoal-bot"
+          git config user.email "actions@users.noreply.github.com"
+          if [ -n "$(git status --porcelain -- greengoal/state.json)" ]; then
+            git add greengoal/state.json && git commit -m "تدوينات المباريات: مسودات" && git pull --rebase -q && git push
+          fi
+
       - name: فحص الملفات
-        if: env.GG_MODE != 'check' && env.GG_MODE != 'facebook' && env.GG_MODE != 'fbtest'
+        if: env.GG_MODE != 'check' && env.GG_MODE != 'unpublish' && env.GG_MODE != 'facebook' && env.GG_MODE != 'fbtest'
         run: python scripts/greengoal.py validate
 
       - name: صفحة الدوري اللبناني
@@ -56,17 +66,17 @@ jobs:
           fi
 
       - name: تثبيت المتصفح لتصميم الأغلفة
-        if: env.GG_MODE != 'check' && env.GG_MODE != 'page' && env.GG_MODE != 'facebook' && env.GG_MODE != 'fbtest'
+        if: env.GG_MODE != 'check' && env.GG_MODE != 'unpublish' && env.GG_MODE != 'page' && env.GG_MODE != 'facebook' && env.GG_MODE != 'fbtest'
         run: |
           pip install -q playwright
           python -m playwright install --with-deps chromium
 
       - name: تصميم الأغلفة
-        if: env.GG_MODE != 'check' && env.GG_MODE != 'page' && env.GG_MODE != 'facebook' && env.GG_MODE != 'fbtest'
+        if: env.GG_MODE != 'check' && env.GG_MODE != 'unpublish' && env.GG_MODE != 'page' && env.GG_MODE != 'facebook' && env.GG_MODE != 'fbtest'
         run: python scripts/greengoal.py build
 
       - name: حفظ الأغلفة
-        if: env.GG_MODE != 'check' && env.GG_MODE != 'page' && env.GG_MODE != 'facebook' && env.GG_MODE != 'fbtest'
+        if: env.GG_MODE != 'check' && env.GG_MODE != 'unpublish' && env.GG_MODE != 'page' && env.GG_MODE != 'facebook' && env.GG_MODE != 'fbtest'
         run: |
           git config user.name "greengoal-bot"
           git config user.email "actions@users.noreply.github.com"
@@ -78,11 +88,11 @@ jobs:
           echo "COMMIT_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
 
       - name: النشر على بلوغر
-        if: env.GG_MODE != 'check' && env.GG_MODE != 'page' && env.GG_MODE != 'facebook' && env.GG_MODE != 'fbtest'
+        if: env.GG_MODE != 'check' && env.GG_MODE != 'unpublish' && env.GG_MODE != 'page' && env.GG_MODE != 'facebook' && env.GG_MODE != 'fbtest'
         run: python scripts/greengoal.py publish
 
       - name: حفظ حالة النشر
-        if: env.GG_MODE != 'check' && env.GG_MODE != 'page' && env.GG_MODE != 'facebook' && env.GG_MODE != 'fbtest'
+        if: env.GG_MODE != 'check' && env.GG_MODE != 'unpublish' && env.GG_MODE != 'page' && env.GG_MODE != 'facebook' && env.GG_MODE != 'fbtest'
         run: |
           [ -z "$(git status --porcelain -- greengoal/state.json greengoal/today.json)" ] && exit 0
           git add greengoal/state.json greengoal/today.json
@@ -91,7 +101,7 @@ jobs:
 
       # فيسبوك: منشور واحد على الأكثر في كل تشغيل، والفشل لا يوقف الموقع
       - name: النشر على صفحة Green Goal في فيسبوك
-        if: env.GG_MODE != 'check' && env.GG_MODE != 'page' && env.GG_MODE != 'draft'
+        if: env.GG_MODE != 'check' && env.GG_MODE != 'unpublish' && env.GG_MODE != 'page' && env.GG_MODE != 'draft'
         continue-on-error: true
         run: |
           git config user.name "greengoal-bot"

@@ -300,7 +300,6 @@ def cmd_page():
 # ---------------------------------------------------------------- القالب المشترك للتدوينة
 
 def wrap(title, kicker, body, cover_url=None, arena=False):
-    share = urllib.parse.quote(f"{title}\n{SHARE_URL}")
     cover = (f"<div class='gg-cover'><a href='{cover_url}'><img src='{cover_url}' alt='{e(title)}' /></a></div>"
              if cover_url else "")
     style = open(os.path.join(ASSETS, "post-style.html"), encoding="utf-8").read()
@@ -308,14 +307,9 @@ def wrap(title, kicker, body, cover_url=None, arena=False):
         f"<div class='gg-post' dir='rtl'>{cover}"
         f"<div class='gg-wrap'><span class='gg-kicker'>{e(kicker)}</span>"
         f"{body}"
-        "<div class='gg-closing'>"
-        f"<a class='gg-cta gg-wa' href='https://wa.me/?text={share}' target='_blank' rel='noopener'>شارك الخبر عبر واتساب</a>"
-        # تفاصيل الحجز فقط في أخبار الملعب نفسه ("arena": true في meta.json)
-        + (f"<p>⚽ <b>Green Goal Arena</b> – للحجز: <a href='https://wa.me/{WHATSAPP}' target='_blank' rel='noopener'>"
-           f"واتساب 76705190</a> · <a href='{SHARE_URL}'>كل الأخبار</a></p>" if arena
-           else f"<p><a href='{SHARE_URL}'>كل الأخبار</a></p>")
-        +
-        "</div></div></div>\n" + style)
+        # تفاصيل الحجز فقط في أخبار الملعب نفسه ("arena": true في meta.json)، بلا روابط خارجية
+        + ("<div class='gg-closing'><p>⚽ <b>Green Goal Arena</b> – للحجز: 76705190 (اتصال وواتساب)</p></div>" if arena else "")
+        + "</div></div>\n" + style)
 
 
 def news_body(meta, post):
@@ -451,37 +445,43 @@ def cmd_publish():
         save_json(STATE_FILE, state)
         print(f"خبر {name}: {p.get('status')} {p.get('url') or p.get('id')}")
 
+    # مباريات اليوم لا تُنشر تدوينات على بلوغر (أوقف بلوغر تدوينة 2026-12-03 كمحتوى آلي متكرر):
+    # تُعرض في قسم «مباريات اليوم» في الصفحة الرئيسية من today.json، وتُنشر على فيسبوك فقط.
     for day in days:
         path = os.path.join(MATCHES, day + ".json")
         data = load_json(path)
-        cov = raw + f"{MATCHES}/{day}.png".replace("\\", "/") if os.path.exists(os.path.join(MATCHES, day + ".png")) else None
-        title = day_title(data)
-        content = wrap(title, MATCH_LABEL, day_body(data), cov)
-        body = {"kind": "blogger#post", "title": title, "content": content, "labels": day_labels(data)}
-        prev = state["matches"].get(day)
-        if prev and prev.get("post_id"):
-            p = api("PATCH", f"blogs/{bid}/posts/{prev['post_id']}", t, body=body)
-            if prev.get("status") == "DRAFT" and mode == "publish":
-                p = api("POST", f"blogs/{bid}/posts/{prev['post_id']}/publish", t)
-            action = "تحديث"
-        else:
-            p = api("POST", f"blogs/{bid}/posts/", t, query={"isDraft": "true"} if mode == "draft" else None, body=body)
-            action = "إنشاء"
-        state["matches"][day] = {"post_id": p.get("id"), "status": p.get("status"), "url": p.get("url"),
-                                 "hash": file_hash(path), "phase": day_phase(data), "title": title}
+        prev = state["matches"].get(day) or {}
+        prev.update({"status": prev.get("status") if prev.get("post_id") else "SITE",
+                     "hash": file_hash(path), "phase": day_phase(data), "title": day_title(data)})
+        state["matches"][day] = prev
         save_json(STATE_FILE, state)
-        print(f"مباريات {day} ({action}): {p.get('status')} {p.get('url') or p.get('id')}")
+        print(f"مباريات {day}: على الموقع فقط (بلا تدوينة)")
 
     # آخر يوم مباريات للودجت في الصفحة الرئيسية
     if match_days():
         last = match_days()[-1]
         data = load_json(os.path.join(MATCHES, last + ".json"))
-        data["post_url"] = state["matches"].get(last, {}).get("url") or ""
+        data["post_url"] = ""
         data["title"] = day_title(data)
         data["phase"] = day_phase(data)
         save_json(TODAY_FILE, data)
     state["auto_started"] = True
     save_json(STATE_FILE, state)
+
+
+def cmd_unpublish_matches():
+    """يحوّل كل تدوينات «مباريات اليوم» المنشورة سابقاً إلى مسودات (revert)."""
+    from blogger_api import api, blog_id, token
+    state = load_state()
+    t = token()
+    bid = blog_id(t, BLOG_URL)
+    for day, info in sorted(state["matches"].items()):
+        if not info.get("post_id") or info.get("status") != "LIVE":
+            continue
+        p = api("POST", f"blogs/{bid}/posts/{info['post_id']}/revert", t)
+        info["status"] = p.get("status", "DRAFT")
+        save_json(STATE_FILE, state)
+        print(f"مباريات {day}: {info['status']}")
 
 
 # ---------------------------------------------------------------- فيسبوك
@@ -587,7 +587,7 @@ def fb_candidate(fb, now):
     state = load_state()
     mpath = os.path.join(MATCHES, today + ".json")
     if (today not in fb["matches"] and now.hour < FB_MATCHES_UNTIL and os.path.exists(mpath)
-            and state["matches"].get(today, {}).get("status") == "LIVE"):
+            and state["matches"].get(today, {}).get("status") in ("LIVE", "SITE")):
         data = load_json(mpath)
         if all_matches(data) and day_phase(data) != "results":
             return ("matches", today, fb_matches_text(data), os.path.join(MATCHES, today + ".png"))
@@ -645,5 +645,5 @@ def cmd_facebook(test=False):
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "validate"
     {"validate": cmd_validate, "build": cmd_build, "publish": cmd_publish,
-     "preview": cmd_preview, "check": cmd_check, "page": cmd_page,
+     "preview": cmd_preview, "check": cmd_check, "page": cmd_page, "unpublish-matches": cmd_unpublish_matches,
      "facebook": cmd_facebook, "fbtest": lambda: cmd_facebook(test=True)}[cmd]()
