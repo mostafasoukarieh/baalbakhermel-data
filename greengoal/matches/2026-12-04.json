@@ -1,8 +1,8 @@
 {
   "date": "2026-12-04",
-  "final": false,
-  "updated": "18:45",
-  "headline": "شابات لبنان أمام فلسطين في نهائي غرب آسيا، والعهد والصفاء يتعادلان 2-2 في قمة بطولة فانتازيا",
+  "final": true,
+  "updated": "00:55",
+  "headline": "شابات لبنان بطلات غرب آسيا بالفوز على فلسطين 3-1، وتعادل العهد والصفاء 2-2 في بطولة فانتازيا",
   "groups": [
     {
       "scope": "محلية",
@@ -12,10 +12,12 @@
           "time": "19:00",
           "home": "لبنان",
           "away": "فلسطين",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "ستاد العقبة – الأردن",
           "channel": "",
-          "note": ""
+          "note": "لبنان بطل غرب آسيا للشابات للمرة الثالثة؛ أهداف سارة عيسى وجيلنار القاعي وأنابيل زعني",
+          "home_score": 3,
+          "away_score": 1
         }
       ]
     },
@@ -38,10 +40,12 @@
           "time": "",
           "home": "المبرة",
           "away": "التضامن صور",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": "انتهت ولم تتأكد النتيجة من مصدرين بعد"
+          "note": "",
+          "home_score": 0,
+          "away_score": 1
         }
       ]
     },
@@ -53,10 +57,12 @@
           "time": "22:00",
           "home": "ألافيس",
           "away": "إسبانيول",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports HD 3",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 2
         }
       ]
     },
@@ -68,10 +74,12 @@
           "time": "21:45",
           "home": "بولونيا",
           "away": "روما",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "هدف بوبيغا، وسكوروبسكي صدّ ركلة جزاء لمالين",
+          "home_score": 1,
+          "away_score": 0
         }
       ]
     },
@@ -83,10 +91,12 @@
           "time": "21:30",
           "home": "بايرن ميونيخ",
           "away": "بادربورن",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "هدف أوليسيه",
+          "home_score": 1,
+          "away_score": 0
         }
       ]
     },
@@ -98,10 +108,12 @@
           "time": "21:45",
           "home": "تولوز",
           "away": "باريس سان جيرمان",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports HD 2",
-          "note": ""
+          "note": "",
+          "home_score": 0,
+          "away_score": 2
         }
       ]
     },
@@ -135,19 +147,23 @@
           "time": "17:15",
           "home": "الأهلي",
           "away": "الفيصلي",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": "المباراة في دقائقها الأخيرة؛ الأهلي تقدّم 2-0 بركلتي جزاء لإيفان توني"
+          "note": "ثنائية إيفان توني من ركلتي جزاء",
+          "home_score": 2,
+          "away_score": 1
         },
         {
           "time": "19:30",
           "home": "النصر",
           "away": "القادسية",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "الأول بارك – الرياض",
           "channel": "",
-          "note": ""
+          "note": "رأسية كريستيانو رونالدو",
+          "home_score": 1,
+          "away_score": 0
         }
       ]
     },
@@ -184,16 +200,18 @@
           "status": "unknown",
           "venue": "قطر",
           "channel": "",
-          "note": "النتيجة لم تتأكد بعد"
+          "note": "فرنسا تأهلت إلى ربع النهائي؛ النتيجة لم تتأكد من مصدرين"
         },
         {
           "time": "18:00",
           "home": "اليابان",
           "away": "كولومبيا",
-          "status": "unknown",
+          "status": "finished",
           "venue": "قطر",
           "channel": "",
-          "note": "المباراة جارية"
+          "note": "اليابان إلى ربع النهائي",
+          "home_score": 2,
+          "away_score": 1
         }
       ]
     },
@@ -205,10 +223,12 @@
           "time": "21:00",
           "home": "مولودية الجزائر",
           "away": "الزمالك",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports HD 1",
-          "note": ""
+          "note": "هدف أحمد شريف",
+          "home_score": 0,
+          "away_score": 1
         }
       ]
     },
@@ -220,10 +240,12 @@
           "time": "19:00",
           "home": "غلطة سراي",
           "away": "ريزه سبور",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 3,
+          "away_score": 2
         }
       ]
     }
@@ -272,6 +294,46 @@
     {
       "name": "Pan Africa Football – مالي والسنغال",
       "url": "https://panafricafootball.com/article/mali-senegal-u17-world-cup"
+    },
+    {
+      "name": "النهار – لبنان يحتفظ بلقب غرب آسيا للشابات",
+      "url": "https://www.annahar.com/sports/football/372502/%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%A8%D8%B7%D9%84%D8%A7-%D9%84%D8%BA%D8%B1%D8%A8-%D8%B3%D9%8A%D8%A7-%D9%84%D9%84%D8%B4%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%81%D9%88%D8%B2-%D8%B9%D9%84%D9%89-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86"
+    },
+    {
+      "name": "France 24 – PSG beat Toulouse",
+      "url": "https://www.france24.com/en/live-news/20261204-psg-beat-toulouse-to-consolidate-grip-on-ligue-1"
+    },
+    {
+      "name": "Football Italia – Bologna 1-0 Roma",
+      "url": "https://football-italia.net/serie-a-bologna-1-0-roma-unbeaten-run-over/"
+    },
+    {
+      "name": "Yahoo Sports – Bayern edge Paderborn",
+      "url": "https://sports.yahoo.com/soccer/articles/bayern-edge-paderborn-vital-victory-214400009.html"
+    },
+    {
+      "name": "Infobae – Alavés 2-2 Espanyol",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/04/2-2-var-penaltis-y-tension-final-en-el-alaves-espanyol/"
+    },
+    {
+      "name": "المشهد – النصر والقادسية",
+      "url": "https://www.almashhad.com/article/218257510540304-sports/151592925864599-%D9%86%D8%AA%D9%8A%D8%AC%D8%A9-%D9%88%D9%85%D9%84%D8%AE%D8%B5-%D8%A3%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%8A%D9%82%D9%88%D8%AF-%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D9%82-%D9%84%D9%84%D9%88%D8%B5%D8%A7%D9%81%D8%A9/"
+    },
+    {
+      "name": "سبق – الأهلي يتغلب على الفيصلي",
+      "url": "https://sabq.org/article/2q38g83"
+    },
+    {
+      "name": "اليوم السابع – الزمالك يهزم مولودية الجزائر",
+      "url": "https://www.youm7.com/story/2026/12/4/%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%8A%D9%87%D8%B2%D9%85-%D9%85%D9%88%D9%84%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-1-0-%D9%88%D9%8A%D9%86%D9%81%D8%B1%D8%AF-%D8%A8%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%AA%D9%87-%D8%A8%D8%AF%D9%88%D8%B1%D9%8A/7643276"
+    },
+    {
+      "name": "الاتحاد الآسيوي – اليابان تتخطى كولومبيا",
+      "url": "https://www.the-afc.com/en/national/fifa_u-17_world_cup.html/news/japan-see-off-colombia-to-reach-q-finals"
+    },
+    {
+      "name": "الأناضول – غلطة سراي وريزه سبور",
+      "url": "https://www.aa.com.tr/en/sports/galatasaray-edge-past-rizespor-3-2-in-5-goal-thriller/4148371"
     }
   ]
 }
