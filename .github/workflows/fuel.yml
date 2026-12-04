@@ -8,6 +8,10 @@ on:
         description: "حدّث منشور آخر جدول بدل إنشاء منشور جديد"
         type: boolean
         default: false
+      story_test:
+        description: "تجربة قصّة فيسبوك: رفع الصورة فقط دون نشرها"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -30,6 +34,14 @@ jobs:
           BLOGGER_UPDATE: ${{ github.event.inputs.update_post == 'true' && '1' || '0' }}
           BLOGGER_MODE: publish   # draft = مسودة، publish = نشر مباشر
         run: python scripts/blogger.py
+      - name: قصّة فيسبوك (تختفي بعد 24 ساعة) لكل جدول جديد
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          STORY_TEST: ${{ github.event.inputs.story_test == 'true' && '1' || '0' }}
+        run: |
+          pip install -q pillow
+          python scripts/fuel_story.py
       - name: حفظ التغييرات
         run: |
           if [ -z "$(git status --porcelain -- fuel.json fuel-news.txt posted.json)" ]; then
