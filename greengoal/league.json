@@ -1,7 +1,7 @@
 {
   "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى",
   "season": "2026-2027",
-  "updated": "2026-12-03 17:35",
+  "updated": "2026-12-04 08:35",
   "standings": [
     {
       "team": "الصفاء",
@@ -64,13 +64,23 @@
       "pts": 12
     },
     {
+      "team": "شباب الساحل",
+      "p": 9,
+      "w": 2,
+      "d": 3,
+      "l": 4,
+      "gf": 5,
+      "ga": 10,
+      "pts": 9
+    },
+    {
       "team": "طرابلس",
-      "p": 8,
+      "p": 9,
       "w": 2,
       "d": 2,
-      "l": 4,
-      "gf": 9,
-      "ga": 14,
+      "l": 5,
+      "gf": 10,
+      "ga": 16,
       "pts": 8
     },
     {
@@ -92,16 +102,6 @@
       "gf": 4,
       "ga": 10,
       "pts": 7
-    },
-    {
-      "team": "شباب الساحل",
-      "p": 8,
-      "w": 1,
-      "d": 3,
-      "l": 4,
-      "gf": 3,
-      "ga": 9,
-      "pts": 6
     },
     {
       "team": "الرياضي العباسية",
@@ -222,8 +222,10 @@
         "date": "2026-12-03",
         "home": "شباب الساحل",
         "away": "طرابلس",
-        "status": "unknown",
-        "note": "النتيجة لم تتأكد بعد"
+        "status": "finished",
+        "home_score": 2,
+        "away_score": 1,
+        "venue": "ملعب نادي العهد – طريق المطار"
       },
       {
         "date": "2026-12-03",
@@ -352,6 +354,14 @@
     {
       "name": "BeSoccer",
       "url": "https://www.besoccer.com/team/matches/jwaya"
+    },
+    {
+      "name": "لبنان 24",
+      "url": "https://www.lebanon24.com/news/sports/1602716/"
+    },
+    {
+      "name": "Soccerway",
+      "url": "https://us.soccerway.com/game/al-sahel-Cpw9hIRT/tripoli-sc-jsJjqsu8/?mid=ShxRGpve"
     }
   ]
 }
