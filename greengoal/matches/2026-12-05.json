@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-05",
+  "final": false,
+  "updated": "09:20",
+  "headline": "قمة تشيلسي وليفربول تفتتح سبت الدوري الإنكليزي، وبرشلونة يستقبل سلتا فيغو",
+  "groups": [
+    {
+      "scope": "محلية",
+      "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى",
+      "matches": [
+        {
+          "time": "",
+          "home": "الحكمة",
+          "away": "الإخاء الأهلي عاليه",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": "الموعد لم يتأكد بعد"
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإنكليزي الممتاز",
+      "matches": [
+        {
+          "time": "14:30",
+          "home": "تشيلسي",
+          "away": "ليفربول",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 1",
+          "note": ""
+        },
+        {
+          "time": "17:00",
+          "home": "مانشستر يونايتد",
+          "away": "كوفنتري سيتي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 1",
+          "note": ""
+        },
+        {
+          "time": "17:00",
+          "home": "أستون فيلا",
+          "away": "كريستال بالاس",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 3",
+          "note": ""
+        },
+        {
+          "time": "19:30",
+          "home": "نوتنغهام فورست",
+          "away": "برايتون",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 1",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "برينتفورد",
+          "away": "مانشستر سيتي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 1",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإسباني",
+      "matches": [
+        {
+          "time": "19:30",
+          "home": "فياريال",
+          "away": "ريال سوسيداد",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 3",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "برشلونة",
+          "away": "سلتا فيغو",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 3",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإيطالي",
+      "matches": [
+        {
+          "time": "19:00",
+          "home": "فروزينوني",
+          "away": "إنتر",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "stc tv",
+          "note": ""
+        },
+        {
+          "time": "21:45",
+          "home": "نابولي",
+          "away": "ليتشي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "stc tv",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الألماني",
+      "matches": [
+        {
+          "time": "16:30",
+          "home": "باير ليفركوزن",
+          "away": "بوروسيا مونشنغلادباخ",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "19:30",
+          "home": "أينتراخت فرانكفورت",
+          "away": "فيردر بريمن",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الفرنسي",
+      "matches": [
+        {
+          "time": "21:45",
+          "home": "موناكو",
+          "away": "أنجيه",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 6",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري السعودي للمحترفين",
+      "matches": [
+        {
+          "time": "14:15",
+          "home": "الفيحاء",
+          "away": "الفتح",
+          "status": "upcoming",
+          "venue": "مدينة الملك عبدالله الرياضية – بريدة",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "16:40",
+          "home": "الرياض",
+          "away": "الحزم",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "دوري أبطال أفريقيا",
+      "matches": [
+        {
+          "time": "15:00",
+          "home": "أورلاندو بايرتس",
+          "away": "نهضة بركان",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 2",
+          "note": ""
+        },
+        {
+          "time": "18:00",
+          "home": "النادي الإفريقي",
+          "away": "يانغ أفريكانز",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 2",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Goal – جدول مباريات السبت 5 كانون الأول 2026",
+      "url": "https://goal.com/ar-eg/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-5-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/bltcc15525819dd19ca"
+    },
+    {
+      "name": "المشهد – مواعيد مباريات السبت 5 كانون الأول",
+      "url": "https://www.almashhad.news/news/511324"
+    },
+    {
+      "name": "شوف نيوز – مباريات دوري روشن السبت",
+      "url": "https://shofnews.com/165882/roshn-league-saturday-matches-5-december-2026/"
+    },
+    {
+      "name": "Sport-Flash – Premier League December 5, 2026",
+      "url": "https://www.sport-flash.com/sports/football/us/calendar/2026-12-05/premier-league-2026-2027"
+    }
+  ]
+}
