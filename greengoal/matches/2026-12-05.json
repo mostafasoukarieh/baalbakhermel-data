@@ -1,8 +1,8 @@
 {
   "date": "2026-12-05",
-  "final": false,
-  "updated": "18:55",
-  "headline": "تشيلسي يكتسح ليفربول بثلاثية، وليفركوزن يتجاوز غلادباخ",
+  "final": true,
+  "updated": "00:55",
+  "headline": "تشيلسي يكتسح ليفربول، وبرشلونة يعزّز صدارته برباعية في سلتا فيغو",
   "groups": [
     {
       "scope": "محلية",
@@ -40,37 +40,45 @@
           "time": "17:00",
           "home": "مانشستر يونايتد",
           "away": "كوفنتري سيتي",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 1",
-          "note": "النتيجة النهائية لم تتأكد بعد وتُحدَّث لاحقاً"
+          "note": "",
+          "home_score": 3,
+          "away_score": 1
         },
         {
           "time": "17:00",
           "home": "أستون فيلا",
           "away": "كريستال بالاس",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 3",
-          "note": "النتيجة النهائية لم تتأكد بعد وتُحدَّث لاحقاً"
+          "note": "بالاس أهدر تقدّمه بثلاثية نظيفة",
+          "home_score": 3,
+          "away_score": 3
         },
         {
           "time": "19:30",
           "home": "نوتنغهام فورست",
           "away": "برايتون",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 1",
-          "note": ""
+          "note": "",
+          "home_score": 0,
+          "away_score": 0
         },
         {
           "time": "22:00",
           "home": "برينتفورد",
           "away": "مانشستر سيتي",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 1",
-          "note": ""
+          "note": "هالاند من ركلة جزاء وإيغور تياغو عادل في الدقيقة 88",
+          "home_score": 1,
+          "away_score": 1
         }
       ]
     },
@@ -82,19 +90,23 @@
           "time": "19:30",
           "home": "فياريال",
           "away": "ريال سوسيداد",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 3",
-          "note": ""
+          "note": "",
+          "home_score": 3,
+          "away_score": 1
         },
         {
           "time": "22:00",
           "home": "برشلونة",
           "away": "سلتا فيغو",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 3",
-          "note": ""
+          "note": "هدفان لرافينيا وهدف لكل من غافي وغوردون",
+          "home_score": 4,
+          "away_score": 1
         }
       ]
     },
@@ -106,19 +118,23 @@
           "time": "19:00",
           "home": "فروزينوني",
           "away": "إنتر",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "stc tv",
-          "note": ""
+          "note": "",
+          "home_score": 4,
+          "away_score": 4
         },
         {
           "time": "21:45",
           "home": "نابولي",
           "away": "ليتشي",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "stc tv",
-          "note": ""
+          "note": "",
+          "home_score": 0,
+          "away_score": 1
         }
       ]
     },
@@ -141,10 +157,12 @@
           "time": "19:30",
           "home": "أينتراخت فرانكفورت",
           "away": "فيردر بريمن",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "شعيبي سجّل هدف الفوز",
+          "home_score": 2,
+          "away_score": 1
         }
       ]
     },
@@ -156,10 +174,12 @@
           "time": "21:45",
           "home": "موناكو",
           "away": "أنجيه",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 6",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 1
         }
       ]
     },
@@ -182,10 +202,12 @@
           "time": "16:40",
           "home": "الرياض",
           "away": "الحزم",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": "النتيجة النهائية لم تتأكد بعد وتُحدَّث لاحقاً"
+          "note": "ثلاثية لبولولو",
+          "home_score": 2,
+          "away_score": 6
         }
       ]
     },
@@ -208,10 +230,12 @@
           "time": "18:00",
           "home": "النادي الإفريقي",
           "away": "يانغ أفريكانز",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 2",
-          "note": "النتيجة النهائية لم تتأكد بعد وتُحدَّث لاحقاً"
+          "note": "من ركلة جزاء",
+          "home_score": 1,
+          "away_score": 0
         }
       ]
     }
@@ -256,6 +280,50 @@
     {
       "name": "MTV Lebanon – الحكمة والإخاء عاليه",
       "url": "https://www.mtv.com.lb/news/1765287"
+    },
+    {
+      "name": "ESPN – Man Utd 3-1 Coventry",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879210"
+    },
+    {
+      "name": "ESPN – Aston Villa 3-3 Crystal Palace",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879215"
+    },
+    {
+      "name": "ESPN – Nottm Forest 0-0 Brighton",
+      "url": "https://www.espn.co.uk/football/match/_/gameId/401878747"
+    },
+    {
+      "name": "Flashscore – Brentford 1-1 Man City",
+      "url": "https://www.flashscoreusa.com/news/soccer-premier-league-manchester-city-drop-points-as-late-thiago-goal-sees-brentford-earn-draw/IgEYBQ2U/"
+    },
+    {
+      "name": "ESPN – Villarreal 3-1 Real Sociedad",
+      "url": "https://africa.espn.com/football/match/_/gameId/401882777"
+    },
+    {
+      "name": "365Scores – برشلونة 4-1 سلتا فيغو",
+      "url": "https://www.365scores.com/ar/news/magazine/%D9%85%D9%84%D8%AE%D8%B5-%D9%88%D8%A3%D9%87%D8%AF%D8%A7%D9%81-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D8%B6%D8%AF-%D8%B3%D9%8A%D9%84%D8%AA%D8%A7-%D9%81%D9%8A%D8%AC%D9%88/"
+    },
+    {
+      "name": "Yahoo Sports – Frosinone 4-4 Inter, Napoli 0-1 Lecce",
+      "url": "https://sports.yahoo.com/soccer/articles/esposito-saves-inter-4-4-215258400.html"
+    },
+    {
+      "name": "Bundesliga.com – Frankfurt 2-1 Bremen",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/eintracht-frankfurt-werder-bremen-match-report-highlights-matchday-12-40307"
+    },
+    {
+      "name": "ESPN – Monaco 2-1 Angers",
+      "url": "https://africa.espn.com/football/match/_/gameId/401876382"
+    },
+    {
+      "name": "الشرق للأخبار – الحزم يكتسح الرياض",
+      "url": "https://sports.asharq.com/football/125069/%D8%B4%D8%A7%D9%87%D8%AF-%D9%87%D8%A7%D8%AA%D8%B1%D9%8A%D9%83-%D8%A8%D9%88%D9%84%D9%88%D9%84%D9%88-%D9%8A%D9%82%D9%88%D8%AF-%D8%A7%D9%84%D8%AD%D8%B2%D9%85-%D9%84%D9%81%D9%88%D8%B2-%D8%B3%D8%A7%D8%AD%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6/"
+    },
+    {
+      "name": "الأول – الإفريقي يفوز على يانغ أفريكانز",
+      "url": "https://alaoual.com/%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9/504178.html"
     }
   ]
 }
