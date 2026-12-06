@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "final": false,
-  "updated": "09:05",
+  "updated": "19:05",
   "headline": "ديربي شمال لندن بين توتنهام وأرسنال، وريال مدريد ضيفاً على أتلتيك بلباو",
   "groups": [
     {
@@ -12,28 +12,32 @@
           "time": "18:30",
           "home": "توتنهام",
           "away": "أرسنال",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "beIN Sports 1",
-          "note": "ديربي شمال لندن"
+          "note": "ديربي شمال لندن – جارية وقت التحديث، النتيجة النهائية لاحقاً"
         },
         {
           "time": "16:00",
           "home": "نيوكاسل يونايتد",
           "away": "سندرلاند",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 1",
-          "note": "ديربي الشمال الشرقي"
+          "note": "ديربي الشمال الشرقي",
+          "home_score": 0,
+          "away_score": 1
         },
         {
           "time": "16:00",
           "home": "إيفرتون",
           "away": "فولهام",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 5",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 2
         }
       ]
     },
@@ -45,10 +49,10 @@
           "time": "17:15",
           "home": "أتلتيك بلباو",
           "away": "ريال مدريد",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "beIN Sports 3",
-          "note": ""
+          "note": "جارية وقت التحديث، النتيجة النهائية لاحقاً"
         },
         {
           "time": "22:00",
@@ -78,10 +82,12 @@
           "time": "16:00",
           "home": "لاتسيو",
           "away": "أتالانتا",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 2
         },
         {
           "time": "19:00",
@@ -111,10 +117,12 @@
           "time": "16:30",
           "home": "شالكه",
           "away": "بوروسيا دورتموند",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 0,
+          "away_score": 1
         }
       ]
     },
@@ -135,10 +143,12 @@
           "time": "16:00",
           "home": "تروا",
           "away": "ليون",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports XTRA 1",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 2
         }
       ]
     },
@@ -150,10 +160,10 @@
           "time": "18:00",
           "home": "حوريا",
           "away": "بيراميدز",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "beIN Sports 7",
-          "note": ""
+          "note": "جارية وقت التحديث، النتيجة النهائية لاحقاً"
         },
         {
           "time": "21:00",
@@ -183,9 +193,29 @@
     {
       "name": "Sport News Africa – Premier League 5-6 December",
       "url": "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-5-6-december-2026/"
+    },
+    {
+      "name": "ESPN – Newcastle 0-1 Sunderland",
+      "url": "https://www.espn.in/football/match/_/gameId/401878748"
+    },
+    {
+      "name": "Sky Sports – Everton 2-2 Fulham",
+      "url": "https://www.skysports.com/football/everton-vs-fulham/6277345857429752232"
+    },
+    {
+      "name": "Flashscore – Lazio 2-2 Atalanta",
+      "url": "https://www.flashscore.co.za/news/lazio-atalanta-serie-a-match-report-december-06-2026/6evzPpBM/"
+    },
+    {
+      "name": "Yahoo Sports – Schalke 0-1 Dortmund",
+      "url": "https://sports.yahoo.com/soccer/articles/guirassy-strike-hands-dortmund-narrow-162400557.html"
+    },
+    {
+      "name": "Foot Mercato – Troyes 1-2 Lyon",
+      "url": "https://www.footmercato.net/live/4847963003775656502-troyes-vs-lyon"
     }
   ],
   "post_url": "",
-  "title": "مباريات اليوم الأحد 6 كانون الأول 2026",
-  "phase": "fixtures"
+  "title": "مباريات اليوم الأحد 6 كانون الأول 2026: النتائج أولاً بأول",
+  "phase": "partial"
 }
