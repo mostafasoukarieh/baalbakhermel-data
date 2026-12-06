@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-06",
+  "final": false,
+  "updated": "09:05",
+  "headline": "ديربي شمال لندن بين توتنهام وأرسنال، وريال مدريد ضيفاً على أتلتيك بلباو",
+  "groups": [
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإنكليزي الممتاز",
+      "matches": [
+        {"time": "18:30", "home": "توتنهام", "away": "أرسنال", "status": "upcoming", "venue": "", "channel": "beIN Sports 1", "note": "ديربي شمال لندن"},
+        {"time": "16:00", "home": "نيوكاسل يونايتد", "away": "سندرلاند", "status": "upcoming", "venue": "", "channel": "beIN Sports 1", "note": "ديربي الشمال الشرقي"},
+        {"time": "16:00", "home": "إيفرتون", "away": "فولهام", "status": "upcoming", "venue": "", "channel": "beIN Sports 5", "note": ""}
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإسباني",
+      "matches": [
+        {"time": "17:15", "home": "أتلتيك بلباو", "away": "ريال مدريد", "status": "upcoming", "venue": "", "channel": "beIN Sports 3", "note": ""},
+        {"time": "22:00", "home": "أتلتيكو مدريد", "away": "ريال بيتيس", "status": "upcoming", "venue": "", "channel": "beIN Sports 1", "note": ""},
+        {"time": "19:30", "home": "خيتافي", "away": "فالنسيا", "status": "upcoming", "venue": "", "channel": "beIN Sports 4", "note": ""}
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإيطالي",
+      "matches": [
+        {"time": "16:00", "home": "لاتسيو", "away": "أتالانتا", "status": "upcoming", "venue": "", "channel": "", "note": ""},
+        {"time": "19:00", "home": "يوفنتوس", "away": "أودينيزي", "status": "upcoming", "venue": "", "channel": "", "note": ""},
+        {"time": "21:45", "home": "ميلان", "away": "بارما", "status": "upcoming", "venue": "", "channel": "", "note": ""}
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الألماني",
+      "matches": [
+        {"time": "16:30", "home": "شالكه", "away": "بوروسيا دورتموند", "status": "upcoming", "venue": "", "channel": "", "note": ""}
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الفرنسي",
+      "matches": [
+        {"time": "21:45", "home": "مرسيليا", "away": "نيس", "status": "upcoming", "venue": "", "channel": "beIN Sports 3", "note": ""},
+        {"time": "16:00", "home": "تروا", "away": "ليون", "status": "upcoming", "venue": "", "channel": "beIN Sports XTRA 1", "note": ""}
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "دوري أبطال أفريقيا",
+      "matches": [
+        {"time": "18:00", "home": "حوريا", "away": "بيراميدز", "status": "upcoming", "venue": "", "channel": "beIN Sports 7", "note": ""},
+        {"time": "21:00", "home": "نواذيبو", "away": "الترجي", "status": "upcoming", "venue": "", "channel": "beIN Sports 2", "note": ""}
+      ]
+    }
+  ],
+  "sources": [
+    {"name": "Goal – جدول مباريات اليوم الأحد 6 كانون الأول 2026", "url": "https://www.goal.com/ar-sa/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A7%D9%94%D8%AD%D8%AF-6-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/bltb52b0b9e6e927c64"},
+    {"name": "المشهد – مواعيد مباريات الأحد 6 كانون الأول", "url": "https://www.almashhad.news/news/511465"},
+    {"name": "الوئام – مباريات الأحد الأوروبية", "url": "https://www.alweeam.com.sa/1303576/2026/european-matches-sunday-december-6-2026-tottenham-arsenal-real-madrid"},
+    {"name": "Sport News Africa – Premier League 5-6 December", "url": "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-5-6-december-2026/"}
+  ]
+}
