@@ -261,7 +261,7 @@ def validate_league():
     pts = [t.get("pts", 0) for t in rows]
     if pts != sorted(pts, reverse=True):
         problems.append("standings غير مرتّب حسب النقاط")
-    for part in ("previous", "current"):
+    for part in ("previous", "current", "next"):
         for m in (d.get(part) or {}).get("matches", []):
             for k in ("date", "home", "away", "status"):
                 if not m.get(k):
