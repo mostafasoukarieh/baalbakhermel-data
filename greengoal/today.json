@@ -1,8 +1,8 @@
 {
   "date": "2026-12-07",
-  "final": false,
-  "updated": "18:55",
-  "headline": "فرنسا وإيطاليا إلى نصف نهائي مونديال الناشئين، والهلال يستقبل العين الليلة في دوري أبطال آسيا للنخبة",
+  "final": true,
+  "updated": "01:10",
+  "headline": "الهلال يخطف العين بهدف قاتل، والسد يكتسح القوة الجوية بسداسية، وإشبيلية يسحق ملقة 6-1",
   "groups": [
     {
       "scope": "دولية",
@@ -12,55 +12,67 @@
           "time": "20:15",
           "home": "الهلال",
           "away": "العين",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports HD 1",
-          "note": ""
+          "note": "هدف أولي واتكينز في الدقائق الأخيرة",
+          "home_score": 1,
+          "away_score": 0
         },
         {
           "time": "18:00",
           "home": "الوصل",
           "away": "الاتحاد",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports HD 2",
-          "note": "انطلقت الساعة 18:00 – بانتظار النتيجة"
+          "note": "",
+          "home_score": 4,
+          "away_score": 2
         },
         {
           "time": "18:00",
           "home": "القادسية",
           "away": "الشمال",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports HD 1",
-          "note": "انطلقت الساعة 18:00 – بانتظار النتيجة"
+          "note": "",
+          "home_score": 3,
+          "away_score": 2
         },
         {
           "time": "20:15",
           "home": "السد",
           "away": "القوة الجوية",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports HD 2",
-          "note": ""
+          "note": "",
+          "home_score": 6,
+          "away_score": 1
         },
         {
           "time": "15:45",
           "home": "بختاكور",
           "away": "تراكتور",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports HD 2",
-          "note": "النتيجة النهائية لم تتأكد بعد"
+          "note": "",
+          "home_score": 3,
+          "away_score": 2
         },
         {
           "time": "20:15",
-          "home": "استقلال دوشنبه",
+          "home": "الاستقلال",
           "away": "نفطجي",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports HD 3",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 1
         }
       ]
     },
@@ -75,7 +87,7 @@
           "status": "finished",
           "venue": "",
           "channel": "",
-          "note": "هدف نوح لوفوندو في الدقيقة 85",
+          "note": "هدف نوح لوفوندو في الدقيقة 85 – فرنسا تواجه إيطاليا في نصف النهائي",
           "home_score": 0,
           "away_score": 1
         },
@@ -95,19 +107,24 @@
           "time": "17:00",
           "home": "مالي",
           "away": "السنغال",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": "النتيجة النهائية لم تتأكد بعد"
+          "note": "السنغال تتأهل بركلات الترجيح وتواجه إسبانيا في نصف النهائي",
+          "home_score": 2,
+          "away_score": 2,
+          "penalties": "5-6"
         },
         {
           "time": "18:00",
           "home": "إسبانيا",
           "away": "الأرجنتين",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": "انطلقت الساعة 18:00 – بانتظار النتيجة"
+          "note": "إسبانيا تتأهل بركلات الترجيح بعد عودة من تأخر 0-2",
+          "home_score": 2,
+          "away_score": 2
         }
       ]
     },
@@ -119,10 +136,12 @@
           "time": "22:00",
           "home": "إشبيلية",
           "away": "ملقة",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports HD 4",
-          "note": ""
+          "note": "",
+          "home_score": 6,
+          "away_score": 1
         }
       ]
     },
@@ -134,19 +153,23 @@
           "time": "19:30",
           "home": "فينيسيا",
           "away": "ساسوولو",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 1
         },
         {
           "time": "21:45",
           "home": "فيورنتينا",
           "away": "كالياري",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 3,
+          "away_score": 1
         }
       ]
     },
@@ -208,9 +231,53 @@
     {
       "name": "YSScores – Al-Kholood earn a draw at Abha",
       "url": "https://www.ysscores.com/en/news/14116241/al-kholood-earn-a-draw-point-from-abha"
+    },
+    {
+      "name": "الاتحاد الآسيوي – الهلال 1-0 العين",
+      "url": "https://the-afc.com/ar/club/afc_champions_league_elite.html/news/md6-al-hilal-sfc-ksa-1-0-al-ain-fc-uae-1"
+    },
+    {
+      "name": "سبق – الهلال يطفئ العين",
+      "url": "https://sabq.org/article/s7z3mhs"
+    },
+    {
+      "name": "AFC – Al Wasl 4-2 Al Ittihad",
+      "url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-al-wasl-fc-uae-4-2-al-ittihad-club-ksa"
+    },
+    {
+      "name": "الاتحاد الآسيوي – القادسية 3-2 الشمال",
+      "url": "https://the-afc.com/ar/club/afc_champions_league_elite.html/news/md6-al-qadsiah-club-ksa-3-2-al-shamal-sc-qat-1"
+    },
+    {
+      "name": "SportsCafe – Al Sadd 6-1 Al Quwa Al Jawiya",
+      "url": "https://sportscafe.in/football/live/international/afc-champions-league/sad-vs-al-quwa-al-jawiya-6728066/match-details"
+    },
+    {
+      "name": "AFC – Pakhtakor 3-2 Tractor",
+      "url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-pakhtakor-uzb-3-2-tractor-fc-irn"
+    },
+    {
+      "name": "ESPN – Esteghlal 1-1 Neftchi",
+      "url": "https://africa.espn.com/football/match/_/gameId/401912590"
+    },
+    {
+      "name": "beIN Sports – U-17 World Cup semifinals are set",
+      "url": "https://www.beinsports.com/en-us/soccer/articles/u-17-world-cup-semifinals-are-set-2026-12-07"
+    },
+    {
+      "name": "Flashscore – Sevilla 6-1 Malaga",
+      "url": "https://www.flashscore.com/news/laliga-sevilla-malaga-match-report-december-07-12/ED3GGtIt/"
+    },
+    {
+      "name": "ESPN – Venezia 2-1 Sassuolo",
+      "url": "https://africa.espn.com/football/match/_/gameId/401875011"
+    },
+    {
+      "name": "LaPresse – Fiorentina 3-1 Cagliari",
+      "url": "https://uk.lapresse.it/sport-en/2026/12/07/serie-a-fiorentina-v-cagliari-3-1/"
     }
   ],
   "post_url": "",
-  "title": "مباريات اليوم الإثنين 7 كانون الأول 2026: النتائج أولاً بأول",
-  "phase": "partial"
+  "title": "نتائج مباريات الإثنين 7 كانون الأول 2026",
+  "phase": "results"
 }
