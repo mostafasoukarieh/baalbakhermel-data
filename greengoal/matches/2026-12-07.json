@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-07",
+  "final": false,
+  "updated": "08:55",
+  "headline": "الهلال يستقبل العين في دوري أبطال آسيا للنخبة، وربع نهائي مونديال الناشئين بين إيطاليا والبرازيل وإسبانيا والأرجنتين",
+  "groups": [
+    {
+      "scope": "دولية",
+      "competition": "دوري أبطال آسيا للنخبة – الجولة السادسة",
+      "matches": [
+        {
+          "time": "20:15",
+          "home": "الهلال",
+          "away": "العين",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports HD 1",
+          "note": ""
+        },
+        {
+          "time": "18:00",
+          "home": "الوصل",
+          "away": "الاتحاد",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports HD 2",
+          "note": ""
+        },
+        {
+          "time": "18:00",
+          "home": "القادسية",
+          "away": "الشمال",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports HD 1",
+          "note": ""
+        },
+        {
+          "time": "20:15",
+          "home": "السد",
+          "away": "القوة الجوية",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports HD 2",
+          "note": ""
+        },
+        {
+          "time": "15:45",
+          "home": "بختاكور",
+          "away": "تراكتور",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports HD 2",
+          "note": ""
+        },
+        {
+          "time": "20:15",
+          "home": "استقلال دوشنبه",
+          "away": "نفطجي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports HD 3",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "كأس العالم للناشئين (تحت 17 سنة) – ربع النهائي",
+      "matches": [
+        {
+          "time": "15:00",
+          "home": "اليابان",
+          "away": "فرنسا",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "16:00",
+          "home": "إيطاليا",
+          "away": "البرازيل",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "17:00",
+          "home": "مالي",
+          "away": "السنغال",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "18:00",
+          "home": "إسبانيا",
+          "away": "الأرجنتين",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإسباني",
+      "matches": [
+        {
+          "time": "22:00",
+          "home": "إشبيلية",
+          "away": "ملقة",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports HD 4",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإيطالي",
+      "matches": [
+        {
+          "time": "19:30",
+          "home": "فينيسيا",
+          "away": "ساسوولو",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "21:45",
+          "home": "فيورنتينا",
+          "away": "كالياري",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري السعودي للمحترفين",
+      "matches": [
+        {
+          "time": "15:40",
+          "home": "أبها",
+          "away": "الخلود",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": "مباراة مؤجلة من الجولة العاشرة"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "اليوم السابع – مواعيد مباريات الإثنين 7-12-2026",
+      "url": "https://www.youm7.com/story/2026/12/7/%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A5%D8%AB%D9%86%D9%8A%D9%86-7-12-2026-%D9%88%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9/7644703"
+    },
+    {
+      "name": "صدى البلد – مباريات الإثنين 7-12-2026",
+      "url": "https://www.elbalad.news/7208057"
+    },
+    {
+      "name": "الوئام – مباريات الإثنين 7 ديسمبر",
+      "url": "https://www.alweeam.com.sa/1303912/2026/matches-today-monday-december-7-2026-afc-champions-league-rosn-yelo"
+    },
+    {
+      "name": "LiveSoccerTV – Monday December 7, 2026",
+      "url": "https://www.livesoccertv.com/schedules/2026-12-07/"
+    },
+    {
+      "name": "Foot Africa – U17 World Cup quarter-final fixtures",
+      "url": "https://foot-africa.com/en/news/2026-u17-world-cup-mali-senegal-all-four-quarter-final-fixtures-1440086/"
+    }
+  ]
+}
