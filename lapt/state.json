@@ -1,11 +1,17 @@
 {
-  "last_issue": 7,
+  "last_issue": 8,
   "published": {
     "7": {
       "post_id": "8705303572687936383",
       "status": "DRAFT",
       "url": "https://www.apt-lb.net/",
       "cover": "https://raw.githubusercontent.com/mostafasoukarieh/baalbakhermel-data/417e9e924ce4ab07d0ca5c69616bb12650bd939e/lapt/issues/07/cover.png"
+    },
+    "8": {
+      "post_id": null,
+      "status": "LIVE",
+      "url": "https://www.apt-lb.net/2026/11/lapt-weekly-08.html",
+      "manual": true
     }
   },
   "auto_started": true
