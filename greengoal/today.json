@@ -1,8 +1,8 @@
 {
   "date": "2026-12-07",
   "final": false,
-  "updated": "08:55",
-  "headline": "الهلال يستقبل العين في دوري أبطال آسيا للنخبة، وربع نهائي مونديال الناشئين بين إيطاليا والبرازيل وإسبانيا والأرجنتين",
+  "updated": "18:55",
+  "headline": "فرنسا وإيطاليا إلى نصف نهائي مونديال الناشئين، والهلال يستقبل العين الليلة في دوري أبطال آسيا للنخبة",
   "groups": [
     {
       "scope": "دولية",
@@ -21,19 +21,19 @@
           "time": "18:00",
           "home": "الوصل",
           "away": "الاتحاد",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "beIN Sports HD 2",
-          "note": ""
+          "note": "انطلقت الساعة 18:00 – بانتظار النتيجة"
         },
         {
           "time": "18:00",
           "home": "القادسية",
           "away": "الشمال",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "beIN Sports HD 1",
-          "note": ""
+          "note": "انطلقت الساعة 18:00 – بانتظار النتيجة"
         },
         {
           "time": "20:15",
@@ -48,10 +48,10 @@
           "time": "15:45",
           "home": "بختاكور",
           "away": "تراكتور",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "beIN Sports HD 2",
-          "note": ""
+          "note": "النتيجة النهائية لم تتأكد بعد"
         },
         {
           "time": "20:15",
@@ -72,37 +72,42 @@
           "time": "15:00",
           "home": "اليابان",
           "away": "فرنسا",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "هدف نوح لوفوندو في الدقيقة 85",
+          "home_score": 0,
+          "away_score": 1
         },
         {
           "time": "16:00",
           "home": "إيطاليا",
           "away": "البرازيل",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "إيطاليا تتأهل بركلات الترجيح",
+          "home_score": 0,
+          "away_score": 0,
+          "penalties": "3-2"
         },
         {
           "time": "17:00",
           "home": "مالي",
           "away": "السنغال",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "النتيجة النهائية لم تتأكد بعد"
         },
         {
           "time": "18:00",
           "home": "إسبانيا",
           "away": "الأرجنتين",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "انطلقت الساعة 18:00 – بانتظار النتيجة"
         }
       ]
     },
@@ -153,10 +158,12 @@
           "time": "15:40",
           "home": "أبها",
           "away": "الخلود",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": "مباراة مؤجلة من الجولة العاشرة"
+          "note": "مباراة مؤجلة من الجولة العاشرة",
+          "home_score": 1,
+          "away_score": 1
         }
       ]
     }
@@ -181,9 +188,29 @@
     {
       "name": "Foot Africa – U17 World Cup quarter-final fixtures",
       "url": "https://foot-africa.com/en/news/2026-u17-world-cup-mali-senegal-all-four-quarter-final-fixtures-1440086/"
+    },
+    {
+      "name": "French Football Weekly – France 1-0 Japan",
+      "url": "https://frenchfootballweekly.com/2026/12/07/u17-world-cup-the-bleuets-are-doing-it-again/"
+    },
+    {
+      "name": "Football Italia – Italy beat Brazil on penalties",
+      "url": "https://football-italia.net/italy-through-to-u17-world-cup-semi-finals/"
+    },
+    {
+      "name": "ESPN – Italy 0-0 Brazil",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401937010"
+    },
+    {
+      "name": "ESPN – Abha 1-1 Al Kholood",
+      "url": "https://www.espn.in/football/match/_/gameId/401900898"
+    },
+    {
+      "name": "YSScores – Al-Kholood earn a draw at Abha",
+      "url": "https://www.ysscores.com/en/news/14116241/al-kholood-earn-a-draw-point-from-abha"
     }
   ],
   "post_url": "",
-  "title": "مباريات اليوم الإثنين 7 كانون الأول 2026",
-  "phase": "fixtures"
+  "title": "مباريات اليوم الإثنين 7 كانون الأول 2026: النتائج أولاً بأول",
+  "phase": "partial"
 }
