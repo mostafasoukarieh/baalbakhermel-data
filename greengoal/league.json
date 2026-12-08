@@ -1,15 +1,25 @@
 {
   "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى",
   "season": "2026-2027",
-  "updated": "2026-12-07 18:30",
+  "updated": "2026-12-08 19:50",
   "standings": [
     {
       "team": "الصفاء",
-      "p": 9,
-      "w": 6,
+      "p": 10,
+      "w": 7,
       "d": 2,
       "l": 1,
-      "gf": 20,
+      "gf": 23,
+      "ga": 10,
+      "pts": 23
+    },
+    {
+      "team": "الأنصار",
+      "p": 8,
+      "w": 6,
+      "d": 2,
+      "l": 0,
+      "gf": 19,
       "ga": 8,
       "pts": 20
     },
@@ -22,16 +32,6 @@
       "gf": 14,
       "ga": 5,
       "pts": 18
-    },
-    {
-      "team": "الأنصار",
-      "p": 7,
-      "w": 5,
-      "d": 2,
-      "l": 0,
-      "gf": 15,
-      "ga": 7,
-      "pts": 17
     },
     {
       "team": "جويا",
@@ -55,12 +55,12 @@
     },
     {
       "team": "العهد",
-      "p": 9,
+      "p": 10,
       "w": 3,
       "d": 4,
-      "l": 2,
-      "gf": 8,
-      "ga": 8,
+      "l": 3,
+      "gf": 9,
+      "ga": 12,
       "pts": 13
     },
     {
@@ -95,12 +95,12 @@
     },
     {
       "team": "المبرة",
-      "p": 9,
+      "p": 10,
       "w": 2,
       "d": 1,
-      "l": 6,
-      "gf": 4,
-      "ga": 11,
+      "l": 7,
+      "gf": 6,
+      "ga": 14,
       "pts": 7
     },
     {
@@ -186,16 +186,20 @@
         "time": "14:15",
         "home": "الصفاء",
         "away": "المبرة",
-        "status": "upcoming",
-        "venue": "ملعب الصفاء"
+        "status": "finished",
+        "venue": "ملعب الصفاء",
+        "home_score": 3,
+        "away_score": 2
       },
       {
         "date": "2026-12-08",
         "time": "14:45",
         "home": "الأنصار",
         "away": "العهد",
-        "status": "upcoming",
-        "venue": "مجمع فؤاد شهاب"
+        "status": "finished",
+        "venue": "مجمع فؤاد شهاب",
+        "home_score": 4,
+        "away_score": 1
       },
       {
         "date": "2026-12-08",
@@ -371,6 +375,22 @@
     {
       "name": "Soccerway",
       "url": "https://www.soccerway.com/lebanon/premier-league/"
+    },
+    {
+      "name": "اللواء – الأنصار يجتاح شباك العهد وريمونتادا الصفاء",
+      "url": "https://aliwaa.com.lb/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D8%A7%D9%86%D8%B5%D8%A7%D8%B1-%D9%8A%D8%AC%D8%AA%D8%A7%D8%AD-%D8%B4%D8%A8%D8%A7%D9%83-%D8%A7%D9%84%D8%B9%D9%87%D8%AF-%D8%A8%D8%B1%D8%A8%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%B1%D9%8A%D9%85%D9%88%D9%86%D8%AA%D8%A7%D8%AF%D8%A7-%D8%A7%D9%84%D8%B5%D9%81%D8%A7%D8%A1-%D8%AA%D8%A8%D9%82%D9%8A%D9%87-%D8%A8%D8%A7%D9%84%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9"
+    },
+    {
+      "name": "MTV – الأنصار يتخطى العهد 4-1",
+      "url": "https://www.mtv.com.lb/news/1766345"
+    },
+    {
+      "name": "FlashScore – الأنصار والعهد",
+      "url": "https://www.flashscore.co.uk/match/football/al-ahed-x0AZzP5L/al-ansar-0nBNQR0n/"
+    },
+    {
+      "name": "Global Sports Archive – الصفاء والمبرة",
+      "url": "https://globalsportsarchive.com/en/soccer/match/2026-12-08/safa-sc-vs-al-mabarrah-sc/4536500"
     }
   ],
   "next": {
