@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-08",
+  "final": false,
+  "updated": "08:55",
+  "headline": "قمة الأنصار والعهد في بطولة فانتازيا، وبرشلونة يستقبل مانشستر سيتي في دوري أبطال أوروبا",
+  "groups": [
+    {
+      "scope": "محلية",
+      "competition": "بطولة فانتازيا لكرة القدم – الأسبوع العاشر",
+      "matches": [
+        {"time": "14:15", "home": "الصفاء", "away": "المبرة", "status": "upcoming", "venue": "ملعب الصفاء", "channel": "", "note": ""},
+        {"time": "14:45", "home": "الأنصار", "away": "العهد", "status": "upcoming", "venue": "مجمع فؤاد شهاب", "channel": "", "note": ""},
+        {"time": "19:00", "home": "النجمة", "away": "شباب الساحل", "status": "upcoming", "venue": "ملعب محمد سعيد سعد", "channel": "", "note": ""}
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "دوري أبطال أوروبا – الجولة السادسة",
+      "matches": [
+        {"time": "22:00", "home": "برشلونة", "away": "مانشستر سيتي", "status": "upcoming", "venue": "كامب نو", "channel": "beIN Sports 1", "note": ""},
+        {"time": "22:00", "home": "أستون فيلا", "away": "باريس سان جيرمان", "status": "upcoming", "venue": "", "channel": "beIN Sports 2", "note": ""},
+        {"time": "22:00", "home": "بايرن ميونيخ", "away": "سلافيا براغ", "status": "upcoming", "venue": "", "channel": "beIN Sports 5", "note": ""},
+        {"time": "22:00", "home": "مانشستر يونايتد", "away": "لايبزيغ", "status": "upcoming", "venue": "", "channel": "beIN Sports 4", "note": ""},
+        {"time": "22:00", "home": "روما", "away": "سبورتينغ لشبونة", "status": "upcoming", "venue": "", "channel": "beIN Sports 6", "note": ""},
+        {"time": "22:00", "home": "نابولي", "away": "كلوب بروج", "status": "upcoming", "venue": "", "channel": "beIN Sports 8", "note": ""},
+        {"time": "22:00", "home": "أيك أثينا", "away": "غلطة سراي", "status": "upcoming", "venue": "", "channel": "beIN Sports 7", "note": ""},
+        {"time": "19:45", "home": "فياريال", "away": "صباح", "status": "upcoming", "venue": "", "channel": "beIN Sports 4", "note": ""},
+        {"time": "19:45", "home": "فايكينغ", "away": "فينورد", "status": "upcoming", "venue": "", "channel": "beIN Sports 5", "note": ""}
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "دوري أبطال آسيا للنخبة – الجولة السادسة",
+      "matches": [
+        {"time": "18:00", "home": "الغرافة", "away": "النصر", "status": "upcoming", "venue": "", "channel": "beIN Sports 3", "note": ""},
+        {"time": "20:15", "home": "الأهلي السعودي", "away": "شباب الأهلي", "status": "upcoming", "venue": "", "channel": "beIN Sports 3", "note": ""}
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "دوري أبطال آسيا 2 – الجولة السادسة",
+      "matches": [
+        {"time": "18:00", "home": "الحسين إربد", "away": "السيب", "status": "upcoming", "venue": "", "channel": "beIN Sports 1", "note": ""},
+        {"time": "18:00", "home": "الشرطة", "away": "إيست بنغال", "status": "upcoming", "venue": "", "channel": "beIN Sports 6", "note": ""}
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "دوري أبطال الخليج – الجولة الخامسة",
+      "matches": [
+        {"time": "16:00", "home": "كاظمة", "away": "الاتفاق", "status": "upcoming", "venue": "", "channel": "الكأس 2", "note": ""},
+        {"time": "17:30", "home": "الشباب", "away": "الدحيل", "status": "upcoming", "venue": "", "channel": "الكأس 1", "note": ""}
+      ]
+    }
+  ],
+  "sources": [
+    {"name": "الاتحاد اللبناني لكرة القدم – برنامج الأسبوع العاشر", "url": "https://www.the-lfa.com.lb/"},
+    {"name": "UEFA – Champions League matchday 6 preview", "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"},
+    {"name": "كووورة – جدول مباريات الثلاثاء 8 ديسمبر 2026", "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-8-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/bltc26ef1e86f7b6c06"},
+    {"name": "الشرق – مواعيد مباريات الثلاثاء 8 ديسمبر 2026", "url": "https://sports.asharq.com/football/125284/"},
+    {"name": "ESPN – Barcelona vs Manchester City", "url": "https://www.espn.com/soccer/story/_/id/50700195/barcelona-vs-manchester-city-channel-how-watch-uk-kickoff-live-stream-team-news-referee-predicted-lineups"}
+  ]
+}
