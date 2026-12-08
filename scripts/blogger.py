@@ -45,6 +45,21 @@ def build_post(fuel, news):
     return title, body
 
 
+def find_existing(title):
+    """يبحث في آخر منشورات المحروقات عن منشور بالعنوان نفسه."""
+    q = urllib.parse.urlencode({"labels": LABELS[0], "maxResults": 10, "fetchBodies": "false",
+                                "status": "live", "orderBy": "published"})
+    req = urllib.request.Request(f"https://www.googleapis.com/blogger/v3/blogs/{BLOG_ID}/posts?{q}",
+                                 headers={"Authorization": "Bearer " + access_token()})
+    try:
+        items = json.loads(urllib.request.urlopen(req, timeout=60).read()).get("items", [])
+    except Exception as e:  # noqa: BLE001
+        print("تعذّر فحص المنشورات السابقة:", e)
+        return None
+    same = [i for i in items if i.get("title", "").strip() == title.strip()]
+    return same[-1] if same else None   # الأقدم بينها (القائمة من الأحدث إلى الأقدم)
+
+
 def main():
     if not all(os.environ.get(k) for k in ("BLOGGER_CLIENT_ID", "BLOGGER_CLIENT_SECRET", "BLOGGER_REFRESH_TOKEN")):
         print("أسرار بلوغر غير موجودة، تخطّي النشر")
@@ -70,6 +85,17 @@ def main():
         return
 
     title, content = build_post(fuel, open("fuel-news.txt", encoding="utf-8").read())
+
+    # حماية من التكرار: إذا كان على المدونة أصلاً منشور بالعنوان نفسه (لأن حفظ الحالة فشل سابقاً)
+    # نسجّله ولا ننشر من جديد، ونعتبر قصّة فيسبوك منشورة أيضاً.
+    existing = find_existing(title)
+    if existing:
+        state = {"fuel_date": fuel["date"], "post_id": existing.get("id"), "status": existing.get("status"),
+                 "url": existing.get("url"), "story_date": fuel["date"], "story_id": state.get("story_id", "")}
+        json.dump(state, open(STATE_FILE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+        print("المنشور موجود أصلاً، لا تكرار:", existing.get("url"))
+        return
+
     url = f"https://www.googleapis.com/blogger/v3/blogs/{BLOG_ID}/posts/"
     if MODE != "publish":
         url += "?isDraft=true"

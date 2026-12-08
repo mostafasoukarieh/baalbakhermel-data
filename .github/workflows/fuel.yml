@@ -51,4 +51,9 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add fuel.json fuel-news.txt posted.json 2>/dev/null || git add fuel.json fuel-news.txt
           git commit -m "أسعار المحروقات $(date -u +%F)"
-          git push
+          # مستودع مشترك تكتب فيه سكربتات أخرى: نسحب آخر نسخة ونعيد المحاولة
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            echo "إعادة المحاولة $i"; sleep $((i * 5))
+          done
+          exit 1
