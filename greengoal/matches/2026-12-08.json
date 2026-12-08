@@ -1,8 +1,8 @@
 {
   "date": "2026-12-08",
-  "final": false,
-  "updated": "18:48",
-  "headline": "الأنصار يكتسح العهد 4-1 في بطولة فانتازيا، وبرشلونة يستقبل مانشستر سيتي في دوري أبطال أوروبا",
+  "final": true,
+  "updated": "01:05",
+  "headline": "سلافيا براغ يصعق بايرن ميونيخ 5-3، وبرشلونة يتخطى مانشستر سيتي 2-1، والنجمة والصفاء والأنصار يفوزون في بطولة فانتازيا",
   "groups": [
     {
       "scope": "محلية",
@@ -12,10 +12,12 @@
           "time": "14:15",
           "home": "الصفاء",
           "away": "المبرة",
-          "status": "unknown",
+          "status": "finished",
           "venue": "ملعب الصفاء",
           "channel": "",
-          "note": "انتهت والنتيجة بانتظار التأكيد"
+          "note": "",
+          "home_score": 3,
+          "away_score": 2
         },
         {
           "time": "14:45",
@@ -32,10 +34,12 @@
           "time": "19:00",
           "home": "النجمة",
           "away": "شباب الساحل",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "ملعب محمد سعيد سعد",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 1
         }
       ]
     },
@@ -47,82 +51,100 @@
           "time": "22:00",
           "home": "برشلونة",
           "away": "مانشستر سيتي",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "كامب نو",
           "channel": "beIN Sports 1",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 1
         },
         {
           "time": "22:00",
           "home": "أستون فيلا",
           "away": "باريس سان جيرمان",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 2",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 1
         },
         {
           "time": "22:00",
           "home": "بايرن ميونيخ",
           "away": "سلافيا براغ",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 5",
-          "note": ""
+          "note": "",
+          "home_score": 3,
+          "away_score": 5
         },
         {
           "time": "22:00",
           "home": "مانشستر يونايتد",
           "away": "لايبزيغ",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 4",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 1
         },
         {
           "time": "22:00",
           "home": "روما",
           "away": "سبورتينغ لشبونة",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 6",
-          "note": ""
+          "note": "",
+          "home_score": 0,
+          "away_score": 0
         },
         {
           "time": "22:00",
           "home": "نابولي",
           "away": "كلوب بروج",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 8",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 1
         },
         {
           "time": "22:00",
           "home": "أيك أثينا",
           "away": "غلطة سراي",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 7",
-          "note": ""
+          "note": "",
+          "home_score": 3,
+          "away_score": 3
         },
         {
           "time": "19:45",
           "home": "فياريال",
           "away": "صباح",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 4",
-          "note": ""
+          "note": "",
+          "home_score": 4,
+          "away_score": 2
         },
         {
           "time": "19:45",
           "home": "فايكينغ",
           "away": "فينورد",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 5",
-          "note": ""
+          "note": "",
+          "home_score": 3,
+          "away_score": 2
         }
       ]
     },
@@ -134,19 +156,23 @@
           "time": "18:00",
           "home": "الغرافة",
           "away": "النصر",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 3",
-          "note": "جارية، والنتيجة تُحدَّث لاحقاً"
+          "note": "",
+          "home_score": 1,
+          "away_score": 3
         },
         {
           "time": "20:15",
           "home": "الأهلي السعودي",
           "away": "شباب الأهلي",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 3",
-          "note": ""
+          "note": "",
+          "home_score": 4,
+          "away_score": 0
         }
       ]
     },
@@ -158,19 +184,23 @@
           "time": "18:00",
           "home": "الحسين إربد",
           "away": "السيب",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 1",
-          "note": "جارية، والنتيجة تُحدَّث لاحقاً"
+          "note": "",
+          "home_score": 2,
+          "away_score": 0
         },
         {
           "time": "18:00",
           "home": "الشرطة",
           "away": "إيست بنغال",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 6",
-          "note": "جارية، والنتيجة تُحدَّث لاحقاً"
+          "note": "",
+          "home_score": 3,
+          "away_score": 0
         }
       ]
     },
@@ -182,19 +212,23 @@
           "time": "16:00",
           "home": "كاظمة",
           "away": "الاتفاق",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "الكأس 2",
-          "note": "انتهت والنتيجة بانتظار التأكيد"
+          "note": "",
+          "home_score": 1,
+          "away_score": 2
         },
         {
           "time": "17:30",
           "home": "الشباب",
           "away": "الدحيل",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "الكأس 1",
-          "note": "جارية، والنتيجة تُحدَّث لاحقاً"
+          "note": "",
+          "home_score": 2,
+          "away_score": 2
         }
       ]
     }
@@ -227,6 +261,50 @@
     {
       "name": "ESPN – Barcelona vs Manchester City",
       "url": "https://www.espn.com/soccer/story/_/id/50700195/barcelona-vs-manchester-city-channel-how-watch-uk-kickoff-live-stream-team-news-referee-predicted-lineups"
+    },
+    {
+      "name": "اللواء – النجمة يعبر كمين شباب الساحل",
+      "url": "https://aliwaa.com.lb/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D9%86%D8%AC%D9%85%D8%A9-%D9%8A%D8%B9%D8%A8%D8%B1-%D9%83%D9%85%D9%8A%D9%86-%D8%B4%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84-%D9%88%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D9%88%D8%B5%D8%A7%D9%81%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D9%86%D8%B5%D8%A7%D8%B1"
+    },
+    {
+      "name": "أنباء – الصفاء يقلب تأخره أمام المبرة",
+      "url": "https://anbaaonline.com/news/351698"
+    },
+    {
+      "name": "Yahoo Sports – Champions League Tuesday results",
+      "url": "https://sports.yahoo.com/soccer/live/slavia-prague-stuns-bayern-munich-barcelona-edges-manchester-city-psg-rescues-point-against-aston-villa-in-action-packed-champions-league-night-222936157.html"
+    },
+    {
+      "name": "ParisFans – Tuesday's results from Matchday 6",
+      "url": "https://en.parisfans.fr/champions-league-tuesdays-results-from-matchday-6.html"
+    },
+    {
+      "name": "ESPN – Al-Gharafa 1-3 Al Nassr",
+      "url": "https://www.espn.in/football/match/_/gameId/401912567"
+    },
+    {
+      "name": "Arab News – Al-Nassr beat Al-Gharafa",
+      "url": "https://www.arabnews.com/sport/al-nassr-made-to-work-for-victory-over-al-gharafa-in-afc-champions-league-elite-3015703"
+    },
+    {
+      "name": "AFC – Al Ahli Saudi 4-0 Shabab Al Ahli",
+      "url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-al-ahli-saudi-fc-ksa-4-0-shabab-al-ahli-uae"
+    },
+    {
+      "name": "AFC – Al Shorta 3-0 East Bengal",
+      "url": "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-d-al-shorta-irq-3-0-east-bengal-fc-ind"
+    },
+    {
+      "name": "رؤيا – نتائج دوري أبطال آسيا 2",
+      "url": "https://royanews.com/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A2%D8%B3%D9%8A%D8%A7-2-6/"
+    },
+    {
+      "name": "الشرق – الاتفاق يتأهل بعد الفوز على كاظمة",
+      "url": "https://sports.asharq.com/football/125346/"
+    },
+    {
+      "name": "الشرق القطرية – الدحيل يتعادل مع الشباب العماني",
+      "url": "https://al-sharq.com/article/08/12/2026/%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D9%84%D9%84%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D8%AD%D9%8A%D9%84-%D9%8A%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D9%85%D8%B9-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%86%D9%8A-%D9%88%D9%8A%D8%AD%D8%A7%D9%81%D8%B8-%D8%B9%D9%84%D9%89-%D8%B5%D8%AF%D8%A7%D8%B1%D8%AA%D9%87-%D9%84%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9"
     }
   ]
 }
