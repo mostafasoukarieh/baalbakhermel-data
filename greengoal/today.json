@@ -1,8 +1,8 @@
 {
   "date": "2026-12-09",
-  "final": false,
-  "updated": "18:47",
-  "headline": "جويا يتخطى طرابلس 2-0 والتضامن صور يهزم الحكمة 1-0، والليلة أرسنال مع ريال مدريد وليفربول مع بورتو في دوري الأبطال",
+  "final": true,
+  "updated": "00:55",
+  "headline": "ريال مدريد يهزم أرسنال 4-2 في لندن، وبورتو يفاجئ ليفربول 2-1 في أنفيلد، وجويا والتضامن صور يفوزان محلياً",
   "groups": [
     {
       "scope": "محلية",
@@ -40,82 +40,100 @@
           "time": "22:00",
           "home": "أرسنال",
           "away": "ريال مدريد",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "ملعب الإمارات",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 4
         },
         {
           "time": "22:00",
           "home": "ليفربول",
           "away": "بورتو",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "أنفيلد",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 2
         },
         {
           "time": "22:00",
           "home": "بوروسيا دورتموند",
           "away": "إنتر ميلان",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 1
         },
         {
           "time": "22:00",
           "home": "آيندهوفن",
           "away": "أتلتيكو مدريد",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 1
         },
         {
           "time": "22:00",
           "home": "شتوتغارت",
           "away": "ليل",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 0,
+          "away_score": 1
         },
         {
           "time": "22:00",
           "home": "لانس",
           "away": "بودو غليمت",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 4,
+          "away_score": 0
         },
         {
           "time": "22:00",
           "home": "لاسك لينز",
           "away": "فنربخشة",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 2
         },
         {
           "time": "19:45",
           "home": "ريال بيتيس",
           "away": "كومو",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 0,
+          "away_score": 0
         },
         {
           "time": "19:45",
           "home": "سلوفان براتيسلافا",
           "away": "شاختار دونيتسك",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 0,
+          "away_score": 3
         }
       ]
     },
@@ -127,19 +145,23 @@
           "time": "18:00",
           "home": "الريان",
           "away": "التعاون",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": "انطلقت عند السادسة، والنتيجة النهائية تُثبَّت في التحديث المقبل"
+          "note": "",
+          "home_score": 1,
+          "away_score": 3
         },
         {
           "time": "18:00",
           "home": "الوحدة الإماراتي",
           "away": "ناساف",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": "انطلقت عند السادسة، والنتيجة النهائية تُثبَّت في التحديث المقبل"
+          "note": "",
+          "home_score": 2,
+          "away_score": 1
         }
       ]
     },
@@ -151,10 +173,12 @@
           "time": "19:30",
           "home": "الزوراء",
           "away": "قطر",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 0,
+          "away_score": 1
         }
       ]
     },
@@ -166,10 +190,12 @@
           "time": "20:00",
           "home": "الزمالك",
           "away": "المصري",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 1
         }
       ]
     }
@@ -194,9 +220,53 @@
     {
       "name": "MTV – جويا يستعيد توازنه بعد فوزه على طرابلس 2-0",
       "url": "https://www.mtv.com.lb/news/1766741"
+    },
+    {
+      "name": "ESPN – Arsenal 2-4 Real Madrid",
+      "url": "https://www.espn.co.uk/football/match/_/gameId/401915367"
+    },
+    {
+      "name": "ESPN – Liverpool 1-2 FC Porto",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401915369"
+    },
+    {
+      "name": "ParisFans – Champions League matchday 6 results",
+      "url": "https://en.parisfans.fr/champions-league-matchday-6-results-and-standings-2.html"
+    },
+    {
+      "name": "سعودي – نتائج دوري أبطال أوروبا الأربعاء",
+      "url": "https://www.so3ody.com/news/226959/%D9%85%D9%81%D8%A7%D8%AC%D8%A2%D8%AA-%D9%86%D8%A7%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/%D9%83%D8%B1%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9"
+    },
+    {
+      "name": "الشرق للأخبار – دورتموند يخطف فوزاً مثيراً على إنتر",
+      "url": "https://sports.asharq.com/football/125498/%D8%AF%D9%88%D8%B1%D8%AA%D9%85%D9%88%D9%86%D8%AF-%D9%8A%D8%AE%D8%B7%D9%81-%D9%81%D9%88%D8%B2%D8%A7-%D9%85%D8%AB%D9%8A%D8%B1%D8%A7-%D8%B9%D9%84%D9%89-%D8%A5%D9%86%D8%AA%D8%B1-%D9%85%D9%8A%D9%84%D8%A7%D9%86-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A3%D8%A8%D8%B7%D8%A7%D9%84/"
+    },
+    {
+      "name": "CNews – Lens et Lille s'imposent",
+      "url": "https://www.cnews.fr/sport/2026-12-09/ligue-des-champions-lens-et-lille-simposent-respectivement-contre-bodoglimt-4-0-et"
+    },
+    {
+      "name": "سبق – التعاون يتغلب على الريان",
+      "url": "https://sabq.org/article/32frkrl"
+    },
+    {
+      "name": "عاجل – التعاون يصعق الريان 3-1",
+      "url": "https://ajel.sa/sports/6mxjzz2a9"
+    },
+    {
+      "name": "الإمارات 24 – الوحدة يتغلب على ناساف 2-1",
+      "url": "https://emirates24.net/sports/0912/148938/"
+    },
+    {
+      "name": "شفق نيوز – قطر يفوز على الزوراء بهدف",
+      "url": "https://shafaq.com/ar/%D8%B1%D9%8A%D9%80%D8%A7%D8%B6%D8%A9/%D9%82%D8%B7%D8%B1-%D9%8A%D9%81%D9%88%D8%B2-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B2%D9%88%D8%B1%D8%A7-%D9%81%D9%8A-%D8%B9%D9%82%D8%B1-%D8%AF%D8%A7%D8%B1%D9%87-%D8%A8%D9%87%D8%AF%D9%81-%D9%88%D8%AD%D9%8A%D8%AF"
+    },
+    {
+      "name": "الوطن سبورت – الزمالك يتعادل مع المصري",
+      "url": "https://sport.elwatannews.com/ar/1/1/1323568/%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%8A%D8%B3%D9%82%D8%B7-%D9%81%D9%8A-%D9%81%D8%AE-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D9%81%D8%B1%D8%B5-%D8%A7%D9%84%D9%85%D9%87%D8%AF%D8%B1%D8%A9"
     }
   ],
   "post_url": "",
-  "title": "مباريات اليوم الأربعاء 9 كانون الأول 2026: النتائج أولاً بأول",
-  "phase": "partial"
+  "title": "نتائج مباريات الأربعاء 9 كانون الأول 2026",
+  "phase": "results"
 }
