@@ -1,7 +1,7 @@
 {
   "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى",
   "season": "2026-2027",
-  "updated": "2026-12-08 20:55",
+  "updated": "2026-12-09 16:25",
   "standings": [
     {
       "team": "الصفاء",
@@ -35,23 +35,23 @@
     },
     {
       "team": "جويا",
-      "p": 9,
-      "w": 5,
+      "p": 10,
+      "w": 6,
       "d": 1,
       "l": 3,
-      "gf": 17,
+      "gf": 19,
       "ga": 7,
-      "pts": 16
+      "pts": 19
     },
     {
       "team": "التضامن صور",
-      "p": 9,
-      "w": 5,
+      "p": 10,
+      "w": 6,
       "d": 1,
       "l": 3,
-      "gf": 16,
+      "gf": 17,
       "ga": 17,
-      "pts": 16
+      "pts": 19
     },
     {
       "team": "العهد",
@@ -75,22 +75,22 @@
     },
     {
       "team": "الحكمة",
-      "p": 9,
+      "p": 10,
       "w": 1,
       "d": 5,
-      "l": 3,
+      "l": 4,
       "gf": 6,
-      "ga": 10,
+      "ga": 11,
       "pts": 8
     },
     {
       "team": "طرابلس",
-      "p": 9,
+      "p": 10,
       "w": 2,
       "d": 2,
-      "l": 5,
+      "l": 6,
       "gf": 10,
-      "ga": 16,
+      "ga": 18,
       "pts": 8
     },
     {
@@ -217,16 +217,20 @@
         "time": "14:15",
         "home": "التضامن صور",
         "away": "الحكمة",
-        "status": "upcoming",
-        "venue": "ملعب بلدية صور"
+        "status": "finished",
+        "venue": "ملعب بلدية صور",
+        "home_score": 1,
+        "away_score": 0
       },
       {
         "date": "2026-12-09",
         "time": "14:15",
         "home": "طرابلس",
         "away": "جويا",
-        "status": "upcoming",
-        "venue": "ملعب بلدية طرابلس"
+        "status": "finished",
+        "venue": "ملعب بلدية طرابلس",
+        "home_score": 0,
+        "away_score": 2
       },
       {
         "date": "2026-12-10",
@@ -394,6 +398,14 @@
     {
       "name": "Global Sports Archive – الصفاء والمبرة",
       "url": "https://globalsportsarchive.com/en/soccer/match/2026-12-08/safa-sc-vs-al-mabarrah-sc/4536500"
+    },
+    {
+      "name": "365Scores",
+      "url": "https://www.365scores.com/ar/football/league/premier-league-566/standings"
+    },
+    {
+      "name": "LiveSoccerTV",
+      "url": "https://www.livesoccertv.com/schedules/2026-12-09/"
     }
   ],
   "next": {
