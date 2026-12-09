@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-09",
+  "final": false,
+  "updated": "09:05",
+  "headline": "أرسنال يستقبل ريال مدريد وليفربول مع بورتو ودورتموند أمام إنتر في دوري الأبطال، والتضامن صور وجويا خارج الديار في بطولة فانتازيا",
+  "groups": [
+    {
+      "scope": "محلية",
+      "competition": "بطولة فانتازيا لكرة القدم – الأسبوع العاشر",
+      "matches": [
+        {
+          "time": "14:15",
+          "home": "التضامن صور",
+          "away": "الحكمة",
+          "status": "upcoming",
+          "venue": "ملعب بلدية صور",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "14:15",
+          "home": "طرابلس",
+          "away": "جويا",
+          "status": "upcoming",
+          "venue": "ملعب بلدية طرابلس",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "دوري أبطال أوروبا – الجولة السادسة",
+      "matches": [
+        {
+          "time": "22:00",
+          "home": "أرسنال",
+          "away": "ريال مدريد",
+          "status": "upcoming",
+          "venue": "ملعب الإمارات",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "ليفربول",
+          "away": "بورتو",
+          "status": "upcoming",
+          "venue": "أنفيلد",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "بوروسيا دورتموند",
+          "away": "إنتر ميلان",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "آيندهوفن",
+          "away": "أتلتيكو مدريد",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "شتوتغارت",
+          "away": "ليل",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "لانس",
+          "away": "بودو غليمت",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "لاسك لينز",
+          "away": "فنربخشة",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "19:45",
+          "home": "ريال بيتيس",
+          "away": "كومو",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "19:45",
+          "home": "سلوفان براتيسلافا",
+          "away": "شاختار دونيتسك",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "دوري أبطال آسيا 2 – الجولة السادسة",
+      "matches": [
+        {
+          "time": "18:00",
+          "home": "الريان",
+          "away": "التعاون",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "18:00",
+          "home": "الوحدة الإماراتي",
+          "away": "ناساف",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "دوري أبطال الخليج للأندية",
+      "matches": [
+        {
+          "time": "19:30",
+          "home": "الزوراء",
+          "away": "قطر",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري المصري",
+      "matches": [
+        {
+          "time": "20:00",
+          "home": "الزمالك",
+          "away": "المصري",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "الاتحاد اللبناني لكرة القدم – برنامج الأسبوع العاشر",
+      "url": "https://www.the-lfa.com.lb/"
+    },
+    {
+      "name": "Bundesliga.com – Champions League matchday 6",
+      "url": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6"
+    },
+    {
+      "name": "بطولات – مباريات الأربعاء 9-12-2026",
+      "url": "https://www.btolat.com/match-score?d=12.9.2026"
+    }
+  ]
+}
