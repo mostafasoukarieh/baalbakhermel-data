@@ -1,61 +1,231 @@
 {
   "date": "2026-12-10",
   "final": false,
-  "updated": "09:05",
-  "headline": "ختام الأسبوع العاشر من بطولة فانتازيا بلقاء الإخاء الأهلي عاليه والرياضي العباسية، وميلان يستضيف سندرلاند في الدوري الأوروبي",
+  "updated": "18:55",
+  "headline": "إسبانيا تبلغ نهائي كأس العالم للناشئين بركلات الترجيح على حساب السنغال، وميلان يستضيف سندرلاند في الدوري الأوروبي",
   "groups": [
     {
       "scope": "محلية",
       "competition": "بطولة فانتازيا لكرة القدم – الأسبوع العاشر",
       "matches": [
-        {"time": "13:30", "home": "الإخاء الأهلي عاليه", "away": "الرياضي العباسية", "status": "upcoming", "venue": "ملعب أمين عبد النور – بحمدون", "channel": "", "note": ""}
+        {
+          "time": "13:30",
+          "home": "الإخاء الأهلي عاليه",
+          "away": "الرياضي العباسية",
+          "status": "unknown",
+          "venue": "ملعب أمين عبد النور – بحمدون",
+          "channel": "",
+          "note": "لم تُنشر النتيجة في مصدر موثوق حتى الآن"
+        }
       ]
     },
     {
       "scope": "دولية",
       "competition": "الدوري الأوروبي – الجولة السادسة",
       "matches": [
-        {"time": "19:45", "home": "مرسيليا", "away": "سلتا فيغو", "status": "upcoming", "venue": "ملعب فيلودروم", "channel": "", "note": ""},
-        {"time": "19:45", "home": "ياغيلونيا بياليستوك", "away": "كريستال بالاس", "status": "upcoming", "venue": "ملعب مدينة بياليستوك", "channel": "", "note": ""},
-        {"time": "19:45", "home": "أومونيا", "away": "سلتيك", "status": "upcoming", "venue": "ملعب GSP – نيقوسيا", "channel": "", "note": ""},
-        {"time": "22:00", "home": "ميلان", "away": "سندرلاند", "status": "upcoming", "venue": "سان سيرو", "channel": "", "note": ""},
-        {"time": "22:00", "home": "باير ليفركوزن", "away": "بشكتاش", "status": "upcoming", "venue": "باي أرينا", "channel": "", "note": ""},
-        {"time": "22:00", "home": "ليون", "away": "يونيون سان جيلواز", "status": "upcoming", "venue": "ملعب ليون", "channel": "", "note": ""},
-        {"time": "22:00", "home": "بنفيكا", "away": "أوفي كريت", "status": "upcoming", "venue": "ملعب النور", "channel": "", "note": ""},
-        {"time": "22:00", "home": "بورنموث", "away": "فيكتوريا بلزن", "status": "upcoming", "venue": "ملعب فيتاليتي", "channel": "", "note": ""}
+        {
+          "time": "19:45",
+          "home": "مرسيليا",
+          "away": "سلتا فيغو",
+          "status": "upcoming",
+          "venue": "ملعب فيلودروم",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "19:45",
+          "home": "ياغيلونيا بياليستوك",
+          "away": "كريستال بالاس",
+          "status": "upcoming",
+          "venue": "ملعب مدينة بياليستوك",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "19:45",
+          "home": "أومونيا",
+          "away": "سلتيك",
+          "status": "upcoming",
+          "venue": "ملعب GSP – نيقوسيا",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "ميلان",
+          "away": "سندرلاند",
+          "status": "upcoming",
+          "venue": "سان سيرو",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "باير ليفركوزن",
+          "away": "بشكتاش",
+          "status": "upcoming",
+          "venue": "باي أرينا",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "ليون",
+          "away": "يونيون سان جيلواز",
+          "status": "upcoming",
+          "venue": "ملعب ليون",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "بنفيكا",
+          "away": "أوفي كريت",
+          "status": "upcoming",
+          "venue": "ملعب النور",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "بورنموث",
+          "away": "فيكتوريا بلزن",
+          "status": "upcoming",
+          "venue": "ملعب فيتاليتي",
+          "channel": "",
+          "note": ""
+        }
       ]
     },
     {
       "scope": "دولية",
       "competition": "دوري المؤتمر الأوروبي – الجولة الخامسة",
       "matches": [
-        {"time": "19:45", "home": "ريغا", "away": "أتالانتا", "status": "upcoming", "venue": "ملعب سكونتو", "channel": "", "note": ""},
-        {"time": "22:00", "home": "برايتون", "away": "موناكو", "status": "upcoming", "venue": "ملعب أميكس", "channel": "", "note": ""},
-        {"time": "22:00", "home": "سانت تروند", "away": "أياكس", "status": "upcoming", "venue": "ملعب ستاين", "channel": "", "note": ""}
+        {
+          "time": "19:45",
+          "home": "ريغا",
+          "away": "أتالانتا",
+          "status": "upcoming",
+          "venue": "ملعب سكونتو",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "برايتون",
+          "away": "موناكو",
+          "status": "upcoming",
+          "venue": "ملعب أميكس",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "سانت تروند",
+          "away": "أياكس",
+          "status": "upcoming",
+          "venue": "ملعب ستاين",
+          "channel": "",
+          "note": ""
+        }
       ]
     },
     {
       "scope": "دولية",
       "competition": "كأس العالم للناشئين (تحت 17 سنة) – نصف النهائي",
       "matches": [
-        {"time": "15:00", "home": "إسبانيا", "away": "السنغال", "status": "upcoming", "venue": "", "channel": "", "note": ""},
-        {"time": "17:00", "home": "فرنسا", "away": "إيطاليا", "status": "upcoming", "venue": "", "channel": "", "note": ""}
+        {
+          "time": "15:00",
+          "home": "إسبانيا",
+          "away": "السنغال",
+          "status": "finished",
+          "venue": "",
+          "channel": "",
+          "note": "إسبانيا إلى النهائي بركلات الترجيح",
+          "home_score": 0,
+          "away_score": 0,
+          "penalties": "4-2"
+        },
+        {
+          "time": "17:00",
+          "home": "فرنسا",
+          "away": "إيطاليا",
+          "status": "live",
+          "venue": "",
+          "channel": "",
+          "note": "آخر ما تأكد: الدقيقة 83",
+          "home_score": 0,
+          "away_score": 3
+        }
       ]
     },
     {
       "scope": "دولية",
       "competition": "الدوري المصري – الجولة العاشرة",
       "matches": [
-        {"time": "17:00", "home": "بتروجت", "away": "بيراميدز", "status": "upcoming", "venue": "", "channel": "", "note": ""},
-        {"time": "20:00", "home": "غزل المحلة", "away": "الأهلي", "status": "upcoming", "venue": "", "channel": "", "note": ""}
+        {
+          "time": "17:00",
+          "home": "بتروجت",
+          "away": "بيراميدز",
+          "status": "live",
+          "venue": "",
+          "channel": "",
+          "note": "بيراميدز تقدّم بهدفين في الشوط الأول، والشوط الثاني جارٍ",
+          "home_score": 0,
+          "away_score": 2
+        },
+        {
+          "time": "20:00",
+          "home": "غزل المحلة",
+          "away": "الأهلي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
       ]
     }
   ],
   "sources": [
-    {"name": "الأخبار – انتصاران لجويّا والتضامن وحسون يحطّ في العباسية", "url": "https://www.al-akhbar.com/NewspaperArticles/sports/913149/"},
-    {"name": "Sportpress – Europa League & Conference League matchday schedule (CET)", "url": "https://sportpress.international/2026-27-uefa-club-competitions-europa-league-conference-league-matchday-6-5/"},
-    {"name": "ParisFans – Europa League matchday 6 schedule", "url": "https://en.parisfans.fr/europa-league-matchday-6-schedule-and-standings-2.html"},
-    {"name": "Goal بالعربي – جدول مباريات اليوم الخميس 10 ديسمبر 2026", "url": "https://www.goal.com/ar-eg/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-10-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt17e5ee127573bdbc"},
-    {"name": "الشرق للأخبار – مواعيد مباريات اليوم الخميس 10 ديسمبر 2026", "url": "https://sports.asharq.com/football/125465/"}
+    {
+      "name": "الأخبار – انتصاران لجويّا والتضامن وحسون يحطّ في العباسية",
+      "url": "https://www.al-akhbar.com/NewspaperArticles/sports/913149/"
+    },
+    {
+      "name": "Sportpress – Europa League & Conference League matchday schedule (CET)",
+      "url": "https://sportpress.international/2026-27-uefa-club-competitions-europa-league-conference-league-matchday-6-5/"
+    },
+    {
+      "name": "ParisFans – Europa League matchday 6 schedule",
+      "url": "https://en.parisfans.fr/europa-league-matchday-6-schedule-and-standings-2.html"
+    },
+    {
+      "name": "Goal بالعربي – جدول مباريات اليوم الخميس 10 ديسمبر 2026",
+      "url": "https://www.goal.com/ar-eg/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-10-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt17e5ee127573bdbc"
+    },
+    {
+      "name": "الشرق للأخبار – مواعيد مباريات اليوم الخميس 10 ديسمبر 2026",
+      "url": "https://sports.asharq.com/football/125465/"
+    },
+    {
+      "name": "Pan Africa Football – Spain reach U-17 World Cup final via penalties",
+      "url": "https://panafricafootball.com/article/u17-world-cup-senegal-spain"
+    },
+    {
+      "name": "Yahoo Sports – Spain U17 beat Senegal on penalties",
+      "url": "https://sports.yahoo.com/college-sports/articles/spain-u17s-knock-senegal-penalties-152600500.html"
+    },
+    {
+      "name": "ESPN – France vs Italy U17",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401937034"
+    },
+    {
+      "name": "اليوم السابع – بيراميدز يتقدم على بتروجت 2-0 في الشوط الأول",
+      "url": "https://www.youm7.com/story/2026/12/10/%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%8A%D8%AA%D9%82%D8%AF%D9%85-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3-%D8%A8%D8%AA%D8%B1%D9%88%D8%AC%D8%AA-2-0-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D9%88%D8%B7/7650774"
+    },
+    {
+      "name": "بوابة الأهرام – بيراميدز يتقدم على بتروجت 2/0 في الشوط الأول",
+      "url": "https://gate.ahram.org.eg/News/6030832.aspx"
+    }
   ]
 }
