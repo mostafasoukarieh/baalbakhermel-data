@@ -1,272 +1,207 @@
 {
-  "date": "2026-12-09",
-  "final": true,
-  "updated": "00:55",
-  "headline": "ريال مدريد يهزم أرسنال 4-2 في لندن، وبورتو يفاجئ ليفربول 2-1 في أنفيلد، وجويا والتضامن صور يفوزان محلياً",
+  "date": "2026-12-10",
+  "final": false,
+  "updated": "09:05",
+  "headline": "ختام الأسبوع العاشر من بطولة فانتازيا بلقاء الإخاء الأهلي عاليه والرياضي العباسية، وميلان يستضيف سندرلاند في الدوري الأوروبي",
   "groups": [
     {
       "scope": "محلية",
       "competition": "بطولة فانتازيا لكرة القدم – الأسبوع العاشر",
       "matches": [
         {
-          "time": "14:15",
-          "home": "التضامن صور",
-          "away": "الحكمة",
-          "status": "finished",
-          "venue": "ملعب بلدية صور",
+          "time": "13:30",
+          "home": "الإخاء الأهلي عاليه",
+          "away": "الرياضي العباسية",
+          "status": "upcoming",
+          "venue": "ملعب أمين عبد النور – بحمدون",
           "channel": "",
-          "note": "",
-          "home_score": 1,
-          "away_score": 0
-        },
-        {
-          "time": "14:15",
-          "home": "طرابلس",
-          "away": "جويا",
-          "status": "finished",
-          "venue": "ملعب بلدية طرابلس",
-          "channel": "",
-          "note": "",
-          "home_score": 0,
-          "away_score": 2
+          "note": ""
         }
       ]
     },
     {
       "scope": "دولية",
-      "competition": "دوري أبطال أوروبا – الجولة السادسة",
+      "competition": "الدوري الأوروبي – الجولة السادسة",
       "matches": [
         {
-          "time": "22:00",
-          "home": "أرسنال",
-          "away": "ريال مدريد",
-          "status": "finished",
-          "venue": "ملعب الإمارات",
+          "time": "19:45",
+          "home": "مرسيليا",
+          "away": "سلتا فيغو",
+          "status": "upcoming",
+          "venue": "ملعب فيلودروم",
           "channel": "",
-          "note": "",
-          "home_score": 2,
-          "away_score": 4
-        },
-        {
-          "time": "22:00",
-          "home": "ليفربول",
-          "away": "بورتو",
-          "status": "finished",
-          "venue": "أنفيلد",
-          "channel": "",
-          "note": "",
-          "home_score": 1,
-          "away_score": 2
-        },
-        {
-          "time": "22:00",
-          "home": "بوروسيا دورتموند",
-          "away": "إنتر ميلان",
-          "status": "finished",
-          "venue": "",
-          "channel": "",
-          "note": "",
-          "home_score": 2,
-          "away_score": 1
-        },
-        {
-          "time": "22:00",
-          "home": "آيندهوفن",
-          "away": "أتلتيكو مدريد",
-          "status": "finished",
-          "venue": "",
-          "channel": "",
-          "note": "",
-          "home_score": 1,
-          "away_score": 1
-        },
-        {
-          "time": "22:00",
-          "home": "شتوتغارت",
-          "away": "ليل",
-          "status": "finished",
-          "venue": "",
-          "channel": "",
-          "note": "",
-          "home_score": 0,
-          "away_score": 1
-        },
-        {
-          "time": "22:00",
-          "home": "لانس",
-          "away": "بودو غليمت",
-          "status": "finished",
-          "venue": "",
-          "channel": "",
-          "note": "",
-          "home_score": 4,
-          "away_score": 0
-        },
-        {
-          "time": "22:00",
-          "home": "لاسك لينز",
-          "away": "فنربخشة",
-          "status": "finished",
-          "venue": "",
-          "channel": "",
-          "note": "",
-          "home_score": 2,
-          "away_score": 2
+          "note": ""
         },
         {
           "time": "19:45",
-          "home": "ريال بيتيس",
-          "away": "كومو",
-          "status": "finished",
-          "venue": "",
+          "home": "ياغيلونيا بياليستوك",
+          "away": "كريستال بالاس",
+          "status": "upcoming",
+          "venue": "ملعب مدينة بياليستوك",
           "channel": "",
-          "note": "",
-          "home_score": 0,
-          "away_score": 0
+          "note": ""
         },
         {
           "time": "19:45",
-          "home": "سلوفان براتيسلافا",
-          "away": "شاختار دونيتسك",
-          "status": "finished",
-          "venue": "",
+          "home": "أومونيا",
+          "away": "سلتيك",
+          "status": "upcoming",
+          "venue": "ملعب GSP – نيقوسيا",
           "channel": "",
-          "note": "",
-          "home_score": 0,
-          "away_score": 3
-        }
-      ]
-    },
-    {
-      "scope": "دولية",
-      "competition": "دوري أبطال آسيا 2 – الجولة السادسة",
-      "matches": [
-        {
-          "time": "18:00",
-          "home": "الريان",
-          "away": "التعاون",
-          "status": "finished",
-          "venue": "",
-          "channel": "",
-          "note": "",
-          "home_score": 1,
-          "away_score": 3
+          "note": ""
         },
         {
-          "time": "18:00",
-          "home": "الوحدة الإماراتي",
-          "away": "ناساف",
-          "status": "finished",
-          "venue": "",
+          "time": "22:00",
+          "home": "ميلان",
+          "away": "سندرلاند",
+          "status": "upcoming",
+          "venue": "سان سيرو",
           "channel": "",
-          "note": "",
-          "home_score": 2,
-          "away_score": 1
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "باير ليفركوزن",
+          "away": "بشكتاش",
+          "status": "upcoming",
+          "venue": "باي أرينا",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "ليون",
+          "away": "يونيون سان جيلواز",
+          "status": "upcoming",
+          "venue": "ملعب ليون",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "بنفيكا",
+          "away": "أوفي كريت",
+          "status": "upcoming",
+          "venue": "ملعب النور",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "بورنموث",
+          "away": "فيكتوريا بلزن",
+          "status": "upcoming",
+          "venue": "ملعب فيتاليتي",
+          "channel": "",
+          "note": ""
         }
       ]
     },
     {
       "scope": "دولية",
-      "competition": "دوري أبطال الخليج للأندية",
+      "competition": "دوري المؤتمر الأوروبي – الجولة الخامسة",
       "matches": [
         {
-          "time": "19:30",
-          "home": "الزوراء",
-          "away": "قطر",
-          "status": "finished",
-          "venue": "",
+          "time": "19:45",
+          "home": "ريغا",
+          "away": "أتالانتا",
+          "status": "upcoming",
+          "venue": "ملعب سكونتو",
           "channel": "",
-          "note": "",
-          "home_score": 0,
-          "away_score": 1
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "برايتون",
+          "away": "موناكو",
+          "status": "upcoming",
+          "venue": "ملعب أميكس",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "سانت تروند",
+          "away": "أياكس",
+          "status": "upcoming",
+          "venue": "ملعب ستاين",
+          "channel": "",
+          "note": ""
         }
       ]
     },
     {
       "scope": "دولية",
-      "competition": "الدوري المصري",
+      "competition": "كأس العالم للناشئين (تحت 17 سنة) – نصف النهائي",
       "matches": [
+        {
+          "time": "15:00",
+          "home": "إسبانيا",
+          "away": "السنغال",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "17:00",
+          "home": "فرنسا",
+          "away": "إيطاليا",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري المصري – الجولة العاشرة",
+      "matches": [
+        {
+          "time": "17:00",
+          "home": "بتروجت",
+          "away": "بيراميدز",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
         {
           "time": "20:00",
-          "home": "الزمالك",
-          "away": "المصري",
-          "status": "finished",
+          "home": "غزل المحلة",
+          "away": "الأهلي",
+          "status": "upcoming",
           "venue": "",
           "channel": "",
-          "note": "",
-          "home_score": 1,
-          "away_score": 1
+          "note": ""
         }
       ]
     }
   ],
   "sources": [
     {
-      "name": "الاتحاد اللبناني لكرة القدم – برنامج الأسبوع العاشر",
-      "url": "https://www.the-lfa.com.lb/"
+      "name": "الأخبار – انتصاران لجويّا والتضامن وحسون يحطّ في العباسية",
+      "url": "https://www.al-akhbar.com/NewspaperArticles/sports/913149/"
     },
     {
-      "name": "Bundesliga.com – Champions League matchday 6",
-      "url": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6"
+      "name": "Sportpress – Europa League & Conference League matchday schedule (CET)",
+      "url": "https://sportpress.international/2026-27-uefa-club-competitions-europa-league-conference-league-matchday-6-5/"
     },
     {
-      "name": "بطولات – مباريات الأربعاء 9-12-2026",
-      "url": "https://www.btolat.com/match-score?d=12.9.2026"
+      "name": "ParisFans – Europa League matchday 6 schedule",
+      "url": "https://en.parisfans.fr/europa-league-matchday-6-schedule-and-standings-2.html"
     },
     {
-      "name": "لبنان 24 – بطولة لبنان: فوز جويا على طرابلس والتضامن على الحكمة",
-      "url": "https://www.lebanon24.com/news/sports/1605035/"
+      "name": "Goal بالعربي – جدول مباريات اليوم الخميس 10 ديسمبر 2026",
+      "url": "https://www.goal.com/ar-eg/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-10-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt17e5ee127573bdbc"
     },
     {
-      "name": "MTV – جويا يستعيد توازنه بعد فوزه على طرابلس 2-0",
-      "url": "https://www.mtv.com.lb/news/1766741"
-    },
-    {
-      "name": "ESPN – Arsenal 2-4 Real Madrid",
-      "url": "https://www.espn.co.uk/football/match/_/gameId/401915367"
-    },
-    {
-      "name": "ESPN – Liverpool 1-2 FC Porto",
-      "url": "https://www.espn.com/soccer/report/_/gameId/401915369"
-    },
-    {
-      "name": "ParisFans – Champions League matchday 6 results",
-      "url": "https://en.parisfans.fr/champions-league-matchday-6-results-and-standings-2.html"
-    },
-    {
-      "name": "سعودي – نتائج دوري أبطال أوروبا الأربعاء",
-      "url": "https://www.so3ody.com/news/226959/%D9%85%D9%81%D8%A7%D8%AC%D8%A2%D8%AA-%D9%86%D8%A7%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/%D9%83%D8%B1%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9"
-    },
-    {
-      "name": "الشرق للأخبار – دورتموند يخطف فوزاً مثيراً على إنتر",
-      "url": "https://sports.asharq.com/football/125498/%D8%AF%D9%88%D8%B1%D8%AA%D9%85%D9%88%D9%86%D8%AF-%D9%8A%D8%AE%D8%B7%D9%81-%D9%81%D9%88%D8%B2%D8%A7-%D9%85%D8%AB%D9%8A%D8%B1%D8%A7-%D8%B9%D9%84%D9%89-%D8%A5%D9%86%D8%AA%D8%B1-%D9%85%D9%8A%D9%84%D8%A7%D9%86-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A3%D8%A8%D8%B7%D8%A7%D9%84/"
-    },
-    {
-      "name": "CNews – Lens et Lille s'imposent",
-      "url": "https://www.cnews.fr/sport/2026-12-09/ligue-des-champions-lens-et-lille-simposent-respectivement-contre-bodoglimt-4-0-et"
-    },
-    {
-      "name": "سبق – التعاون يتغلب على الريان",
-      "url": "https://sabq.org/article/32frkrl"
-    },
-    {
-      "name": "عاجل – التعاون يصعق الريان 3-1",
-      "url": "https://ajel.sa/sports/6mxjzz2a9"
-    },
-    {
-      "name": "الإمارات 24 – الوحدة يتغلب على ناساف 2-1",
-      "url": "https://emirates24.net/sports/0912/148938/"
-    },
-    {
-      "name": "شفق نيوز – قطر يفوز على الزوراء بهدف",
-      "url": "https://shafaq.com/ar/%D8%B1%D9%8A%D9%80%D8%A7%D8%B6%D8%A9/%D9%82%D8%B7%D8%B1-%D9%8A%D9%81%D9%88%D8%B2-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B2%D9%88%D8%B1%D8%A7-%D9%81%D9%8A-%D8%B9%D9%82%D8%B1-%D8%AF%D8%A7%D8%B1%D9%87-%D8%A8%D9%87%D8%AF%D9%81-%D9%88%D8%AD%D9%8A%D8%AF"
-    },
-    {
-      "name": "الوطن سبورت – الزمالك يتعادل مع المصري",
-      "url": "https://sport.elwatannews.com/ar/1/1/1323568/%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%8A%D8%B3%D9%82%D8%B7-%D9%81%D9%8A-%D9%81%D8%AE-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D9%81%D8%B1%D8%B5-%D8%A7%D9%84%D9%85%D9%87%D8%AF%D8%B1%D8%A9"
+      "name": "الشرق للأخبار – مواعيد مباريات اليوم الخميس 10 ديسمبر 2026",
+      "url": "https://sports.asharq.com/football/125465/"
     }
   ],
   "post_url": "",
-  "title": "نتائج مباريات الأربعاء 9 كانون الأول 2026",
-  "phase": "results"
+  "title": "مباريات اليوم الخميس 10 كانون الأول 2026",
+  "phase": "fixtures"
 }
