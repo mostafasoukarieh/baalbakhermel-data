@@ -1,8 +1,8 @@
 {
   "date": "2026-12-10",
   "final": false,
-  "updated": "09:05",
-  "headline": "ختام الأسبوع العاشر من بطولة فانتازيا بلقاء الإخاء الأهلي عاليه والرياضي العباسية، وميلان يستضيف سندرلاند في الدوري الأوروبي",
+  "updated": "18:55",
+  "headline": "إسبانيا تبلغ نهائي كأس العالم للناشئين بركلات الترجيح على حساب السنغال، وميلان يستضيف سندرلاند في الدوري الأوروبي",
   "groups": [
     {
       "scope": "محلية",
@@ -12,10 +12,10 @@
           "time": "13:30",
           "home": "الإخاء الأهلي عاليه",
           "away": "الرياضي العباسية",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "ملعب أمين عبد النور – بحمدون",
           "channel": "",
-          "note": ""
+          "note": "لم تُنشر النتيجة في مصدر موثوق حتى الآن"
         }
       ]
     },
@@ -138,19 +138,24 @@
           "time": "15:00",
           "home": "إسبانيا",
           "away": "السنغال",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "إسبانيا إلى النهائي بركلات الترجيح",
+          "home_score": 0,
+          "away_score": 0,
+          "penalties": "4-2"
         },
         {
           "time": "17:00",
           "home": "فرنسا",
           "away": "إيطاليا",
-          "status": "upcoming",
+          "status": "live",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "آخر ما تأكد: الدقيقة 83",
+          "home_score": 0,
+          "away_score": 3
         }
       ]
     },
@@ -162,10 +167,12 @@
           "time": "17:00",
           "home": "بتروجت",
           "away": "بيراميدز",
-          "status": "upcoming",
+          "status": "live",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "بيراميدز تقدّم بهدفين في الشوط الأول، والشوط الثاني جارٍ",
+          "home_score": 0,
+          "away_score": 2
         },
         {
           "time": "20:00",
@@ -199,9 +206,29 @@
     {
       "name": "الشرق للأخبار – مواعيد مباريات اليوم الخميس 10 ديسمبر 2026",
       "url": "https://sports.asharq.com/football/125465/"
+    },
+    {
+      "name": "Pan Africa Football – Spain reach U-17 World Cup final via penalties",
+      "url": "https://panafricafootball.com/article/u17-world-cup-senegal-spain"
+    },
+    {
+      "name": "Yahoo Sports – Spain U17 beat Senegal on penalties",
+      "url": "https://sports.yahoo.com/college-sports/articles/spain-u17s-knock-senegal-penalties-152600500.html"
+    },
+    {
+      "name": "ESPN – France vs Italy U17",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401937034"
+    },
+    {
+      "name": "اليوم السابع – بيراميدز يتقدم على بتروجت 2-0 في الشوط الأول",
+      "url": "https://www.youm7.com/story/2026/12/10/%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%8A%D8%AA%D9%82%D8%AF%D9%85-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3-%D8%A8%D8%AA%D8%B1%D9%88%D8%AC%D8%AA-2-0-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D9%88%D8%B7/7650774"
+    },
+    {
+      "name": "بوابة الأهرام – بيراميدز يتقدم على بتروجت 2/0 في الشوط الأول",
+      "url": "https://gate.ahram.org.eg/News/6030832.aspx"
     }
   ],
   "post_url": "",
-  "title": "مباريات اليوم الخميس 10 كانون الأول 2026",
-  "phase": "fixtures"
+  "title": "مباريات اليوم الخميس 10 كانون الأول 2026: النتائج أولاً بأول",
+  "phase": "partial"
 }
