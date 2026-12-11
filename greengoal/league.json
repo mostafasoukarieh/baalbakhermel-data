@@ -1,7 +1,7 @@
 {
   "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى",
   "season": "2026-2027",
-  "updated": "2026-12-09 16:25",
+  "updated": "2026-12-11 08:30",
   "standings": [
     {
       "team": "الصفاء",
@@ -94,6 +94,16 @@
       "pts": 8
     },
     {
+      "team": "الرياضي العباسية",
+      "p": 9,
+      "w": 1,
+      "d": 4,
+      "l": 4,
+      "gf": 7,
+      "ga": 11,
+      "pts": 7
+    },
+    {
       "team": "المبرة",
       "p": 10,
       "w": 2,
@@ -105,81 +115,17 @@
     },
     {
       "team": "الإخاء الأهلي عاليه",
-      "p": 9,
+      "p": 10,
       "w": 1,
       "d": 2,
-      "l": 6,
+      "l": 7,
       "gf": 4,
-      "ga": 14,
+      "ga": 16,
       "pts": 5
-    },
-    {
-      "team": "الرياضي العباسية",
-      "p": 8,
-      "w": 0,
-      "d": 4,
-      "l": 4,
-      "gf": 5,
-      "ga": 11,
-      "pts": 4
     }
   ],
   "previous": {
-    "title": "نتائج الأسبوع التاسع",
-    "matches": [
-      {
-        "date": "2026-12-03",
-        "home": "النجمة",
-        "away": "الرياضي العباسية",
-        "status": "finished",
-        "home_score": 4,
-        "away_score": 1
-      },
-      {
-        "date": "2026-12-03",
-        "home": "شباب الساحل",
-        "away": "طرابلس",
-        "status": "finished",
-        "home_score": 2,
-        "away_score": 1,
-        "venue": "ملعب نادي العهد – طريق المطار"
-      },
-      {
-        "date": "2026-12-03",
-        "home": "الأنصار",
-        "away": "جويا",
-        "status": "finished",
-        "home_score": 1,
-        "away_score": 0
-      },
-      {
-        "date": "2026-12-04",
-        "home": "المبرة",
-        "away": "التضامن صور",
-        "status": "finished",
-        "home_score": 0,
-        "away_score": 1
-      },
-      {
-        "date": "2026-12-04",
-        "home": "العهد",
-        "away": "الصفاء",
-        "status": "finished",
-        "home_score": 2,
-        "away_score": 2
-      },
-      {
-        "date": "2026-12-05",
-        "home": "الحكمة",
-        "away": "الإخاء الأهلي عاليه",
-        "status": "finished",
-        "home_score": 0,
-        "away_score": 0
-      }
-    ]
-  },
-  "current": {
-    "title": "مباريات الأسبوع العاشر",
+    "title": "نتائج الأسبوع العاشر",
     "matches": [
       {
         "date": "2026-12-08",
@@ -237,12 +183,76 @@
         "time": "13:30",
         "home": "الإخاء الأهلي عاليه",
         "away": "الرياضي العباسية",
+        "status": "finished",
+        "venue": "ملعب بلدية بحمدون",
+        "home_score": 0,
+        "away_score": 2,
+        "note": "الهدفان: إيشاكا ديارا وإبراهيم مهنا"
+      }
+    ]
+  },
+  "current": {
+    "title": "مباريات الأسبوع الحادي عشر",
+    "matches": [
+      {
+        "date": "2026-12-13",
+        "time": "14:15",
+        "home": "الصفاء",
+        "away": "الحكمة",
         "status": "upcoming",
-        "venue": "ملعب بلدية بحمدون"
+        "venue": "ملعب الصفاء"
+      },
+      {
+        "date": "2026-12-13",
+        "time": "16:00",
+        "home": "العهد",
+        "away": "جويا",
+        "status": "upcoming",
+        "venue": "ملعب محمد سعيد سعد"
+      },
+      {
+        "date": "2026-12-14",
+        "time": "14:15",
+        "home": "طرابلس",
+        "away": "النجمة",
+        "status": "upcoming",
+        "venue": "ملعب بلدية طرابلس"
+      },
+      {
+        "date": "2026-12-14",
+        "time": "14:15",
+        "home": "الأنصار",
+        "away": "المبرة",
+        "status": "upcoming",
+        "venue": "مجمع فؤاد شهاب"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "14:15",
+        "home": "الرياضي العباسية",
+        "away": "التضامن صور",
+        "status": "upcoming",
+        "venue": "ملعب عباس ناصر"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "14:15",
+        "home": "شباب الساحل",
+        "away": "الإخاء الأهلي عاليه",
+        "status": "upcoming",
+        "venue": "ملعب العهد"
       }
     ]
   },
   "sources": [
+    {
+      "name": "الأخبار – الفوز الأول للرياضي العباسية",
+      "url": "https://www.al-akhbar.com/NewspaperArticles/sports/913303/"
+    },
+    {
+      "name": "FlashScore – الإخاء الأهلي عاليه والرياضي العباسية",
+      "url": "https://www.flashscore.com/match/football/al-akhaa-al-ahli-aley-h6OKhG2C/al-riyadi-abbasiyah-bFEJzUd3/"
+    },
     {
       "name": "الاتحاد اللبناني لكرة القدم – بيان برنامج الأسبوعين العاشر والحادي عشر",
       "url": "https://www.the-lfa.com.lb/"
@@ -400,65 +410,8 @@
       "url": "https://globalsportsarchive.com/en/soccer/match/2026-12-08/safa-sc-vs-al-mabarrah-sc/4536500"
     },
     {
-      "name": "365Scores",
-      "url": "https://www.365scores.com/ar/football/league/premier-league-566/standings"
-    },
-    {
       "name": "LiveSoccerTV",
       "url": "https://www.livesoccertv.com/schedules/2026-12-09/"
     }
-  ],
-  "next": {
-    "title": "مباريات الأسبوع الحادي عشر",
-    "matches": [
-      {
-        "date": "2026-12-13",
-        "time": "14:15",
-        "home": "الصفاء",
-        "away": "الحكمة",
-        "status": "upcoming",
-        "venue": "ملعب الصفاء"
-      },
-      {
-        "date": "2026-12-13",
-        "time": "16:00",
-        "home": "العهد",
-        "away": "جويا",
-        "status": "upcoming",
-        "venue": "ملعب محمد سعيد سعد"
-      },
-      {
-        "date": "2026-12-14",
-        "time": "14:15",
-        "home": "طرابلس",
-        "away": "النجمة",
-        "status": "upcoming",
-        "venue": "ملعب بلدية طرابلس"
-      },
-      {
-        "date": "2026-12-14",
-        "time": "14:15",
-        "home": "الأنصار",
-        "away": "المبرة",
-        "status": "upcoming",
-        "venue": "مجمع فؤاد شهاب"
-      },
-      {
-        "date": "2026-12-15",
-        "time": "14:15",
-        "home": "الرياضي العباسية",
-        "away": "التضامن صور",
-        "status": "upcoming",
-        "venue": "ملعب عباس ناصر"
-      },
-      {
-        "date": "2026-12-15",
-        "time": "14:15",
-        "home": "شباب الساحل",
-        "away": "الإخاء الأهلي عاليه",
-        "status": "upcoming",
-        "venue": "ملعب العهد"
-      }
-    ]
-  }
+  ]
 }
