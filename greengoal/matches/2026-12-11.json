@@ -1,8 +1,8 @@
 {
   "date": "2026-12-11",
-  "final": false,
-  "updated": "18:55",
-  "headline": "ديربي جدة بين الاتحاد والأهلي يتصدّر جمعة الدوري السعودي، والهلال ضيف الخلود",
+  "final": true,
+  "updated": "00:50",
+  "headline": "ديربي جدة ينتهي بالتعادل 1-1، والخلود يوقف الهلال بتعادل قاتل 2-2",
   "groups": [
     {
       "scope": "دولية",
@@ -23,19 +23,23 @@
           "time": "16:50",
           "home": "الخلود",
           "away": "الهلال",
-          "status": "unknown",
+          "status": "finished",
           "venue": "ملعب نادي الحزم – الرس",
           "channel": "",
-          "note": "النتيجة النهائية لم تتأكد بعد"
+          "note": "ثنائية لإيكر كورتاجارينا (منها هدف التعادل في الوقت بدل الضائع)، وهدفان لأولي واتكينز",
+          "home_score": 2,
+          "away_score": 2
         },
         {
           "time": "19:30",
           "home": "الاتحاد",
           "away": "الأهلي",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "مدينة الملك عبدالله الرياضية – جدة",
           "channel": "",
-          "note": "ديربي جدة"
+          "note": "ديربي جدة انتهى بالتعادل، والهدفان من ركلتي جزاء",
+          "home_score": 1,
+          "away_score": 1
         }
       ]
     },
@@ -47,10 +51,12 @@
           "time": "22:00",
           "home": "إلتشي",
           "away": "إشبيلية",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "ملعب مارتينيز فاليرو",
           "channel": "beIN Sports 1",
-          "note": ""
+          "note": "",
+          "home_score": 0,
+          "away_score": 0
         }
       ]
     },
@@ -62,10 +68,12 @@
           "time": "21:45",
           "home": "أودينيزي",
           "away": "فروزينوني",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "هدف فوز فروزينوني لمونتيريزي في الدقيقة 90+3",
+          "home_score": 2,
+          "away_score": 3
         }
       ]
     },
@@ -77,10 +85,12 @@
           "time": "21:30",
           "home": "هامبورغ",
           "away": "شالكه",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "فولكسباركشتاديون",
           "channel": "",
-          "note": ""
+          "note": "شالكه حسم المباراة بثلاثة أهداف في الشوط الأول",
+          "home_score": 1,
+          "away_score": 3
         }
       ]
     },
@@ -92,10 +102,12 @@
           "time": "21:45",
           "home": "أوكسير",
           "away": "تولوز",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "ملعب آبيه ديشان",
           "channel": "beIN Sports 2",
-          "note": ""
+          "note": "هدف التعادل لأوكسير جاء بخطأ دفاعي (هدف عكسي) في الدقيقة 79",
+          "home_score": 1,
+          "away_score": 1
         }
       ]
     }
@@ -110,10 +122,6 @@
       "url": "https://insights.betfred.com/football/fixtures/11-12-2026/"
     },
     {
-      "name": "Khel Now – Al Ittihad vs Al Ahli preview",
-      "url": "https://khelnow.com/football/al-ittihad-vs-al-ahli-preview-saudi-pro-league-202612"
-    },
-    {
       "name": "football.com – Al Qadsiah 2-1 Al-Fateh",
       "url": "https://www.football.com/ng/news/171641"
     },
@@ -124,6 +132,30 @@
     {
       "name": "ESPN – Al Kholood vs Al Hilal",
       "url": "https://www.espn.com/soccer/match/_/gameId/401900859/al-hilal-al-kholood"
+    },
+    {
+      "name": "اليوم السابع – تعادل الاتحاد والأهلي 1-1",
+      "url": "https://www.youm7.com/story/2026/12/11/%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%B6%D8%AF-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-1-1-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%AC%D8%AF%D8%A9-%D8%A8%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A/7651816"
+    },
+    {
+      "name": "سبق – الخلود يفرض التعادل على الهلال",
+      "url": "https://sabq.org/article/mze9qji"
+    },
+    {
+      "name": "Bundesliga.com – Hamburg 1-3 Schalke",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/hamburg-schalke-match-report-highlights-matchday-13-dzeko-karius-40377"
+    },
+    {
+      "name": "Football Italia – Udinese 2-3 Frosinone",
+      "url": "https://football-italia.net/udinese-2-3-frosinone-monterisi/"
+    },
+    {
+      "name": "Corriere dello Sport – Auxerre 1-1 Toulouse",
+      "url": "https://www.corrieredellosport.it/news/calcio/calcio-estero/ligue-1/2026/12/11-153223650/diallo_illude_il_tolosa_l_autogol_di_tap_salva_l_auxerre_finisce_1-1_l_anticipo_di_ligue_1"
+    },
+    {
+      "name": "beIN Sports – Elche 0-0 Sevilla",
+      "url": "https://www.beinsports.com/en-mena/football/la-liga/elche-vs-sevilla-2026-12-13"
     }
   ]
 }
