@@ -1,50 +1,129 @@
 {
   "date": "2026-12-11",
   "final": false,
-  "updated": "09:05",
+  "updated": "18:55",
   "headline": "ديربي جدة بين الاتحاد والأهلي يتصدّر جمعة الدوري السعودي، والهلال ضيف الخلود",
   "groups": [
     {
       "scope": "دولية",
       "competition": "الدوري السعودي للمحترفين – الجولة 15",
       "matches": [
-        {"time": "13:40", "home": "القادسية", "away": "الفتح", "status": "upcoming", "venue": "", "channel": "", "note": ""},
-        {"time": "16:50", "home": "الخلود", "away": "الهلال", "status": "upcoming", "venue": "", "channel": "", "note": ""},
-        {"time": "19:30", "home": "الاتحاد", "away": "الأهلي", "status": "upcoming", "venue": "مدينة الملك عبدالله الرياضية – جدة", "channel": "", "note": "ديربي جدة"}
+        {
+          "time": "13:40",
+          "home": "القادسية",
+          "away": "الفتح",
+          "status": "finished",
+          "venue": "ملعب أرامكو – الخبر",
+          "channel": "",
+          "note": "هدف الفوز لمحمد القحطاني في الدقيقة 90",
+          "home_score": 2,
+          "away_score": 1
+        },
+        {
+          "time": "16:50",
+          "home": "الخلود",
+          "away": "الهلال",
+          "status": "unknown",
+          "venue": "ملعب نادي الحزم – الرس",
+          "channel": "",
+          "note": "النتيجة النهائية لم تتأكد بعد"
+        },
+        {
+          "time": "19:30",
+          "home": "الاتحاد",
+          "away": "الأهلي",
+          "status": "upcoming",
+          "venue": "مدينة الملك عبدالله الرياضية – جدة",
+          "channel": "",
+          "note": "ديربي جدة"
+        }
       ]
     },
     {
       "scope": "دولية",
       "competition": "الدوري الإسباني",
       "matches": [
-        {"time": "22:00", "home": "إلتشي", "away": "إشبيلية", "status": "upcoming", "venue": "ملعب مارتينيز فاليرو", "channel": "beIN Sports 1", "note": ""}
+        {
+          "time": "22:00",
+          "home": "إلتشي",
+          "away": "إشبيلية",
+          "status": "upcoming",
+          "venue": "ملعب مارتينيز فاليرو",
+          "channel": "beIN Sports 1",
+          "note": ""
+        }
       ]
     },
     {
       "scope": "دولية",
       "competition": "الدوري الإيطالي",
       "matches": [
-        {"time": "21:45", "home": "أودينيزي", "away": "فروزينوني", "status": "upcoming", "venue": "", "channel": "", "note": ""}
+        {
+          "time": "21:45",
+          "home": "أودينيزي",
+          "away": "فروزينوني",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
       ]
     },
     {
       "scope": "دولية",
       "competition": "الدوري الألماني",
       "matches": [
-        {"time": "21:30", "home": "هامبورغ", "away": "شالكه", "status": "upcoming", "venue": "فولكسباركشتاديون", "channel": "", "note": ""}
+        {
+          "time": "21:30",
+          "home": "هامبورغ",
+          "away": "شالكه",
+          "status": "upcoming",
+          "venue": "فولكسباركشتاديون",
+          "channel": "",
+          "note": ""
+        }
       ]
     },
     {
       "scope": "دولية",
       "competition": "الدوري الفرنسي",
       "matches": [
-        {"time": "21:45", "home": "أوكسير", "away": "تولوز", "status": "upcoming", "venue": "ملعب آبيه ديشان", "channel": "beIN Sports 2", "note": ""}
+        {
+          "time": "21:45",
+          "home": "أوكسير",
+          "away": "تولوز",
+          "status": "upcoming",
+          "venue": "ملعب آبيه ديشان",
+          "channel": "beIN Sports 2",
+          "note": ""
+        }
       ]
     }
   ],
   "sources": [
-    {"name": "بطولات – نتائج ومواعيد الجمعة 11 كانون الأول 2026", "url": "https://www.btolat.com/match-score?d=12.11.2026"},
-    {"name": "Betfred – Football fixtures 11 December 2026", "url": "https://insights.betfred.com/football/fixtures/11-12-2026/"},
-    {"name": "Khel Now – Al Ittihad vs Al Ahli preview", "url": "https://khelnow.com/football/al-ittihad-vs-al-ahli-preview-saudi-pro-league-202612"}
+    {
+      "name": "بطولات – نتائج ومواعيد الجمعة 11 كانون الأول 2026",
+      "url": "https://www.btolat.com/match-score?d=12.11.2026"
+    },
+    {
+      "name": "Betfred – Football fixtures 11 December 2026",
+      "url": "https://insights.betfred.com/football/fixtures/11-12-2026/"
+    },
+    {
+      "name": "Khel Now – Al Ittihad vs Al Ahli preview",
+      "url": "https://khelnow.com/football/al-ittihad-vs-al-ahli-preview-saudi-pro-league-202612"
+    },
+    {
+      "name": "football.com – Al Qadsiah 2-1 Al-Fateh",
+      "url": "https://www.football.com/ng/news/171641"
+    },
+    {
+      "name": "Dongqiudi – Al-Qadisiya vs Al Fateh (2-1)",
+      "url": "https://m.dongqiudi.com/en/live/al-qadisiya-vs-al-fateh/50002900-50006354"
+    },
+    {
+      "name": "ESPN – Al Kholood vs Al Hilal",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401900859/al-hilal-al-kholood"
+    }
   ]
 }
