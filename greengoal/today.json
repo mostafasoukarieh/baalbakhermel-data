@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
-  "final": false,
-  "updated": "18:53",
-  "headline": "مانشستر سيتي يستقبل تشلسي، وبرشلونة في ضيافة مالقة، والنصر أمام الشباب في ديربي الرياض",
+  "final": true,
+  "updated": "00:55",
+  "headline": "برشلونة يكتسح مالقة بسداسية، وتعادل مثير 3-3 بين مانشستر سيتي وتشلسي، وصنداونز يُقصي بالميراس بركلات الترجيح",
   "groups": [
     {
       "scope": "دولية",
@@ -12,37 +12,45 @@
           "time": "17:00",
           "home": "ليفربول",
           "away": "ليدز يونايتد",
-          "status": "unknown",
+          "status": "finished",
           "venue": "ملعب أنفيلد",
           "channel": "beIN Sports 1",
-          "note": "النتيجة النهائية تُؤكَّد لاحقاً"
+          "note": "",
+          "home_score": 0,
+          "away_score": 0
         },
         {
           "time": "17:00",
           "home": "إيبسويتش تاون",
           "away": "نيوكاسل يونايتد",
-          "status": "unknown",
+          "status": "finished",
           "venue": "ملعب بورتمان رود",
           "channel": "beIN Sports 5",
-          "note": "النتيجة النهائية تُؤكَّد لاحقاً"
+          "note": "",
+          "home_score": 0,
+          "away_score": 3
         },
         {
           "time": "17:00",
           "home": "فولهام",
           "away": "برينتفورد",
-          "status": "unknown",
+          "status": "finished",
           "venue": "ملعب كرايفن كوتيج",
           "channel": "beIN Sports 4",
-          "note": "النتيجة النهائية تُؤكَّد لاحقاً"
+          "note": "",
+          "home_score": 0,
+          "away_score": 2
         },
         {
           "time": "19:30",
           "home": "مانشستر سيتي",
           "away": "تشلسي",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "ملعب الاتحاد",
           "channel": "beIN Sports 1",
-          "note": ""
+          "note": "",
+          "home_score": 3,
+          "away_score": 3
         }
       ]
     },
@@ -54,28 +62,34 @@
           "time": "17:15",
           "home": "فياريال",
           "away": "رايو فايكانو",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 8",
-          "note": "النتيجة النهائية تُؤكَّد لاحقاً"
+          "note": "",
+          "home_score": 2,
+          "away_score": 0
         },
         {
           "time": "19:30",
           "home": "مالقة",
           "away": "برشلونة",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 4",
-          "note": ""
+          "note": "",
+          "home_score": 0,
+          "away_score": 6
         },
         {
           "time": "22:00",
           "home": "ريال بيتيس",
           "away": "راسينغ سانتاندير",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 4",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 1
         }
       ]
     },
@@ -87,19 +101,23 @@
           "time": "16:25",
           "home": "الاتفاق",
           "away": "الحزم",
-          "status": "unknown",
+          "status": "finished",
           "venue": "ملعب الأمير محمد بن فهد – الدمام",
           "channel": "ثمانية",
-          "note": "النتيجة النهائية تُؤكَّد لاحقاً"
+          "note": "",
+          "home_score": 2,
+          "away_score": 1
         },
         {
           "time": "19:30",
           "home": "النصر",
           "away": "الشباب",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "ملعب الأول بارك – الرياض",
           "channel": "ثمانية",
-          "note": "ديربي الرياض"
+          "note": "ديربي الرياض",
+          "home_score": 2,
+          "away_score": 1
         }
       ]
     },
@@ -111,10 +129,13 @@
           "time": "19:00",
           "home": "بالميراس",
           "away": "ماميلودي صنداونز",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 2",
-          "note": ""
+          "note": "صنداونز إلى النهائي بركلات الترجيح ويلاقي باريس سان جيرمان الأربعاء في الدوحة",
+          "home_score": 0,
+          "away_score": 0,
+          "penalties": "4-5"
         }
       ]
     },
@@ -148,10 +169,12 @@
           "time": "19:30",
           "home": "بوروسيا مونشنغلادباخ",
           "away": "آينتراخت فرانكفورت",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 2
         }
       ]
     },
@@ -163,10 +186,12 @@
           "time": "18:15",
           "home": "باريس سان جيرمان",
           "away": "باريس إف سي",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 3",
-          "note": "ديربي العاصمة الفرنسية – النتيجة النهائية تُؤكَّد لاحقاً"
+          "note": "ديربي العاصمة الفرنسية",
+          "home_score": 2,
+          "away_score": 0
         }
       ]
     },
@@ -178,10 +203,12 @@
           "time": "21:45",
           "home": "كومو",
           "away": "بولونيا",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 1
         }
       ]
     }
@@ -218,9 +245,61 @@
     {
       "name": "fussballnationalmannschaft.net – Köln schlägt Leipzig 4:1",
       "url": "https://www.fussballnationalmannschaft.net/fussball-heute-ergebnisse-koeln-leipzig-4-1-123354068.html"
+    },
+    {
+      "name": "ESPN – Man City 3-3 Chelsea",
+      "url": "https://www.espn.co.uk/football/match/_/gameId/401878742"
+    },
+    {
+      "name": "Manchester City – match report",
+      "url": "https://www.mancity.com/news/mens/manchester-city-v-chelsea-match-report-12-december-2026-63932691"
+    },
+    {
+      "name": "TimesLIVE (Reuters) – Liverpool held by Leeds, Brentford beat Fulham",
+      "url": "https://www.timeslive.co.za/sport/soccer/2026-12-12-liverpool-held-goalless-by-leeds-brentford-beat-fulham-to-go-fourth/"
+    },
+    {
+      "name": "101 Great Goals – Premier League round-up",
+      "url": "https://www.101greatgoals.com/football/premier-league/premier-league-round-up-fulham-brentford-newcastle-ipswich/"
+    },
+    {
+      "name": "Yahoo Sports (AFP) – Barcelona hammer Malaga, Betis held",
+      "url": "https://sports.yahoo.com/soccer/articles/la-liga-leaders-barcelona-hammer-222020257.html"
+    },
+    {
+      "name": "Infobae (Europa Press) – Betis 1-1 Racing, Villarreal 2-0 Rayo",
+      "url": "https://www.infobae.com/america/agencias/2026/12/12/cronica-el-racing-de-santander-rasca-al-betis-un-empate-y-el-villarreal-continua-progresando/"
+    },
+    {
+      "name": "ESPN – Málaga 0-6 Barcelona",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401882770"
+    },
+    {
+      "name": "اليوم السابع – ترتيب الدوري السعودي بعد فوز النصر",
+      "url": "https://www.youm7.com/story/2026/12/12/%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%8A%D9%87%D8%B2%D9%85-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8-%D9%88%D9%8A%D8%B7%D8%A7%D8%B1%D8%AF-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9/7653109"
+    },
+    {
+      "name": "عاجل – الاتفاق يخطف الحزم 2-1",
+      "url": "https://ajel.sa/sports/l4o0zdw12"
+    },
+    {
+      "name": "TSN (AP) – Sundowns beat Palmeiras on penalties",
+      "url": "https://www.tsn.ca/soccer/article/mamelodi-beats-palmeiras-on-penalties-to-face-psg-in-intercontinental-cup-final/"
+    },
+    {
+      "name": "Flashscore – PSG v Paris FC",
+      "url": "https://www.flashscore.com/news/psg-paris-fc-report-ligue-1-december-12-2026/8xd6hqbM/"
+    },
+    {
+      "name": "fussballspiele.de – Gladbach 2:2 Frankfurt",
+      "url": "https://fussballspiele.de/spiel/1575249"
+    },
+    {
+      "name": "AGI – Como-Bologna 2-1",
+      "url": "https://www.agi.it/sport/news/2026-12-12/como-bologna-40403799/"
     }
   ],
   "post_url": "",
-  "title": "مباريات اليوم السبت 12 كانون الأول 2026: النتائج أولاً بأول",
-  "phase": "partial"
+  "title": "نتائج مباريات السبت 12 كانون الأول 2026",
+  "phase": "results"
 }
