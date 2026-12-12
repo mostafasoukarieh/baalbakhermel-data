@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-12",
+  "final": false,
+  "updated": "08:41",
+  "headline": "مانشستر سيتي يستقبل تشلسي، وبرشلونة في ضيافة مالقة، والنصر أمام الشباب في ديربي الرياض",
+  "groups": [
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإنكليزي الممتاز – المرحلة 15",
+      "matches": [
+        {
+          "time": "17:00",
+          "home": "ليفربول",
+          "away": "ليدز يونايتد",
+          "status": "upcoming",
+          "venue": "ملعب أنفيلد",
+          "channel": "beIN Sports 1",
+          "note": ""
+        },
+        {
+          "time": "17:00",
+          "home": "إيبسويتش تاون",
+          "away": "نيوكاسل يونايتد",
+          "status": "upcoming",
+          "venue": "ملعب بورتمان رود",
+          "channel": "beIN Sports 5",
+          "note": ""
+        },
+        {
+          "time": "17:00",
+          "home": "فولهام",
+          "away": "برينتفورد",
+          "status": "upcoming",
+          "venue": "ملعب كرايفن كوتيج",
+          "channel": "beIN Sports 4",
+          "note": ""
+        },
+        {
+          "time": "19:30",
+          "home": "مانشستر سيتي",
+          "away": "تشلسي",
+          "status": "upcoming",
+          "venue": "ملعب الاتحاد",
+          "channel": "beIN Sports 1",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإسباني – المرحلة 16",
+      "matches": [
+        {
+          "time": "17:15",
+          "home": "فياريال",
+          "away": "رايو فايكانو",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 8",
+          "note": ""
+        },
+        {
+          "time": "19:30",
+          "home": "مالقة",
+          "away": "برشلونة",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 4",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "ريال بيتيس",
+          "away": "راسينغ سانتاندير",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 4",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري السعودي للمحترفين – الجولة 15",
+      "matches": [
+        {
+          "time": "16:25",
+          "home": "الاتفاق",
+          "away": "الحزم",
+          "status": "upcoming",
+          "venue": "ملعب الأمير محمد بن فهد – الدمام",
+          "channel": "ثمانية",
+          "note": ""
+        },
+        {
+          "time": "19:30",
+          "home": "النصر",
+          "away": "الشباب",
+          "status": "upcoming",
+          "venue": "ملعب الأول بارك – الرياض",
+          "channel": "ثمانية",
+          "note": "ديربي الرياض"
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "كأس القارات للأندية",
+      "matches": [
+        {
+          "time": "19:00",
+          "home": "بالميراس",
+          "away": "ماميلودي صنداونز",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 2",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الألماني – المرحلة 13",
+      "matches": [
+        {
+          "time": "16:30",
+          "home": "بوروسيا دورتموند",
+          "away": "أوغسبورغ",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "16:30",
+          "home": "كولن",
+          "away": "لايبزيغ",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "19:30",
+          "home": "بوروسيا مونشنغلادباخ",
+          "away": "آينتراخت فرانكفورت",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الفرنسي – المرحلة 14",
+      "matches": [
+        {
+          "time": "18:15",
+          "home": "باريس سان جيرمان",
+          "away": "باريس إف سي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 3",
+          "note": "ديربي العاصمة الفرنسية"
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإيطالي – المرحلة 15",
+      "matches": [
+        {
+          "time": "21:45",
+          "home": "كومو",
+          "away": "بولونيا",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Sport News Africa – Premier League fixtures 12-14 December 2026",
+      "url": "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-12-14-december-2026/"
+    },
+    {
+      "name": "اليوم السابع – مواعيد مباريات السبت 12-12-2026",
+      "url": "https://www.youm7.com/story/2026/12/12/%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-12-%E2%80%93-12-%E2%80%93-2026-%D9%88%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA/7651399"
+    },
+    {
+      "name": "الوئام – مباريات السبت 12 ديسمبر 2026",
+      "url": "https://www.alweeam.com.sa/1304521/2026/%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-12-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D9%88%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA"
+    },
+    {
+      "name": "as-goal – أهم مباريات السبت 12 ديسمبر 2026",
+      "url": "https://as-goal.net/koora-news/european-football/most-important-matches-today-saturday-december-12-2026/"
+    }
+  ]
+}
