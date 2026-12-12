@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "final": false,
-  "updated": "08:41",
+  "updated": "18:53",
   "headline": "مانشستر سيتي يستقبل تشلسي، وبرشلونة في ضيافة مالقة، والنصر أمام الشباب في ديربي الرياض",
   "groups": [
     {
@@ -12,28 +12,28 @@
           "time": "17:00",
           "home": "ليفربول",
           "away": "ليدز يونايتد",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "ملعب أنفيلد",
           "channel": "beIN Sports 1",
-          "note": ""
+          "note": "النتيجة النهائية تُؤكَّد لاحقاً"
         },
         {
           "time": "17:00",
           "home": "إيبسويتش تاون",
           "away": "نيوكاسل يونايتد",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "ملعب بورتمان رود",
           "channel": "beIN Sports 5",
-          "note": ""
+          "note": "النتيجة النهائية تُؤكَّد لاحقاً"
         },
         {
           "time": "17:00",
           "home": "فولهام",
           "away": "برينتفورد",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "ملعب كرايفن كوتيج",
           "channel": "beIN Sports 4",
-          "note": ""
+          "note": "النتيجة النهائية تُؤكَّد لاحقاً"
         },
         {
           "time": "19:30",
@@ -54,10 +54,10 @@
           "time": "17:15",
           "home": "فياريال",
           "away": "رايو فايكانو",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "beIN Sports 8",
-          "note": ""
+          "note": "النتيجة النهائية تُؤكَّد لاحقاً"
         },
         {
           "time": "19:30",
@@ -87,10 +87,10 @@
           "time": "16:25",
           "home": "الاتفاق",
           "away": "الحزم",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "ملعب الأمير محمد بن فهد – الدمام",
           "channel": "ثمانية",
-          "note": ""
+          "note": "النتيجة النهائية تُؤكَّد لاحقاً"
         },
         {
           "time": "19:30",
@@ -126,19 +126,23 @@
           "time": "16:30",
           "home": "بوروسيا دورتموند",
           "away": "أوغسبورغ",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 4,
+          "away_score": 2
         },
         {
           "time": "16:30",
           "home": "كولن",
           "away": "لايبزيغ",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 4,
+          "away_score": 1
         },
         {
           "time": "19:30",
@@ -159,10 +163,10 @@
           "time": "18:15",
           "home": "باريس سان جيرمان",
           "away": "باريس إف سي",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "beIN Sports 3",
-          "note": "ديربي العاصمة الفرنسية"
+          "note": "ديربي العاصمة الفرنسية – النتيجة النهائية تُؤكَّد لاحقاً"
         }
       ]
     },
@@ -198,6 +202,22 @@
     {
       "name": "as-goal – أهم مباريات السبت 12 ديسمبر 2026",
       "url": "https://as-goal.net/koora-news/european-football/most-important-matches-today-saturday-december-12-2026/"
+    },
+    {
+      "name": "ESPN – Dortmund 4-2 Augsburg",
+      "url": "https://www.espn.com.sg/football/match/_/gameId/401884709"
+    },
+    {
+      "name": "t-online – BVB gewinnt 4:2 gegen Augsburg",
+      "url": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59394/anpfiff-bei-dortmund-vs-augsburg-bundesliga-liveticker.html"
+    },
+    {
+      "name": "t-online Köln – 1. FC Köln 4:1 gegen RB Leipzig",
+      "url": "https://koeln.t-online.de/region/koeln/id_101564608/1-fc-koeln-4-1-gegen-rb-leipzig-fc-koeln-feiert-deutlichen-heimsieg.html"
+    },
+    {
+      "name": "fussballnationalmannschaft.net – Köln schlägt Leipzig 4:1",
+      "url": "https://www.fussballnationalmannschaft.net/fussball-heute-ergebnisse-koeln-leipzig-4-1-123354068.html"
     }
   ]
 }
