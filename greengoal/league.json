@@ -1,7 +1,7 @@
 {
   "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى",
   "season": "2026-2027",
-  "updated": "2026-12-13 17:30",
+  "updated": "2026-12-13 18:25",
   "standings": [
     {
       "team": "الصفاء",
@@ -35,12 +35,12 @@
     },
     {
       "team": "جويا",
-      "p": 10,
+      "p": 11,
       "w": 6,
       "d": 1,
-      "l": 3,
+      "l": 4,
       "gf": 19,
-      "ga": 7,
+      "ga": 8,
       "pts": 19
     },
     {
@@ -55,13 +55,13 @@
     },
     {
       "team": "العهد",
-      "p": 10,
-      "w": 3,
+      "p": 11,
+      "w": 4,
       "d": 4,
       "l": 3,
-      "gf": 9,
+      "gf": 10,
       "ga": 12,
-      "pts": 13
+      "pts": 16
     },
     {
       "team": "شباب الساحل",
@@ -209,8 +209,10 @@
         "time": "16:00",
         "home": "العهد",
         "away": "جويا",
-        "status": "unknown",
-        "venue": "ملعب محمد سعيد سعد"
+        "status": "finished",
+        "venue": "ملعب محمد سعيد سعد",
+        "home_score": 1,
+        "away_score": 0
       },
       {
         "date": "2026-12-14",
@@ -426,6 +428,14 @@
     {
       "name": "LiveSoccerTV",
       "url": "https://www.livesoccertv.com/schedules/2026-12-13/"
+    },
+    {
+      "name": "365Scores – العهد وجويا",
+      "url": "https://www.365scores.com/ar/football/team/al-ahed-8287"
+    },
+    {
+      "name": "FlashScore – العهد وجويا",
+      "url": "https://www.flashscore.com/match/football/al-ahed-x0AZzP5L/jwayya-sc-ngjsT3hU/"
     }
   ]
 }
