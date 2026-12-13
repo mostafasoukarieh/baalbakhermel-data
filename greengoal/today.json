@@ -1,8 +1,8 @@
 {
   "date": "2026-12-13",
-  "final": false,
-  "updated": "18:50",
-  "headline": "أرسنال يكتسح بورنموث 4-1 ولاتسيو يكسب ديربي روما، والعهد والصفاء يفوزان محلياً",
+  "final": true,
+  "updated": "00:55",
+  "headline": "ريال مدريد يكتسح أوساسونا 5-0 وأستون فيلا يسحق كوفنتري 6-0، وهوفنهايم يُسقط بايرن 3-1، والصفاء والعهد يفوزان محلياً",
   "groups": [
     {
       "scope": "محلية",
@@ -73,19 +73,23 @@
           "time": "18:30",
           "home": "كوفنتري سيتي",
           "away": "أستون فيلا",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 1",
-          "note": "جارية وقت التحديث، والنتيجة في تحديث الليل"
+          "note": "ثلاثية لنيكولاس جاكسون",
+          "home_score": 0,
+          "away_score": 6
         },
         {
           "time": "21:00",
           "home": "كريستال بالاس",
           "away": "مانشستر يونايتد",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "ملعب سيلهرست بارك",
           "channel": "beIN Sports 1",
-          "note": ""
+          "note": "ثنائية لجان فيليب ماتيتا",
+          "home_score": 2,
+          "away_score": 1
         }
       ]
     },
@@ -108,28 +112,34 @@
           "time": "17:15",
           "home": "ديبورتيفو لا كورونيا",
           "away": "أتلتيك بلباو",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 2",
-          "note": "جارية وقت التحديث، والنتيجة في تحديث الليل"
+          "note": "",
+          "home_score": 1,
+          "away_score": 1
         },
         {
           "time": "19:30",
           "home": "ريال سوسيداد",
           "away": "خيتافي",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 2",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 0
         },
         {
           "time": "22:00",
           "home": "ريال مدريد",
           "away": "أوساسونا",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "ملعب سانتياغو برنابيو",
           "channel": "beIN Sports 2",
-          "note": ""
+          "note": "",
+          "home_score": 5,
+          "away_score": 0
         }
       ]
     },
@@ -163,10 +173,12 @@
           "time": "21:45",
           "home": "نابولي",
           "away": "ميلان",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 1
         }
       ]
     },
@@ -178,19 +190,23 @@
           "time": "18:30",
           "home": "هوفنهايم",
           "away": "بايرن ميونيخ",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": "جارية وقت التحديث، والنتيجة في تحديث الليل"
+          "note": "",
+          "home_score": 3,
+          "away_score": 1
         },
         {
           "time": "20:30",
           "home": "فيردر بريمن",
           "away": "باير ليفركوزن",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 0,
+          "away_score": 3
         }
       ]
     },
@@ -202,10 +218,12 @@
           "time": "21:45",
           "home": "ليون",
           "away": "مرسيليا",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 3",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 2
         }
       ]
     }
@@ -262,9 +280,53 @@
     {
       "name": "LaPresse – Inter 3-3 Torino",
       "url": "https://uk.lapresse.it/sport-en/2026/12/13/serie-a-inter-torino-3-3-the-final/"
+    },
+    {
+      "name": "ESPN – Coventry 0-6 Aston Villa",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879208"
+    },
+    {
+      "name": "Sky Sports – Coventry 0-6 Aston Villa",
+      "url": "https://www.skysports.com/football/coventry-city-vs-aston-villa/7639191650982603232"
+    },
+    {
+      "name": "Sky Sports – Crystal Palace 2-1 Man Utd",
+      "url": "https://www.skysports.com/football/crystal-palace-vs-manchester-united/report/559587"
+    },
+    {
+      "name": "ESPN – Real Madrid 5-0 Osasuna",
+      "url": "https://www.espn.co.uk/football/match/_/gameId/401882769"
+    },
+    {
+      "name": "Infobae – Real Madrid 5-0 Osasuna",
+      "url": "https://www.infobae.com/america/agencias/2026/12/13/cronica-del-real-madrid-ca-osasuna-5-0/"
+    },
+    {
+      "name": "La Nación – Real Sociedad 2-0 Getafe",
+      "url": "https://www.lanacion.com.ar/deportes/canchallena/real-sociedad-vencio-2-0-a-getafe-por-la-liga-de-espana-nid13122026/"
+    },
+    {
+      "name": "EITB – Deportivo 1-1 Athletic",
+      "url": "https://kirolakeitb.eus/es/futbol/equipos/athletic-club/2026/12/13/resumen-goles-athletic-deportivo-coruna-empate-riazor-jornada-16-laliga/"
+    },
+    {
+      "name": "ANSA – Napoli-Milan 1-1",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/napoli-milan-1-1-un-pari-che-scontenta-tutti_892dcd57-e33d-4bad-bdde-f4d3a319a326.html"
+    },
+    {
+      "name": "ESPN – Hoffenheim 3-1 Bayern",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401884707"
+    },
+    {
+      "name": "Werder Bremen – Spielbericht Leverkusen",
+      "url": "https://www.werder.de/news/maenner/2026-2027/spielbericht-leverkusen-13122026"
+    },
+    {
+      "name": "Ouest-France – Lyon-Marseille",
+      "url": "https://www.ouest-france.fr/sport/football/ligue-1/direct/direct-lyon-marseille-suivez-lolympico-de-la-14e-journee-de-ligue-1-en-live-7d0e54c6-28c9-4e99-bd5a-e4cc4f762a62"
     }
   ],
   "post_url": "",
-  "title": "مباريات اليوم الأحد 13 كانون الأول 2026: النتائج أولاً بأول",
-  "phase": "partial"
+  "title": "نتائج مباريات الأحد 13 كانون الأول 2026",
+  "phase": "results"
 }
