@@ -1,8 +1,8 @@
 {
   "date": "2026-12-13",
   "final": false,
-  "updated": "09:20",
-  "headline": "العهد يستقبل جويا والصفاء يواجه الحكمة، وديربي روما وقمة نابولي وميلان وريال مدريد مع أوساسونا",
+  "updated": "18:50",
+  "headline": "أرسنال يكتسح بورنموث 4-1 ولاتسيو يكسب ديربي روما، والعهد والصفاء يفوزان محلياً",
   "groups": [
     {
       "scope": "محلية",
@@ -12,19 +12,23 @@
           "time": "14:15",
           "home": "الصفاء",
           "away": "الحكمة",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "ملعب الصفاء",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 0
         },
         {
           "time": "16:00",
           "home": "العهد",
           "away": "جويا",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "ملعب محمد سعيد سعد",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 0
         }
       ]
     },
@@ -36,37 +40,43 @@
           "time": "16:00",
           "home": "أرسنال",
           "away": "بورنموث",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "ملعب الإمارات",
           "channel": "beIN Sports 1",
-          "note": ""
+          "note": "",
+          "home_score": 4,
+          "away_score": 1
         },
         {
           "time": "16:00",
           "home": "برايتون",
           "away": "إيفرتون",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 4",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 1
         },
         {
           "time": "16:00",
           "home": "سندرلاند",
           "away": "نوتنغهام فورست",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 5",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 2
         },
         {
           "time": "18:30",
           "home": "كوفنتري سيتي",
           "away": "أستون فيلا",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "beIN Sports 1",
-          "note": ""
+          "note": "جارية وقت التحديث، والنتيجة في تحديث الليل"
         },
         {
           "time": "21:00",
@@ -87,19 +97,21 @@
           "time": "15:00",
           "home": "أتلتيكو مدريد",
           "away": "فالنسيا",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "ملعب ميتروبوليتانو",
           "channel": "beIN Sports 2",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 2
         },
         {
           "time": "17:15",
           "home": "ديبورتيفو لا كورونيا",
           "away": "أتلتيك بلباو",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "beIN Sports 2",
-          "note": ""
+          "note": "جارية وقت التحديث، والنتيجة في تحديث الليل"
         },
         {
           "time": "19:30",
@@ -129,19 +141,23 @@
           "time": "13:30",
           "home": "لاتسيو",
           "away": "روما",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "الملعب الأولمبي",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 1
         },
         {
           "time": "16:00",
           "home": "إنتر ميلان",
           "away": "تورينو",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 3,
+          "away_score": 3
         },
         {
           "time": "21:45",
@@ -162,10 +178,10 @@
           "time": "18:30",
           "home": "هوفنهايم",
           "away": "بايرن ميونيخ",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "جارية وقت التحديث، والنتيجة في تحديث الليل"
         },
         {
           "time": "20:30",
@@ -210,9 +226,45 @@
     {
       "name": "Sport Flash – Programm 13.12.2026",
       "url": "https://www.sport-flash.com/sports/football/de/calendar/2026-12-13"
+    },
+    {
+      "name": "الأخبار/اللواء/مركز بيروت للأخبار – الصفاء ينهي الذهاب متصدراً",
+      "url": "https://beirutnewscenter.com/sports/94607/"
+    },
+    {
+      "name": "سفير الشمال – الصفاء والحكمة",
+      "url": "https://safiralchamal.com/2026/12/13/749622/"
+    },
+    {
+      "name": "FlashScore – العهد وجويا",
+      "url": "https://www.flashscore.com/match/football/al-ahed-x0AZzP5L/jwayya-sc-ngjsT3hU/"
+    },
+    {
+      "name": "ESPN – Lazio 2-1 Roma",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401875007"
+    },
+    {
+      "name": "The Analyst – Arsenal 4-1 Bournemouth",
+      "url": "https://theanalyst.com/articles/arsenal-vs-bournemouth-stats-premier-league-12-2026"
+    },
+    {
+      "name": "Sky Sports – Brighton 2-1 Everton",
+      "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-everton/6340859074955926232"
+    },
+    {
+      "name": "Sky Sports – Sunderland 2-2 Nottingham Forest",
+      "url": "https://www.skysports.com/football/sunderland-vs-nottingham-forest/6184774994106549232"
+    },
+    {
+      "name": "ESPN – Atlético 2-2 Valencia",
+      "url": "https://www.espn.co.uk/football/report/_/gameId/401882776"
+    },
+    {
+      "name": "LaPresse – Inter 3-3 Torino",
+      "url": "https://uk.lapresse.it/sport-en/2026/12/13/serie-a-inter-torino-3-3-the-final/"
     }
   ],
   "post_url": "",
-  "title": "مباريات اليوم الأحد 13 كانون الأول 2026",
-  "phase": "fixtures"
+  "title": "مباريات اليوم الأحد 13 كانون الأول 2026: النتائج أولاً بأول",
+  "phase": "partial"
 }
