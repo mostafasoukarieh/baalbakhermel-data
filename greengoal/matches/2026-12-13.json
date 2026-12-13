@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-13",
+  "final": false,
+  "updated": "09:20",
+  "headline": "العهد يستقبل جويا والصفاء يواجه الحكمة، وديربي روما وقمة نابولي وميلان وريال مدريد مع أوساسونا",
+  "groups": [
+    {
+      "scope": "محلية",
+      "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى (الأسبوع 11)",
+      "matches": [
+        {
+          "time": "14:15",
+          "home": "الصفاء",
+          "away": "الحكمة",
+          "status": "upcoming",
+          "venue": "ملعب الصفاء",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "16:00",
+          "home": "العهد",
+          "away": "جويا",
+          "status": "upcoming",
+          "venue": "ملعب محمد سعيد سعد",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإنكليزي الممتاز – المرحلة 15",
+      "matches": [
+        {
+          "time": "16:00",
+          "home": "أرسنال",
+          "away": "بورنموث",
+          "status": "upcoming",
+          "venue": "ملعب الإمارات",
+          "channel": "beIN Sports 1",
+          "note": ""
+        },
+        {
+          "time": "16:00",
+          "home": "برايتون",
+          "away": "إيفرتون",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 4",
+          "note": ""
+        },
+        {
+          "time": "16:00",
+          "home": "سندرلاند",
+          "away": "نوتنغهام فورست",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 5",
+          "note": ""
+        },
+        {
+          "time": "18:30",
+          "home": "كوفنتري سيتي",
+          "away": "أستون فيلا",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 1",
+          "note": ""
+        },
+        {
+          "time": "21:00",
+          "home": "كريستال بالاس",
+          "away": "مانشستر يونايتد",
+          "status": "upcoming",
+          "venue": "ملعب سيلهرست بارك",
+          "channel": "beIN Sports 1",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإسباني",
+      "matches": [
+        {
+          "time": "15:00",
+          "home": "أتلتيكو مدريد",
+          "away": "فالنسيا",
+          "status": "upcoming",
+          "venue": "ملعب ميتروبوليتانو",
+          "channel": "beIN Sports 2",
+          "note": ""
+        },
+        {
+          "time": "17:15",
+          "home": "ديبورتيفو لا كورونيا",
+          "away": "أتلتيك بلباو",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 2",
+          "note": ""
+        },
+        {
+          "time": "19:30",
+          "home": "ريال سوسيداد",
+          "away": "خيتافي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 2",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "ريال مدريد",
+          "away": "أوساسونا",
+          "status": "upcoming",
+          "venue": "ملعب سانتياغو برنابيو",
+          "channel": "beIN Sports 2",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإيطالي – المرحلة 15",
+      "matches": [
+        {
+          "time": "13:30",
+          "home": "لاتسيو",
+          "away": "روما",
+          "status": "upcoming",
+          "venue": "الملعب الأولمبي",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "16:00",
+          "home": "إنتر ميلان",
+          "away": "تورينو",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "21:45",
+          "home": "نابولي",
+          "away": "ميلان",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الألماني – المرحلة 13",
+      "matches": [
+        {
+          "time": "18:30",
+          "home": "هوفنهايم",
+          "away": "بايرن ميونيخ",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "20:30",
+          "home": "فيردر بريمن",
+          "away": "باير ليفركوزن",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الفرنسي – المرحلة 14",
+      "matches": [
+        {
+          "time": "21:45",
+          "home": "ليون",
+          "away": "مرسيليا",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 3",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "الأخبار – الدوري اللبناني يدخل مرحلة «غربلة» الأجانب",
+      "url": "https://www.al-akhbar.com/NewspaperArticles/sports/913419/"
+    },
+    {
+      "name": "بطولات – مباريات الأحد 13-12-2026",
+      "url": "https://www.btolat.com/match-score?d=12.13.2026"
+    },
+    {
+      "name": "Betfred Insights – 13 December 2026 fixtures",
+      "url": "https://insights.betfred.com/football/fixtures/13-12-2026/"
+    },
+    {
+      "name": "Sport Flash – Programm 13.12.2026",
+      "url": "https://www.sport-flash.com/sports/football/de/calendar/2026-12-13"
+    }
+  ]
+}
