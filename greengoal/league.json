@@ -1,7 +1,7 @@
 {
   "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى",
   "season": "2026-2027",
-  "updated": "2026-12-14 14:22",
+  "updated": "2026-12-14 15:32",
   "standings": [
     {
       "team": "الصفاء",
@@ -219,19 +219,19 @@
         "time": "14:15",
         "home": "طرابلس",
         "away": "النجمة",
-        "status": "upcoming",
-        "venue": "ملعب بلدية طرابلس"
+        "status": "live",
+        "venue": "ملعب بلدية طرابلس",
+        "home_score": 0,
+        "away_score": 0,
+        "minute": 45
       },
       {
         "date": "2026-12-14",
         "time": "14:15",
         "home": "الأنصار",
         "away": "المبرة",
-        "status": "live",
-        "venue": "مجمع فؤاد شهاب",
-        "home_score": 0,
-        "away_score": 0,
-        "minute": 5
+        "status": "unknown",
+        "venue": "مجمع فؤاد شهاب"
       },
       {
         "date": "2026-12-15",
@@ -447,6 +447,14 @@
     {
       "name": "365Scores",
       "url": "https://www.365scores.com/football/match/premier-league-566/al-ansar-al-mabarrah-8288-8292-566"
+    },
+    {
+      "name": "SofaScore – طرابلس والنجمة",
+      "url": "https://www.sofascore.com/football/match/ac-tripoli-nejmeh-sc/inqsmVzb"
+    },
+    {
+      "name": "365Scores – طرابلس والنجمة",
+      "url": "https://www.365scores.com/en-uk/football/match/premier-league-566/nejmeh-sc-tripoli-sc-8291-8766-566"
     }
   ]
 }
