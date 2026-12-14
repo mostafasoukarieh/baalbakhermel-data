@@ -1,67 +1,177 @@
 {
   "date": "2026-12-14",
   "final": false,
-  "updated": "09:05",
-  "headline": "الأنصار والنجمة يختتمان ذهاب بطولة فانتازيا ظهراً، وتوتنهام في ضيافة هال سيتي مساءً",
+  "updated": "19:05",
+  "headline": "طرابلس يفرض التعادل على النجمة، وتوتنهام في ضيافة هال سيتي مساءً",
   "groups": [
     {
       "scope": "محلية",
       "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى (الأسبوع 11)",
       "matches": [
-        {"time": "14:15", "home": "طرابلس", "away": "النجمة", "status": "upcoming", "venue": "ملعب طرابلس البلدي", "channel": "", "note": ""},
-        {"time": "14:15", "home": "الأنصار", "away": "المبرة", "status": "upcoming", "venue": "مجمع فؤاد شهاب – جونيه", "channel": "", "note": ""}
+        {
+          "time": "14:15",
+          "home": "طرابلس",
+          "away": "النجمة",
+          "status": "finished",
+          "venue": "ملعب طرابلس البلدي",
+          "channel": "",
+          "note": "",
+          "home_score": 1,
+          "away_score": 1
+        },
+        {
+          "time": "14:15",
+          "home": "الأنصار",
+          "away": "المبرة",
+          "status": "unknown",
+          "venue": "مجمع فؤاد شهاب – جونيه",
+          "channel": "",
+          "note": "بانتظار تأكيد النتيجة"
+        }
       ]
     },
     {
       "scope": "دولية",
       "competition": "الدوري الإنكليزي الممتاز – المرحلة 15",
       "matches": [
-        {"time": "22:00", "home": "هال سيتي", "away": "توتنهام", "status": "upcoming", "venue": "", "channel": "beIN Sports 1", "note": ""}
+        {
+          "time": "22:00",
+          "home": "هال سيتي",
+          "away": "توتنهام",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 1",
+          "note": ""
+        }
       ]
     },
     {
       "scope": "دولية",
       "competition": "الدوري الإسباني – المرحلة 16",
       "matches": [
-        {"time": "22:00", "home": "إسبانيول", "away": "سيلتا فيغو", "status": "upcoming", "venue": "", "channel": "beIN Sports 2", "note": ""}
+        {
+          "time": "22:00",
+          "home": "إسبانيول",
+          "away": "سيلتا فيغو",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 2",
+          "note": ""
+        }
       ]
     },
     {
       "scope": "دولية",
       "competition": "الدوري الإيطالي – المرحلة 15",
       "matches": [
-        {"time": "19:30", "home": "أتالانتا", "away": "جنوى", "status": "upcoming", "venue": "", "channel": "", "note": ""},
-        {"time": "21:45", "home": "يوفنتوس", "away": "مونزا", "status": "upcoming", "venue": "", "channel": "", "note": ""}
+        {
+          "time": "19:30",
+          "home": "أتالانتا",
+          "away": "جنوى",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "21:45",
+          "home": "يوفنتوس",
+          "away": "مونزا",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
       ]
     },
     {
       "scope": "دولية",
       "competition": "الدوري البرتغالي",
       "matches": [
-        {"time": "22:15", "home": "بنفيكا", "away": "براغا", "status": "upcoming", "venue": "", "channel": "", "note": ""}
+        {
+          "time": "22:15",
+          "home": "بنفيكا",
+          "away": "براغا",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
       ]
     },
     {
       "scope": "دولية",
       "competition": "الدوري التركي",
       "matches": [
-        {"time": "19:00", "home": "غازي عنتاب", "away": "بشكتاش", "status": "upcoming", "venue": "", "channel": "", "note": ""}
+        {
+          "time": "19:00",
+          "home": "غازي عنتاب",
+          "away": "بشكتاش",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
       ]
     },
     {
       "scope": "دولية",
       "competition": "الدوري المصري – المرحلة 11",
       "matches": [
-        {"time": "17:00", "home": "سموحة", "away": "الزمالك", "status": "upcoming", "venue": "", "channel": "", "note": ""},
-        {"time": "20:00", "home": "الأهلي", "away": "بترول أسيوط", "status": "upcoming", "venue": "", "channel": "", "note": ""},
-        {"time": "20:00", "home": "بيراميدز", "away": "البنك الأهلي", "status": "upcoming", "venue": "", "channel": "", "note": ""}
+        {
+          "time": "17:00",
+          "home": "سموحة",
+          "away": "الزمالك",
+          "status": "unknown",
+          "venue": "",
+          "channel": "",
+          "note": "بانتظار تأكيد النتيجة"
+        },
+        {
+          "time": "20:00",
+          "home": "الأهلي",
+          "away": "بترول أسيوط",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "20:00",
+          "home": "بيراميدز",
+          "away": "البنك الأهلي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
       ]
     }
   ],
   "sources": [
-    {"name": "الأخبار – العهد يُسكت الألسن ويفوز على جويا", "url": "https://al-akhbar.com/NewspaperArticles/sports/913591/"},
-    {"name": "الشرق للرياضة – مواعيد مباريات الاثنين 14 كانون الأول", "url": "https://sports.asharq.com/football/125801/"},
-    {"name": "Goal – جدول مباريات الإثنين 14 ديسمبر 2026", "url": "https://www.goal.com/ar-eg/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A7%D9%95%D8%AB%D9%86%D9%8A%D9%86-14-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt3ddf64c6b2d59e03"},
-    {"name": "Sky Sports – Fixtures 14 December 2026", "url": "https://www.skysports.com/football-scores-fixtures/2026-12-14"}
+    {
+      "name": "MTV – طرابلس يفرض التعادل ١-١ على النجمة",
+      "url": "https://www.mtv.com.lb/news/1768094"
+    },
+    {
+      "name": "اللواء – الأنصار والمبرة وطرابلس والنجمة",
+      "url": "https://aliwaa.com.lb/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D8%A7%D9%86%D8%B5%D8%A7%D8%B1-%D9%8A%D8%AC%D8%AA%D8%A7%D8%AD-%D8%B4%D8%A8%D8%A7%D9%83-%D8%A7%D9%84%D9%85%D8%A8%D8%B1%D8%A9-%D9%88%D9%8A%D9%86%D8%AA%D8%B2%D8%B9-%D8%A7%D9%84%D9%88%D8%B5%D8%A7%D9%81%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%86%D8%AC%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D9%85%D8%B9-%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3"
+    },
+    {
+      "name": "الأخبار – العهد يُسكت الألسن ويفوز على جويا",
+      "url": "https://al-akhbar.com/NewspaperArticles/sports/913591/"
+    },
+    {
+      "name": "الشرق للرياضة – مواعيد مباريات الاثنين 14 كانون الأول",
+      "url": "https://sports.asharq.com/football/125801/"
+    },
+    {
+      "name": "Goal – جدول مباريات الإثنين 14 ديسمبر 2026",
+      "url": "https://www.goal.com/ar-eg/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A7%D9%95%D8%AB%D9%86%D9%8A%D9%86-14-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt3ddf64c6b2d59e03"
+    },
+    {
+      "name": "Sky Sports – Fixtures 14 December 2026",
+      "url": "https://www.skysports.com/football-scores-fixtures/2026-12-14"
+    }
   ]
 }
