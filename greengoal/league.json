@@ -1,7 +1,7 @@
 {
   "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى",
   "season": "2026-2027",
-  "updated": "2026-12-13 18:25",
+  "updated": "2026-12-14 14:22",
   "standings": [
     {
       "team": "الصفاء",
@@ -227,8 +227,11 @@
         "time": "14:15",
         "home": "الأنصار",
         "away": "المبرة",
-        "status": "upcoming",
-        "venue": "مجمع فؤاد شهاب"
+        "status": "live",
+        "venue": "مجمع فؤاد شهاب",
+        "home_score": 0,
+        "away_score": 0,
+        "minute": 5
       },
       {
         "date": "2026-12-15",
@@ -436,6 +439,14 @@
     {
       "name": "FlashScore – العهد وجويا",
       "url": "https://www.flashscore.com/match/football/al-ahed-x0AZzP5L/jwayya-sc-ngjsT3hU/"
+    },
+    {
+      "name": "SofaScore",
+      "url": "https://www.sofascore.com/football/match/al-mabarrah-al-ansar-fc/GZtscuWb"
+    },
+    {
+      "name": "365Scores",
+      "url": "https://www.365scores.com/football/match/premier-league-566/al-ansar-al-mabarrah-8288-8292-566"
     }
   ]
 }
