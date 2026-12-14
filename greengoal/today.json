@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
-  "final": false,
-  "updated": "19:05",
-  "headline": "طرابلس يفرض التعادل على النجمة، وتوتنهام في ضيافة هال سيتي مساءً",
+  "final": true,
+  "updated": "00:50",
+  "headline": "الأنصار يكتسح المبرة برباعية، وهال سيتي يُسقط توتنهام، ومونزا يفاجئ يوفنتوس",
   "groups": [
     {
       "scope": "محلية",
@@ -23,10 +23,12 @@
           "time": "14:15",
           "home": "الأنصار",
           "away": "المبرة",
-          "status": "unknown",
+          "status": "finished",
           "venue": "مجمع فؤاد شهاب – جونيه",
           "channel": "",
-          "note": "بانتظار تأكيد النتيجة"
+          "note": "",
+          "home_score": 4,
+          "away_score": 0
         }
       ]
     },
@@ -38,10 +40,12 @@
           "time": "22:00",
           "home": "هال سيتي",
           "away": "توتنهام",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 1",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 0
         }
       ]
     },
@@ -53,10 +57,12 @@
           "time": "22:00",
           "home": "إسبانيول",
           "away": "سيلتا فيغو",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 2",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 1
         }
       ]
     },
@@ -68,19 +74,23 @@
           "time": "19:30",
           "home": "أتالانتا",
           "away": "جنوى",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 3,
+          "away_score": 0
         },
         {
           "time": "21:45",
           "home": "يوفنتوس",
           "away": "مونزا",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 2
         }
       ]
     },
@@ -92,10 +102,12 @@
           "time": "22:15",
           "home": "بنفيكا",
           "away": "براغا",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 3,
+          "away_score": 2
         }
       ]
     },
@@ -107,10 +119,12 @@
           "time": "19:00",
           "home": "غازي عنتاب",
           "away": "بشكتاش",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 3
         }
       ]
     },
@@ -122,28 +136,34 @@
           "time": "17:00",
           "home": "سموحة",
           "away": "الزمالك",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": "بانتظار تأكيد النتيجة"
+          "note": "",
+          "home_score": 1,
+          "away_score": 0
         },
         {
           "time": "20:00",
           "home": "الأهلي",
           "away": "بترول أسيوط",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 4,
+          "away_score": 1
         },
         {
           "time": "20:00",
           "home": "بيراميدز",
           "away": "البنك الأهلي",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 0
         }
       ]
     }
@@ -172,9 +192,45 @@
     {
       "name": "Sky Sports – Fixtures 14 December 2026",
       "url": "https://www.skysports.com/football-scores-fixtures/2026-12-14"
+    },
+    {
+      "name": "الأخبار – الأنصار يزحف نحو الصدارة والنجمة يخسر الوصافة",
+      "url": "https://www.al-akhbar.com/NewspaperArticles/sports/913760/"
+    },
+    {
+      "name": "ESPN – Hull 2-0 Spurs",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879205"
+    },
+    {
+      "name": "TNT Sports – Hull City 2-0 Tottenham",
+      "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/hull-city-tottenham-hotspur_mtc21883075/live-commentary.shtml"
+    },
+    {
+      "name": "Yahoo Sports – Atalanta 3-0 Genoa",
+      "url": "https://sports.yahoo.com/soccer/articles/serie-atalanta-3-0-genoa-192200046.html"
+    },
+    {
+      "name": "Flashscore – Juventus 1-2 Monza",
+      "url": "https://www.flashscoreusa.com/news/soccer-serie-a-juventus-monza-report-december-14th-2026/YeVDvH7C/"
+    },
+    {
+      "name": "ESPN – Benfica 3-2 Braga",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401885368/braga-benfica"
+    },
+    {
+      "name": "ESPN – Espanyol 1-1 Celta Vigo",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401882772"
+    },
+    {
+      "name": "الأهرام – بشكتاش يهزم غازي عنتاب بثلاثية",
+      "url": "https://gate.ahram.org.eg/News/6033267.aspx"
+    },
+    {
+      "name": "الأهرام – ترتيب الدوري المصري بعد الجولة 11",
+      "url": "https://gate.ahram.org.eg/News/6033296.aspx"
     }
   ],
   "post_url": "",
-  "title": "مباريات اليوم الإثنين 14 كانون الأول 2026: النتائج أولاً بأول",
-  "phase": "partial"
+  "title": "نتائج مباريات الإثنين 14 كانون الأول 2026",
+  "phase": "results"
 }
