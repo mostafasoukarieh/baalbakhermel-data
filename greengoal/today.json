@@ -1,8 +1,8 @@
 {
   "date": "2026-12-15",
-  "final": false,
-  "updated": "19:00",
-  "headline": "الرياضي العباسية يتخطى التضامن صور 1-0، ومانشستر سيتي مع برادفورد في ربع نهائي كأس الرابطة، وبرشلونة في سرقسطة بكأس الملك",
+  "final": true,
+  "updated": "00:55",
+  "headline": "مانشستر سيتي يكتسح برادفورد 5-0 إلى نصف نهائي كأس الرابطة، وبرشلونة يفوز في سرقسطة 3-0، وأنتيكيرا يُقصي فياريال بركلات الترجيح",
   "groups": [
     {
       "scope": "محلية",
@@ -40,10 +40,12 @@
           "time": "22:00",
           "home": "مانشستر سيتي",
           "away": "برادفورد سيتي",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 1",
-          "note": ""
+          "note": "",
+          "home_score": 5,
+          "away_score": 0
         }
       ]
     },
@@ -55,46 +57,58 @@
           "time": "20:00",
           "home": "يوروبا",
           "away": "مالقة",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 0
         },
         {
           "time": "20:00",
           "home": "سامورا",
           "away": "ريال بيتيس",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 0,
+          "away_score": 3
         },
         {
           "time": "22:00",
           "home": "ريال سرقسطة",
           "away": "برشلونة",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "ثنائية لغابريال جيسوس وهدف لأديمي",
+          "home_score": 0,
+          "away_score": 3
         },
         {
           "time": "22:00",
           "home": "كارتاخينا",
           "away": "إشبيلية",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "تأهل إشبيلية بركلات الترجيح بعد التعادل 1-1",
+          "home_score": 1,
+          "away_score": 1,
+          "penalties": "0-2"
         },
         {
           "time": "22:00",
           "home": "أنتيكيرا",
           "away": "فياريال",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "أنتيكيرا يُقصي فياريال بركلات الترجيح بعد التعادل 1-1",
+          "home_score": 1,
+          "away_score": 1,
+          "penalties": "4-2"
         }
       ]
     },
@@ -106,10 +120,13 @@
           "time": "22:00",
           "home": "بولونيا",
           "away": "باليرمو",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "تأهل بولونيا بركلات الترجيح مباشرة بعد التعادل 1-1",
+          "home_score": 1,
+          "away_score": 1,
+          "penalties": "2-1"
         }
       ]
     },
@@ -121,19 +138,23 @@
           "time": "16:50",
           "home": "الحزم",
           "away": "القادسية",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "ثمانية",
-          "note": "انتهت أو تقترب من نهايتها، والنتيجة النهائية بانتظار التأكيد"
+          "note": "ثلاثية لكينيونيس",
+          "home_score": 1,
+          "away_score": 6
         },
         {
           "time": "19:00",
           "home": "الأهلي",
           "away": "الاتفاق",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "ثمانية",
-          "note": "الموعد بعد تعديله من 19:30"
+          "note": "",
+          "home_score": 3,
+          "away_score": 1
         }
       ]
     },
@@ -145,28 +166,34 @@
           "time": "17:00",
           "home": "الجونة",
           "away": "أبو قير للأسمدة",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "ON Sport",
-          "note": "انتهت أو تقترب من نهايتها، والنتيجة النهائية بانتظار التأكيد"
+          "note": "",
+          "home_score": 1,
+          "away_score": 1
         },
         {
           "time": "20:00",
           "home": "القناة",
           "away": "الاتحاد السكندري",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "ON Sport",
-          "note": ""
+          "note": "",
+          "home_score": 0,
+          "away_score": 2
         },
         {
           "time": "20:00",
           "home": "وادي دجلة",
           "away": "سيراميكا كليوباترا",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "ON Sport Max",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 1
         }
       ]
     }
@@ -199,9 +226,53 @@
     {
       "name": "El Maestro Sport – الرياضي العباسية يسقط جاره التضامن صور",
       "url": "https://elmaestrosport.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A-%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A%D8%A9-%D9%8A%D8%B3%D9%82%D8%B7-%D8%AC%D8%A7%D8%B1%D9%87-%D8%A7%D9%84%D8%AA%D8%B6%D8%A7%D9%85%D9%86-%D8%B5%D9%88/"
+    },
+    {
+      "name": "Sky Sports – Man City 5-0 Bradford",
+      "url": "https://www.skysports.com/football/news/13624192/man-city-5-0-bradford-enzo-marescas-side-ease-into-carabao-cup-semi-finals"
+    },
+    {
+      "name": "ESPN – Man City 5-0 Bradford",
+      "url": "https://www.espn.co.uk/football/report/_/gameId/401932185"
+    },
+    {
+      "name": "Infobae/Europa Press – Real Zaragoza 0-3 FC Barcelona",
+      "url": "https://www.infobae.com/america/agencias/2026/12/15/cronica-del-real-zaragoza-fc-barcelona-0-3/"
+    },
+    {
+      "name": "OKDIARIO – نتائج دور الـ32 في كأس الملك",
+      "url": "https://okdiario.com/deportes/resultados-copa-del-rey-2026-27-partidos-dieciseisavos-final-marcadores-equipos-clasificados-21409328"
+    },
+    {
+      "name": "Castellón Plaza – Antequera يُقصي Villarreal",
+      "url": "https://castellonplaza.com/castellonplaza/deportes4966/el-villarreal-sucumbe-ante-el-antequera-en-los-penaltis-y-queda-eliminado-de-la-copa-del-rey"
+    },
+    {
+      "name": "EFE (HolaNews) – Sevilla إلى ثمن النهائي بركلات الترجيح",
+      "url": "https://holanews.com/el-sevilla-a-octavos-de-la-copa-del-rey-tras-ganar-en-los-penaltis-al-cartagena/"
+    },
+    {
+      "name": "ANSA – Bologna batte il Palermo ai rigori",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/15/coppa-italia-il-bologna-batte-il-palermo-ai-rigori-e-vai-ai-quarti_872c1161-9503-4c48-aa60-12558a4aba19.html"
+    },
+    {
+      "name": "عاجل – الأهلي 3-1 الاتفاق",
+      "url": "https://ajel.sa/sports/g93pg8824"
+    },
+    {
+      "name": "عاجل – القادسية يكتسح الحزم 6-1",
+      "url": "https://ajel.sa/sports/bev664hsa"
+    },
+    {
+      "name": "الوئام – نتائج مباريات الثلاثاء",
+      "url": "https://www.alweeam.com.sa/1304916/2026/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-%D9%88%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%AF"
+    },
+    {
+      "name": "UrduPoint – نتائج الدوري المصري",
+      "url": "https://www.urdupoint.com/arabic/story/2312954.html"
     }
   ],
   "post_url": "",
-  "title": "مباريات اليوم الثلاثاء 15 كانون الأول 2026: النتائج أولاً بأول",
-  "phase": "partial"
+  "title": "نتائج مباريات الثلاثاء 15 كانون الأول 2026",
+  "phase": "results"
 }
