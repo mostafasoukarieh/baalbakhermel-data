@@ -1,8 +1,8 @@
 {
   "date": "2026-12-16",
-  "final": false,
-  "updated": "18:41",
-  "headline": "باريس سان جيرمان يواجه صن داونز في نهائي كأس القارات للأندية، وليفربول وكريستال بالاس في ربع نهائي كأس الرابطة",
+  "final": true,
+  "updated": "00:58",
+  "headline": "باريس سان جيرمان يحتفظ بكأس القارات للأندية بفوزه على صن داونز 2-0، وليفربول وكريستال بالاس إلى نصف نهائي كأس الرابطة",
   "groups": [
     {
       "scope": "دولية",
@@ -12,10 +12,12 @@
           "time": "18:00",
           "home": "باريس سان جيرمان",
           "away": "ماميلودي صن داونز",
-          "status": "unknown",
+          "status": "finished",
           "venue": "ملعب أحمد بن علي – الريان (قطر)",
           "channel": "beIN Sports 1",
-          "note": "المباراة جارية والنتيجة تُحدَّث في نهاية اليوم"
+          "note": "باريس سان جيرمان يحتفظ باللقب",
+          "home_score": 2,
+          "away_score": 0
         }
       ]
     },
@@ -27,19 +29,23 @@
           "time": "21:30",
           "home": "كريستال بالاس",
           "away": "سندرلاند",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "beIN Sports 3",
-          "note": ""
+          "note": "بالاس إلى نصف النهائي",
+          "home_score": 1,
+          "away_score": 0
         },
         {
           "time": "22:00",
           "home": "ليفربول",
           "away": "بورنموث",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "أنفيلد",
           "channel": "beIN Sports 2",
-          "note": ""
+          "note": "ليفربول إلى نصف النهائي",
+          "home_score": 4,
+          "away_score": 2
         }
       ]
     },
@@ -62,19 +68,23 @@
           "time": "16:45",
           "home": "الشباب",
           "away": "نيوم",
-          "status": "unknown",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": "تقدّم نيوم 1-0 في الشوط الأول، ولم تتأكد النتيجة النهائية بعد"
+          "note": "الشباب قلب تأخره بثلاثة أهداف في الربع الأخير",
+          "home_score": 4,
+          "away_score": 2
         },
         {
           "time": "19:30",
           "home": "الفيحاء",
           "away": "النصر",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "ملعب مدينة المجمعة الرياضية",
           "channel": "",
-          "note": ""
+          "note": "ثنائية لرونالدو",
+          "home_score": 2,
+          "away_score": 4
         }
       ]
     },
@@ -86,55 +96,67 @@
           "time": "20:00",
           "home": "كاستيون",
           "away": "ألباسيتي",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 3,
+          "away_score": 1
         },
         {
           "time": "20:00",
           "home": "جيرونا",
           "away": "ألافيس",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 0,
+          "away_score": 3
         },
         {
           "time": "20:00",
           "home": "ريوس",
           "away": "ريال سوسيداد",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 2
         },
         {
           "time": "22:00",
           "home": "أروسا",
           "away": "أتلتيكو مدريد",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 0,
+          "away_score": 5
         },
         {
           "time": "22:00",
           "home": "سانت أندرو",
           "away": "فالنسيا",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 2
         },
         {
           "time": "22:00",
           "home": "ميرانديس",
           "away": "ديبورتيفو لا كورونيا",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 1,
+          "away_score": 2
         }
       ]
     },
@@ -146,10 +168,13 @@
           "time": "22:00",
           "home": "نابولي",
           "away": "فيورنتينا",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "ملعب دييغو أرماندو مارادونا",
           "channel": "",
-          "note": ""
+          "note": "فيورنتينا تأهل بركلات الترجيح",
+          "home_score": 1,
+          "away_score": 1,
+          "penalties": "4-5"
         }
       ]
     }
@@ -164,35 +189,55 @@
       "url": "https://www.youm7.com/story/2026/12/16/%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-16-12-2026-%D9%88%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9/7656465"
     },
     {
-      "name": "PSG – Intercontinental Cup final",
-      "url": "https://www.psg.fr/en/content/paris-saint-germain-to-face-mamelodi-sundowns-in-intercontinental-cup-final"
+      "name": "Euronews – PSG beat Mamelodi Sundowns 2-0",
+      "url": "https://www.euronews.com/2026/12/16/psg-beat-mamelodi-sundowns-2-0-in-qatar-to-retain-fifa-intercontinental-cup-title"
     },
     {
-      "name": "Football Web Pages – EFL Cup 16 Dec",
-      "url": "https://www.footballwebpages.co.uk/efl-cup/20261216"
+      "name": "ESPN – PSG 2-0 Sundowns",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401931554/mamelodi-sundowns-paris-saint-germain"
     },
     {
-      "name": "LiveSoccerTV – 16 December 2026",
-      "url": "https://www.livesoccertv.com/schedules/2026-12-16/"
+      "name": "Complete Sports – Liverpool 4-2 Bournemouth",
+      "url": "https://www.completesports.com/carabao-cup-liverpool-beat-bournemouth-4-2-to-reach-semifinals/"
     },
     {
-      "name": "365Scores – النصر والفيحاء",
-      "url": "https://www.365scores.com/ar/news/magazine/%D9%85%D9%88%D8%B9%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%B6%D8%AF-%D8%A7%D9%84%D9%81%D9%8A%D8%AD%D8%A7%D8%A1-3/"
+      "name": "Sky Sports – Crystal Palace 1-0 Sunderland",
+      "url": "https://www.skysports.com/football/live-blog/13624371/crystal-palace-vs-sunderland-live-carabao-cup-quarter-final-match-updates-news-score-and-how-to-stream-and-watch"
     },
     {
-      "name": "أخبار 24 – الخلود يقلب الطاولة على الفتح",
-      "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A7%D9%84%D8%AE%D9%84%D9%88%D8%AF-%D9%8A%D9%82%D9%84%D8%A8-%D8%A7%D9%84%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%81%D8%AA%D8%AD-%D9%88%D9%8A%D8%AE%D8%B7%D9%81-%D9%81%D9%88%D8%B2%D8%A7-%D9%82%D8%A7%D8%AA%D9%84%D8%A7-%D9%81%D9%8A-%D8%B1%D9%88%D8%B4%D9%86-779189"
+      "name": "Football Italia (Yahoo) – Napoli 1-1 Fiorentina",
+      "url": "https://sports.yahoo.com/soccer/articles/coppa-italia-napoli-1-1-221600302.html"
     },
     {
-      "name": "Flashscore – Al Fateh v Al Kholood",
-      "url": "https://www.flashscore.co.za/match/soccer/al-fateh-OIDqIbjd/al-kholood-Mqs1WbFK/"
+      "name": "الوئام – نتائج الأربعاء في دوري روشن",
+      "url": "https://www.alweeam.com.sa/1305035/2026/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-%D9%88%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%AF"
     },
     {
-      "name": "Sofascore – Al-Shabab vs NEOM",
-      "url": "https://www.sofascore.com/football/match/neom-sc-al-shabab/nLnsGmme"
+      "name": "عاجل – الشباب 4-2 نيوم",
+      "url": "https://ajel.sa/sports/z0it8bftv"
+    },
+    {
+      "name": "عكاظ – النصر يفوز على الفيحاء",
+      "url": "https://okaz.com.sa/sport/na/2281068"
+    },
+    {
+      "name": "Real Madrid – نتائج دور الـ32 في كأس الملك",
+      "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/horarios-de-los-dieciseisavos-de-final-de-la-copa-del-rey-15-12-2026"
+    },
+    {
+      "name": "VAVEL – Arosa 0-5 Atlético",
+      "url": "https://www.vavel.com/es/futbol/2026/12/16/1284027-arosa-vs-atletico-de-madrid-en-vivo-y-en-directo-goles-y-minuto-a-minuto-en-copa-del-rey.html"
+    },
+    {
+      "name": "VAVEL – Sant Andreu 1-2 Valencia",
+      "url": "https://www.vavel.com/es/futbol/2026/12/16/1284026-sant-andreu-vs-valencia-en-vivo-y-en-directo-resultado-goles-y-minuto-a-minuto-en-copa-del-rey.html"
+    },
+    {
+      "name": "El Español – Mirandés 1-2 Deportivo",
+      "url": "https://www.elespanol.com/quincemil/deporte/deportivo/20261216/mirandes-deportivo-adama-nsongo-llevan-depor-octavos/1003744497845_0.html"
     }
   ],
   "post_url": "",
-  "title": "مباريات اليوم الأربعاء 16 كانون الأول 2026: النتائج أولاً بأول",
-  "phase": "partial"
+  "title": "نتائج مباريات الأربعاء 16 كانون الأول 2026",
+  "phase": "results"
 }
