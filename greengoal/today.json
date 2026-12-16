@@ -1,34 +1,21 @@
 {
-  "date": "2026-12-15",
-  "final": true,
-  "updated": "00:55",
-  "headline": "مانشستر سيتي يكتسح برادفورد 5-0 إلى نصف نهائي كأس الرابطة، وبرشلونة يفوز في سرقسطة 3-0، وأنتيكيرا يُقصي فياريال بركلات الترجيح",
+  "date": "2026-12-16",
+  "final": false,
+  "updated": "09:05",
+  "headline": "باريس سان جيرمان يواجه صن داونز في نهائي كأس القارات للأندية، وليفربول وكريستال بالاس في ربع نهائي كأس الرابطة",
   "groups": [
     {
-      "scope": "محلية",
-      "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى (الأسبوع 11)",
+      "scope": "دولية",
+      "competition": "كأس القارات للأندية (الإنتركونتيننتال) – النهائي",
       "matches": [
         {
-          "time": "14:15",
-          "home": "الرياضي العباسية",
-          "away": "التضامن صور",
-          "status": "finished",
-          "venue": "ملعب عباس ناصر",
-          "channel": "",
-          "note": "رشيد يوسف (56)، وطرد كريم منصور من التضامن (85)",
-          "home_score": 1,
-          "away_score": 0
-        },
-        {
-          "time": "14:15",
-          "home": "شباب الساحل",
-          "away": "الإخاء الأهلي عاليه",
-          "status": "finished",
-          "venue": "ملعب العهد",
-          "channel": "",
-          "note": "",
-          "home_score": 0,
-          "away_score": 0
+          "time": "18:00",
+          "home": "باريس سان جيرمان",
+          "away": "ماميلودي صن داونز",
+          "status": "upcoming",
+          "venue": "ملعب أحمد بن علي – الريان (قطر)",
+          "channel": "beIN Sports 1",
+          "note": ""
         }
       ]
     },
@@ -37,15 +24,55 @@
       "competition": "كأس الرابطة الإنكليزية – ربع النهائي",
       "matches": [
         {
-          "time": "22:00",
-          "home": "مانشستر سيتي",
-          "away": "برادفورد سيتي",
-          "status": "finished",
+          "time": "21:30",
+          "home": "كريستال بالاس",
+          "away": "سندرلاند",
+          "status": "upcoming",
           "venue": "",
-          "channel": "beIN Sports 1",
-          "note": "",
-          "home_score": 5,
-          "away_score": 0
+          "channel": "beIN Sports 3",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "ليفربول",
+          "away": "بورنموث",
+          "status": "upcoming",
+          "venue": "أنفيلد",
+          "channel": "beIN Sports 2",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري السعودي للمحترفين – الجولة 16",
+      "matches": [
+        {
+          "time": "16:30",
+          "home": "الفتح",
+          "away": "الخلود",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "16:45",
+          "home": "الشباب",
+          "away": "نيوم",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "19:30",
+          "home": "الفيحاء",
+          "away": "النصر",
+          "status": "upcoming",
+          "venue": "ملعب مدينة المجمعة الرياضية",
+          "channel": "",
+          "note": ""
         }
       ]
     },
@@ -55,60 +82,57 @@
       "matches": [
         {
           "time": "20:00",
-          "home": "يوروبا",
-          "away": "مالقة",
-          "status": "finished",
+          "home": "كاستيون",
+          "away": "ألباسيتي",
+          "status": "upcoming",
           "venue": "",
           "channel": "",
-          "note": "",
-          "home_score": 1,
-          "away_score": 0
+          "note": ""
         },
         {
           "time": "20:00",
-          "home": "سامورا",
-          "away": "ريال بيتيس",
-          "status": "finished",
+          "home": "جيرونا",
+          "away": "ألافيس",
+          "status": "upcoming",
           "venue": "",
           "channel": "",
-          "note": "",
-          "home_score": 0,
-          "away_score": 3
+          "note": ""
+        },
+        {
+          "time": "20:00",
+          "home": "ريوس",
+          "away": "ريال سوسيداد",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
         },
         {
           "time": "22:00",
-          "home": "ريال سرقسطة",
-          "away": "برشلونة",
-          "status": "finished",
+          "home": "أروسا",
+          "away": "أتلتيكو مدريد",
+          "status": "upcoming",
           "venue": "",
           "channel": "",
-          "note": "ثنائية لغابريال جيسوس وهدف لأديمي",
-          "home_score": 0,
-          "away_score": 3
+          "note": ""
         },
         {
           "time": "22:00",
-          "home": "كارتاخينا",
-          "away": "إشبيلية",
-          "status": "finished",
+          "home": "سانت أندرو",
+          "away": "فالنسيا",
+          "status": "upcoming",
           "venue": "",
           "channel": "",
-          "note": "تأهل إشبيلية بركلات الترجيح بعد التعادل 1-1",
-          "home_score": 1,
-          "away_score": 1,
-          "penalties": "0-2"
+          "note": ""
         },
         {
           "time": "22:00",
-          "home": "أنتيكيرا",
-          "away": "فياريال",
-          "status": "finished",
+          "home": "ميرانديس",
+          "away": "ديبورتيفو لا كورونيا",
+          "status": "upcoming",
           "venue": "",
           "channel": "",
-          "note": "أنتيكيرا يُقصي فياريال بركلات الترجيح بعد التعادل 1-1",
-          "home_score": 1,
-          "away_score": 1,
-          "penalties": "4-2"
+          "note": ""
         }
       ]
     },
@@ -118,161 +142,43 @@
       "matches": [
         {
           "time": "22:00",
-          "home": "بولونيا",
-          "away": "باليرمو",
-          "status": "finished",
-          "venue": "",
+          "home": "نابولي",
+          "away": "فيورنتينا",
+          "status": "upcoming",
+          "venue": "ملعب دييغو أرماندو مارادونا",
           "channel": "",
-          "note": "تأهل بولونيا بركلات الترجيح مباشرة بعد التعادل 1-1",
-          "home_score": 1,
-          "away_score": 1,
-          "penalties": "2-1"
-        }
-      ]
-    },
-    {
-      "scope": "دولية",
-      "competition": "الدوري السعودي للمحترفين",
-      "matches": [
-        {
-          "time": "16:50",
-          "home": "الحزم",
-          "away": "القادسية",
-          "status": "finished",
-          "venue": "",
-          "channel": "ثمانية",
-          "note": "ثلاثية لكينيونيس",
-          "home_score": 1,
-          "away_score": 6
-        },
-        {
-          "time": "19:00",
-          "home": "الأهلي",
-          "away": "الاتفاق",
-          "status": "finished",
-          "venue": "",
-          "channel": "ثمانية",
-          "note": "",
-          "home_score": 3,
-          "away_score": 1
-        }
-      ]
-    },
-    {
-      "scope": "دولية",
-      "competition": "الدوري المصري – المرحلة 11",
-      "matches": [
-        {
-          "time": "17:00",
-          "home": "الجونة",
-          "away": "أبو قير للأسمدة",
-          "status": "finished",
-          "venue": "",
-          "channel": "ON Sport",
-          "note": "",
-          "home_score": 1,
-          "away_score": 1
-        },
-        {
-          "time": "20:00",
-          "home": "القناة",
-          "away": "الاتحاد السكندري",
-          "status": "finished",
-          "venue": "",
-          "channel": "ON Sport",
-          "note": "",
-          "home_score": 0,
-          "away_score": 2
-        },
-        {
-          "time": "20:00",
-          "home": "وادي دجلة",
-          "away": "سيراميكا كليوباترا",
-          "status": "finished",
-          "venue": "",
-          "channel": "ON Sport Max",
-          "note": "",
-          "home_score": 1,
-          "away_score": 1
+          "note": ""
         }
       ]
     }
   ],
   "sources": [
     {
-      "name": "Goal – جدول مباريات الثلاثاء 15 ديسمبر 2026",
-      "url": "https://www.goal.com/ar-eg/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-15-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/bltfa21e2e6e08446ba"
+      "name": "بطولات – مباريات الأربعاء 16-12-2026",
+      "url": "https://www.btolat.com/match-score?d=12.16.2026"
     },
     {
-      "name": "الوئام – مباريات الثلاثاء 15 ديسمبر",
-      "url": "https://www.alweeam.com.sa/1304835/2026/%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-15-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D9%88%D8%A7%D9%84%D9%82%D9%86"
+      "name": "اليوم السابع – مواعيد مباريات الأربعاء 16-12-2026",
+      "url": "https://www.youm7.com/story/2026/12/16/%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-16-12-2026-%D9%88%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9/7656465"
     },
     {
-      "name": "Sky Sports – Fixtures 15 December 2026",
-      "url": "https://www.skysports.com/football-scores-fixtures/2026-12-15"
+      "name": "PSG – Intercontinental Cup final",
+      "url": "https://www.psg.fr/en/content/paris-saint-germain-to-face-mamelodi-sundowns-in-intercontinental-cup-final"
     },
     {
-      "name": "LiveSoccerTV – 15 December 2026",
-      "url": "https://www.livesoccertv.com/schedules/2026-12-15/"
+      "name": "Football Web Pages – EFL Cup 16 Dec",
+      "url": "https://www.footballwebpages.co.uk/efl-cup/20261216"
     },
     {
-      "name": "الأخبار – الأنصار يزحف نحو الصدارة",
-      "url": "https://www.al-akhbar.com/NewspaperArticles/sports/913760/"
+      "name": "LiveSoccerTV – 16 December 2026",
+      "url": "https://www.livesoccertv.com/schedules/2026-12-16/"
     },
     {
-      "name": "اللواء – العباسية يفاجئ التضامن صور وتعادل سلبي بين الساحل والإخاء الأهلي",
-      "url": "https://aliwaa.com.lb/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A%D8%A9-%D9%8A%D9%81%D8%A7%D8%AC%D9%89%D8%A1-%D8%A7%D9%84%D8%AA%D8%B6%D8%A7%D9%85%D9%86-%D8%B5%D9%88%D8%B1-%D9%88%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%B3%D9%84%D8%A8%D9%8A-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84-%D9%88%D8%A7%D9%84%D8%A7%D8%AE%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D9%87%D9%84%D9%8A"
-    },
-    {
-      "name": "El Maestro Sport – الرياضي العباسية يسقط جاره التضامن صور",
-      "url": "https://elmaestrosport.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A-%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B3%D9%8A%D8%A9-%D9%8A%D8%B3%D9%82%D8%B7-%D8%AC%D8%A7%D8%B1%D9%87-%D8%A7%D9%84%D8%AA%D8%B6%D8%A7%D9%85%D9%86-%D8%B5%D9%88/"
-    },
-    {
-      "name": "Sky Sports – Man City 5-0 Bradford",
-      "url": "https://www.skysports.com/football/news/13624192/man-city-5-0-bradford-enzo-marescas-side-ease-into-carabao-cup-semi-finals"
-    },
-    {
-      "name": "ESPN – Man City 5-0 Bradford",
-      "url": "https://www.espn.co.uk/football/report/_/gameId/401932185"
-    },
-    {
-      "name": "Infobae/Europa Press – Real Zaragoza 0-3 FC Barcelona",
-      "url": "https://www.infobae.com/america/agencias/2026/12/15/cronica-del-real-zaragoza-fc-barcelona-0-3/"
-    },
-    {
-      "name": "OKDIARIO – نتائج دور الـ32 في كأس الملك",
-      "url": "https://okdiario.com/deportes/resultados-copa-del-rey-2026-27-partidos-dieciseisavos-final-marcadores-equipos-clasificados-21409328"
-    },
-    {
-      "name": "Castellón Plaza – Antequera يُقصي Villarreal",
-      "url": "https://castellonplaza.com/castellonplaza/deportes4966/el-villarreal-sucumbe-ante-el-antequera-en-los-penaltis-y-queda-eliminado-de-la-copa-del-rey"
-    },
-    {
-      "name": "EFE (HolaNews) – Sevilla إلى ثمن النهائي بركلات الترجيح",
-      "url": "https://holanews.com/el-sevilla-a-octavos-de-la-copa-del-rey-tras-ganar-en-los-penaltis-al-cartagena/"
-    },
-    {
-      "name": "ANSA – Bologna batte il Palermo ai rigori",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/15/coppa-italia-il-bologna-batte-il-palermo-ai-rigori-e-vai-ai-quarti_872c1161-9503-4c48-aa60-12558a4aba19.html"
-    },
-    {
-      "name": "عاجل – الأهلي 3-1 الاتفاق",
-      "url": "https://ajel.sa/sports/g93pg8824"
-    },
-    {
-      "name": "عاجل – القادسية يكتسح الحزم 6-1",
-      "url": "https://ajel.sa/sports/bev664hsa"
-    },
-    {
-      "name": "الوئام – نتائج مباريات الثلاثاء",
-      "url": "https://www.alweeam.com.sa/1304916/2026/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-%D9%88%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%AF"
-    },
-    {
-      "name": "UrduPoint – نتائج الدوري المصري",
-      "url": "https://www.urdupoint.com/arabic/story/2312954.html"
+      "name": "365Scores – النصر والفيحاء",
+      "url": "https://www.365scores.com/ar/news/magazine/%D9%85%D9%88%D8%B9%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%B6%D8%AF-%D8%A7%D9%84%D9%81%D9%8A%D8%AD%D8%A7%D8%A1-3/"
     }
   ],
   "post_url": "",
-  "title": "نتائج مباريات الثلاثاء 15 كانون الأول 2026",
-  "phase": "results"
+  "title": "مباريات اليوم الأربعاء 16 كانون الأول 2026",
+  "phase": "fixtures"
 }
