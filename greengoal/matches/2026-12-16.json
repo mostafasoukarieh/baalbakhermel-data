@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-16",
+  "final": false,
+  "updated": "09:05",
+  "headline": "باريس سان جيرمان يواجه صن داونز في نهائي كأس القارات للأندية، وليفربول وكريستال بالاس في ربع نهائي كأس الرابطة",
+  "groups": [
+    {
+      "scope": "دولية",
+      "competition": "كأس القارات للأندية (الإنتركونتيننتال) – النهائي",
+      "matches": [
+        {
+          "time": "18:00",
+          "home": "باريس سان جيرمان",
+          "away": "ماميلودي صن داونز",
+          "status": "upcoming",
+          "venue": "ملعب أحمد بن علي – الريان (قطر)",
+          "channel": "beIN Sports 1",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "كأس الرابطة الإنكليزية – ربع النهائي",
+      "matches": [
+        {
+          "time": "21:30",
+          "home": "كريستال بالاس",
+          "away": "سندرلاند",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "beIN Sports 3",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "ليفربول",
+          "away": "بورنموث",
+          "status": "upcoming",
+          "venue": "أنفيلد",
+          "channel": "beIN Sports 2",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري السعودي للمحترفين – الجولة 16",
+      "matches": [
+        {
+          "time": "16:30",
+          "home": "الفتح",
+          "away": "الخلود",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "16:45",
+          "home": "الشباب",
+          "away": "نيوم",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "19:30",
+          "home": "الفيحاء",
+          "away": "النصر",
+          "status": "upcoming",
+          "venue": "ملعب مدينة المجمعة الرياضية",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "كأس ملك إسبانيا – دور الـ32",
+      "matches": [
+        {
+          "time": "20:00",
+          "home": "كاستيون",
+          "away": "ألباسيتي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "20:00",
+          "home": "جيرونا",
+          "away": "ألافيس",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "20:00",
+          "home": "ريوس",
+          "away": "ريال سوسيداد",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "أروسا",
+          "away": "أتلتيكو مدريد",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "سانت أندرو",
+          "away": "فالنسيا",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "ميرانديس",
+          "away": "ديبورتيفو لا كورونيا",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "كأس إيطاليا – ثمن النهائي",
+      "matches": [
+        {
+          "time": "22:00",
+          "home": "نابولي",
+          "away": "فيورنتينا",
+          "status": "upcoming",
+          "venue": "ملعب دييغو أرماندو مارادونا",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "بطولات – مباريات الأربعاء 16-12-2026",
+      "url": "https://www.btolat.com/match-score?d=12.16.2026"
+    },
+    {
+      "name": "اليوم السابع – مواعيد مباريات الأربعاء 16-12-2026",
+      "url": "https://www.youm7.com/story/2026/12/16/%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-16-12-2026-%D9%88%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9/7656465"
+    },
+    {
+      "name": "PSG – Intercontinental Cup final",
+      "url": "https://www.psg.fr/en/content/paris-saint-germain-to-face-mamelodi-sundowns-in-intercontinental-cup-final"
+    },
+    {
+      "name": "Football Web Pages – EFL Cup 16 Dec",
+      "url": "https://www.footballwebpages.co.uk/efl-cup/20261216"
+    },
+    {
+      "name": "LiveSoccerTV – 16 December 2026",
+      "url": "https://www.livesoccertv.com/schedules/2026-12-16/"
+    },
+    {
+      "name": "365Scores – النصر والفيحاء",
+      "url": "https://www.365scores.com/ar/news/magazine/%D9%85%D9%88%D8%B9%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%B6%D8%AF-%D8%A7%D9%84%D9%81%D9%8A%D8%AD%D8%A7%D8%A1-3/"
+    }
+  ]
+}
