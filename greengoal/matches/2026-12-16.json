@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "final": false,
-  "updated": "09:05",
+  "updated": "18:41",
   "headline": "باريس سان جيرمان يواجه صن داونز في نهائي كأس القارات للأندية، وليفربول وكريستال بالاس في ربع نهائي كأس الرابطة",
   "groups": [
     {
@@ -12,10 +12,10 @@
           "time": "18:00",
           "home": "باريس سان جيرمان",
           "away": "ماميلودي صن داونز",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "ملعب أحمد بن علي – الريان (قطر)",
           "channel": "beIN Sports 1",
-          "note": ""
+          "note": "المباراة جارية والنتيجة تُحدَّث في نهاية اليوم"
         }
       ]
     },
@@ -51,19 +51,21 @@
           "time": "16:30",
           "home": "الفتح",
           "away": "الخلود",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "هدف الفوز للخلود في الدقائق الأخيرة",
+          "home_score": 1,
+          "away_score": 2
         },
         {
           "time": "16:45",
           "home": "الشباب",
           "away": "نيوم",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "تقدّم نيوم 1-0 في الشوط الأول، ولم تتأكد النتيجة النهائية بعد"
         },
         {
           "time": "19:30",
@@ -176,6 +178,18 @@
     {
       "name": "365Scores – النصر والفيحاء",
       "url": "https://www.365scores.com/ar/news/magazine/%D9%85%D9%88%D8%B9%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%B6%D8%AF-%D8%A7%D9%84%D9%81%D9%8A%D8%AD%D8%A7%D8%A1-3/"
+    },
+    {
+      "name": "أخبار 24 – الخلود يقلب الطاولة على الفتح",
+      "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A7%D9%84%D8%AE%D9%84%D9%88%D8%AF-%D9%8A%D9%82%D9%84%D8%A8-%D8%A7%D9%84%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%81%D8%AA%D8%AD-%D9%88%D9%8A%D8%AE%D8%B7%D9%81-%D9%81%D9%88%D8%B2%D8%A7-%D9%82%D8%A7%D8%AA%D9%84%D8%A7-%D9%81%D9%8A-%D8%B1%D9%88%D8%B4%D9%86-779189"
+    },
+    {
+      "name": "Flashscore – Al Fateh v Al Kholood",
+      "url": "https://www.flashscore.co.za/match/soccer/al-fateh-OIDqIbjd/al-kholood-Mqs1WbFK/"
+    },
+    {
+      "name": "Sofascore – Al-Shabab vs NEOM",
+      "url": "https://www.sofascore.com/football/match/neom-sc-al-shabab/nLnsGmme"
     }
   ]
 }
