@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
-  "final": false,
-  "updated": "08:58",
+  "final": true,
+  "updated": "23:30",
   "headline": "ريال مدريد يحلّ على ريال أبيلا في كأس ملك إسبانيا، والهلال المتصدّر يستقبل أبها، وختام دور المجموعة في دوري المؤتمر الأوروبي",
   "groups": [
     {
@@ -12,19 +12,19 @@
           "time": "16:45",
           "home": "الرياض",
           "away": "الاتحاد",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "ملعب الأمير تركي بن عبدالعزيز – الرياض",
           "channel": "ثمانية",
-          "note": ""
+          "note": "لم تتأكد النتيجة النهائية من مصدر موثوق"
         },
         {
           "time": "18:00",
           "home": "الهلال",
           "away": "أبها",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "المملكة أرينا – الرياض",
           "channel": "ثمانية",
-          "note": "الهلال متصدّر الترتيب"
+          "note": "لم تتأكد النتيجة النهائية من مصدر موثوق"
         }
       ]
     },
@@ -36,10 +36,10 @@
           "time": "22:00",
           "home": "ريال أبيلا",
           "away": "ريال مدريد",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "ملعب أدولفو سواريز – أبيلا",
           "channel": "",
-          "note": ""
+          "note": "لم تتأكد النتيجة النهائية من مصدر موثوق"
         }
       ]
     },
@@ -51,10 +51,10 @@
           "time": "22:00",
           "home": "فليتوود تاون",
           "away": "إيفرتون",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "لم تتأكد النتيجة النهائية من مصدر موثوق"
         }
       ]
     },
@@ -66,64 +66,64 @@
           "time": "22:00",
           "home": "باناثينايكوس",
           "away": "برايتون",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "لم تتأكد النتيجة النهائية من مصدر موثوق"
         },
         {
           "time": "22:00",
           "home": "أياكس",
           "away": "خيتافي",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "لم تتأكد النتيجة النهائية من مصدر موثوق"
         },
         {
           "time": "22:00",
           "home": "أتالانتا",
           "away": "ميالبي",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "لم تتأكد النتيجة النهائية من مصدر موثوق"
         },
         {
           "time": "22:00",
           "home": "النجم الأحمر",
           "away": "طرابزون سبور",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "لم تتأكد النتيجة النهائية من مصدر موثوق"
         },
         {
           "time": "22:00",
           "home": "موناكو",
           "away": "لينكولن ريد إمبس",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "لم تتأكد النتيجة النهائية من مصدر موثوق"
         },
         {
           "time": "22:00",
           "home": "كاوناس زالغيريس",
           "away": "فرايبورغ",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "لم تتأكد النتيجة النهائية من مصدر موثوق"
         },
         {
           "time": "22:00",
           "home": "بافوس",
           "away": "هارتس",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "لم تتأكد النتيجة النهائية من مصدر موثوق"
         }
       ]
     }

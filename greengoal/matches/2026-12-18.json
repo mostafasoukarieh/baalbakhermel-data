@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-18",
+  "final": false,
+  "updated": "23:30",
+  "headline": "بايرن ميونخ يستقبل فيردر بريمن، وإنتر ميلان في ضيافة ليتشي، وبيراميدز في مواجهة الهلال السوداني بدوري أبطال أفريقيا",
+  "groups": [
+    {
+      "scope": "دولية",
+      "competition": "الدوري الألماني – الجولة 15",
+      "matches": [
+        {
+          "time": "21:30",
+          "home": "بايرن ميونخ",
+          "away": "فيردر بريمن",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإيطالي",
+      "matches": [
+        {
+          "time": "19:30",
+          "home": "فروزينوني",
+          "away": "لاتسيو",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "21:45",
+          "home": "ليتشي",
+          "away": "إنتر ميلان",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري التركي الممتاز",
+      "matches": [
+        {
+          "time": "19:00",
+          "home": "قاسم باشا",
+          "away": "فنربخشة",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "دوري أبطال أفريقيا",
+      "matches": [
+        {
+          "time": "18:00",
+          "home": "بيراميدز",
+          "away": "الهلال السوداني",
+          "status": "upcoming",
+          "venue": "أم درمان",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "21:00",
+          "home": "الترجي التونسي",
+          "away": "بترو دي لواندا",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري السعودي للمحترفين",
+      "matches": [
+        {
+          "time": "16:45",
+          "home": "التعاون",
+          "away": "الفيصلي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "بطولات – مباريات 18 كانون الأول",
+      "url": "https://www.btolat.com/match-score?d=12.18.2026"
+    }
+  ]
+}
