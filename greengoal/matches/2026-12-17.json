@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-17",
+  "final": false,
+  "updated": "08:58",
+  "headline": "ريال مدريد يحلّ على ريال أبيلا في كأس ملك إسبانيا، والهلال المتصدّر يستقبل أبها، وختام دور المجموعة في دوري المؤتمر الأوروبي",
+  "groups": [
+    {
+      "scope": "دولية",
+      "competition": "الدوري السعودي للمحترفين – الجولة 16",
+      "matches": [
+        {
+          "time": "16:45",
+          "home": "الرياض",
+          "away": "الاتحاد",
+          "status": "upcoming",
+          "venue": "ملعب الأمير تركي بن عبدالعزيز – الرياض",
+          "channel": "ثمانية",
+          "note": ""
+        },
+        {
+          "time": "18:00",
+          "home": "الهلال",
+          "away": "أبها",
+          "status": "upcoming",
+          "venue": "المملكة أرينا – الرياض",
+          "channel": "ثمانية",
+          "note": "الهلال متصدّر الترتيب"
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "كأس ملك إسبانيا – دور الـ32",
+      "matches": [
+        {
+          "time": "22:00",
+          "home": "ريال أبيلا",
+          "away": "ريال مدريد",
+          "status": "upcoming",
+          "venue": "ملعب أدولفو سواريز – أبيلا",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "كأس الرابطة الإنكليزية – ربع النهائي",
+      "matches": [
+        {
+          "time": "22:00",
+          "home": "فليتوود تاون",
+          "away": "إيفرتون",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "دوري المؤتمر الأوروبي – الجولة السادسة (الأخيرة من مرحلة الدوري)",
+      "matches": [
+        {
+          "time": "22:00",
+          "home": "باناثينايكوس",
+          "away": "برايتون",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "أياكس",
+          "away": "خيتافي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "أتالانتا",
+          "away": "ميالبي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "النجم الأحمر",
+          "away": "طرابزون سبور",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "موناكو",
+          "away": "لينكولن ريد إمبس",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "كاوناس زالغيريس",
+          "away": "فرايبورغ",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "بافوس",
+          "away": "هارتس",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "عاجل (الهلال – أبها)",
+      "url": "https://ajel.sa/sports/smcqg4her"
+    },
+    {
+      "name": "عاجل (الرياض – الاتحاد)",
+      "url": "https://ajel.sa/sports/oy9mth3he"
+    },
+    {
+      "name": "Football Web Pages",
+      "url": "https://www.footballwebpages.co.uk/20261217"
+    },
+    {
+      "name": "LiveSoccerTV",
+      "url": "https://www.livesoccertv.com/schedules/2026-12-17/"
+    },
+    {
+      "name": "Sportscalendar",
+      "url": "https://sportscalendar.io/match/real-avila-vs-real-madrid-2026-12-17"
+    }
+  ]
+}
