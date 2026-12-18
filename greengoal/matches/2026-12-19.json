@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-19",
+  "final": false,
+  "updated": "23:30",
+  "headline": "ليفربول يستقبل توتنهام، وبرشلونة أمام ريال سوسيداد، ويوفنتوس في ضيافة روما، والأنصار يواجه النجمة في بطولة فانتازيا",
+  "groups": [
+    {
+      "scope": "محلية",
+      "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى",
+      "matches": [
+        {
+          "time": "16:00",
+          "home": "الأنصار",
+          "away": "النجمة",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإنجليزي الممتاز",
+      "matches": [
+        {
+          "time": "17:00",
+          "home": "مانشستر سيتي",
+          "away": "هال سيتي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "19:30",
+          "home": "ليفربول",
+          "away": "توتنهام",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الألماني",
+      "matches": [
+        {
+          "time": "19:30",
+          "home": "لايبزيغ",
+          "away": "بوروسيا دورتموند",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإيطالي",
+      "matches": [
+        {
+          "time": "19:00",
+          "home": "ميلان",
+          "away": "كومو",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "21:45",
+          "home": "روما",
+          "away": "يوفنتوس",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإسباني",
+      "matches": [
+        {
+          "time": "22:00",
+          "home": "برشلونة",
+          "away": "ريال سوسيداد",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports – Fixtures 19 Dec",
+      "url": "https://www.skysports.com/football-scores-fixtures/2026-12-19"
+    },
+    {
+      "name": "Sport News Africa – Serie A fixtures",
+      "url": "https://sportnewsafrica.com/en/news/serie-a-fixtures-weekend-schedule-and-kick-off-times-18-20-december-2026/"
+    },
+    {
+      "name": "Sport News Africa – LaLiga fixtures",
+      "url": "https://sportnewsafrica.com/en/news/laliga-fixtures-weekend-schedule-and-kick-off-times-19-21-december-2026/"
+    }
+  ]
+}

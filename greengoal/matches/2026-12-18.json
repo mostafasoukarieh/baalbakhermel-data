@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "final": false,
+  "final": true,
   "updated": "23:30",
   "headline": "بايرن ميونخ يستقبل فيردر بريمن، وإنتر ميلان في ضيافة ليتشي، وبيراميدز في مواجهة الهلال السوداني بدوري أبطال أفريقيا",
   "groups": [
@@ -12,10 +12,10 @@
           "time": "21:30",
           "home": "بايرن ميونخ",
           "away": "فيردر بريمن",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "لم تُؤكَّد النتيجة النهائية من مصدرين"
         }
       ]
     },
@@ -27,19 +27,19 @@
           "time": "19:30",
           "home": "فروزينوني",
           "away": "لاتسيو",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "لم تُؤكَّد النتيجة النهائية من مصدرين"
         },
         {
           "time": "21:45",
           "home": "ليتشي",
           "away": "إنتر ميلان",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "لم تُؤكَّد النتيجة النهائية من مصدرين"
         }
       ]
     },
@@ -51,10 +51,10 @@
           "time": "19:00",
           "home": "قاسم باشا",
           "away": "فنربخشة",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "لم تُؤكَّد النتيجة النهائية من مصدرين"
         }
       ]
     },
@@ -66,19 +66,19 @@
           "time": "18:00",
           "home": "بيراميدز",
           "away": "الهلال السوداني",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "أم درمان",
           "channel": "",
-          "note": ""
+          "note": "لم تُؤكَّد النتيجة النهائية من مصدرين"
         },
         {
           "time": "21:00",
           "home": "الترجي التونسي",
           "away": "بترو دي لواندا",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "لم تُؤكَّد النتيجة النهائية من مصدرين"
         }
       ]
     },
@@ -90,10 +90,10 @@
           "time": "16:45",
           "home": "التعاون",
           "away": "الفيصلي",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "لم تُؤكَّد النتيجة النهائية من مصدرين"
         }
       ]
     }
