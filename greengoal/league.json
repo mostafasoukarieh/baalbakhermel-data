@@ -1,7 +1,7 @@
 {
   "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى",
   "season": "2026-2027",
-  "updated": "2026-12-19 18:10",
+  "updated": "2026-12-19 23:40",
   "standings": [
     {
       "team": "الصفاء",
@@ -125,74 +125,7 @@
     }
   ],
   "previous": {
-    "title": "نتائج الأسبوع العاشر",
-    "matches": [
-      {
-        "date": "2026-12-08",
-        "time": "14:15",
-        "home": "الصفاء",
-        "away": "المبرة",
-        "status": "finished",
-        "venue": "ملعب الصفاء",
-        "home_score": 3,
-        "away_score": 2
-      },
-      {
-        "date": "2026-12-08",
-        "time": "14:45",
-        "home": "الأنصار",
-        "away": "العهد",
-        "status": "finished",
-        "venue": "مجمع فؤاد شهاب",
-        "home_score": 4,
-        "away_score": 1
-      },
-      {
-        "date": "2026-12-08",
-        "time": "19:00",
-        "home": "النجمة",
-        "away": "شباب الساحل",
-        "status": "finished",
-        "venue": "ملعب محمد سعيد سعد",
-        "home_score": 2,
-        "away_score": 1,
-        "note": "الأهداف: علي قصاص وإبراهيم توميوا"
-      },
-      {
-        "date": "2026-12-09",
-        "time": "14:15",
-        "home": "التضامن صور",
-        "away": "الحكمة",
-        "status": "finished",
-        "venue": "ملعب بلدية صور",
-        "home_score": 1,
-        "away_score": 0
-      },
-      {
-        "date": "2026-12-09",
-        "time": "14:15",
-        "home": "طرابلس",
-        "away": "جويا",
-        "status": "finished",
-        "venue": "ملعب بلدية طرابلس",
-        "home_score": 0,
-        "away_score": 2
-      },
-      {
-        "date": "2026-12-10",
-        "time": "13:30",
-        "home": "الإخاء الأهلي عاليه",
-        "away": "الرياضي العباسية",
-        "status": "finished",
-        "venue": "ملعب بلدية بحمدون",
-        "home_score": 0,
-        "away_score": 2,
-        "note": "الهدفان: إيشاكا ديارا وإبراهيم مهنا"
-      }
-    ]
-  },
-  "current": {
-    "title": "مباريات الأسبوع الحادي عشر",
+    "title": "نتائج الأسبوع الحادي عشر",
     "matches": [
       {
         "date": "2026-12-13",
@@ -267,6 +200,20 @@
         "time": "16:00",
         "home_score": 2,
         "away_score": 5
+      }
+    ]
+  },
+  "current": {
+    "title": "مباريات الأسبوع الثاني عشر",
+    "matches": [
+      {
+        "date": "2026-12-23",
+        "home": "الأنصار",
+        "away": "الرياضي العباسية",
+        "status": "upcoming",
+        "note": "مؤجلة من المرحلة الثانية",
+        "time": "14:15",
+        "venue": "ملعب عباس ناصر – العباسية"
       }
     ]
   },
@@ -507,19 +454,5 @@
       "name": "FlashScore – طرابلس والنجمة",
       "url": "https://www.flashscore.com/match/football/nejmeh-sc-OImkpk5m/tripoli-sc-jsJjqsu8/"
     }
-  ],
-  "next": {
-    "title": "مباريات الأسبوع المقبل",
-    "matches": [
-      {
-        "date": "2026-12-23",
-        "home": "الأنصار",
-        "away": "الرياضي العباسية",
-        "status": "upcoming",
-        "note": "مؤجلة من المرحلة الثانية",
-        "time": "14:15",
-        "venue": "ملعب عباس ناصر – العباسية"
-      }
-    ]
-  }
+  ]
 }

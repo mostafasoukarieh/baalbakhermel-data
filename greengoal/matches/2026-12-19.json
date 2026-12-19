@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
-  "final": false,
-  "updated": "18:10",
+  "final": true,
+  "updated": "23:40",
   "headline": "ليفربول يستقبل توتنهام، وبرشلونة أمام ريال سوسيداد، ويوفنتوس في ضيافة روما، والأنصار يواجه النجمة في بطولة فانتازيا",
   "groups": [
     {
@@ -29,19 +29,23 @@
           "time": "17:00",
           "home": "مانشستر سيتي",
           "away": "هال سيتي",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "إيرلينغ هالاند (2) لسيتي وأنسا لهال",
+          "home_score": 2,
+          "away_score": 1
         },
         {
           "time": "19:30",
           "home": "ليفربول",
           "away": "توتنهام",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "كودي غاكبو (37 و83) لليفربول وجيمس ماديسون (55) لتوتنهام",
+          "home_score": 2,
+          "away_score": 1
         }
       ]
     },
@@ -53,10 +57,10 @@
           "time": "19:30",
           "home": "لايبزيغ",
           "away": "بوروسيا دورتموند",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "النتيجة النهائية غير مؤكدة"
         }
       ]
     },
@@ -68,19 +72,19 @@
           "time": "19:00",
           "home": "ميلان",
           "away": "كومو",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "النتيجة النهائية غير مؤكدة"
         },
         {
           "time": "21:45",
           "home": "روما",
           "away": "يوفنتوس",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "النتيجة النهائية غير مؤكدة"
         }
       ]
     },
@@ -92,10 +96,10 @@
           "time": "22:00",
           "home": "برشلونة",
           "away": "ريال سوسيداد",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "النتيجة النهائية غير مؤكدة"
         }
       ]
     }
@@ -112,6 +116,14 @@
     {
       "name": "Sport News Africa – LaLiga fixtures",
       "url": "https://sportnewsafrica.com/en/news/laliga-fixtures-weekend-schedule-and-kick-off-times-19-21-december-2026/"
+    },
+    {
+      "name": "ESPN – ليفربول 2-1 توتنهام",
+      "url": "https://www.espn.com.au/football/report/_/gameId/401879200"
+    },
+    {
+      "name": "Sportytrader – مانشستر سيتي وهال سيتي",
+      "url": "https://www.sportytrader.com/en/results-live/manchester-city-hull-8558970/"
     }
   ]
 }
