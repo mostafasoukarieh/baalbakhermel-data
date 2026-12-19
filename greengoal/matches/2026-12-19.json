@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "final": false,
-  "updated": "23:30",
+  "updated": "18:10",
   "headline": "ليفربول يستقبل توتنهام، وبرشلونة أمام ريال سوسيداد، ويوفنتوس في ضيافة روما، والأنصار يواجه النجمة في بطولة فانتازيا",
   "groups": [
     {
@@ -12,10 +12,12 @@
           "time": "16:00",
           "home": "الأنصار",
           "away": "النجمة",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 5
         }
       ]
     },
