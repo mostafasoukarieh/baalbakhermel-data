@@ -1,5 +1,5 @@
 {
-  "last_issue": 10,
+  "last_issue": 11,
   "published": {
     "7": {
       "post_id": "8705303572687936383",
@@ -24,6 +24,12 @@
       "status": "LIVE",
       "url": "https://www.apt-lb.net/2026/12/7-14-2026.html",
       "cover": "https://raw.githubusercontent.com/mostafasoukarieh/baalbakhermel-data/9419cfe97f068dfd6c1dbb53067d146c1419be6e/lapt/issues/10/cover.png"
+    },
+    "11": {
+      "post_id": "5218474984264670207",
+      "status": "LIVE",
+      "url": "https://www.apt-lb.net/2026/12/14-21-2026.html",
+      "cover": "https://raw.githubusercontent.com/mostafasoukarieh/baalbakhermel-data/1ca5c2cf83c8a7874c76574c9914d87e94fb8f72/lapt/issues/11/cover.png"
     }
   },
   "auto_started": true
