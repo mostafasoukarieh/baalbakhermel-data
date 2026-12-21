@@ -1,132 +1,60 @@
 {
-  "date": "2026-12-19",
-  "final": true,
-  "updated": "23:40",
-  "headline": "ليفربول يستقبل توتنهام، وبرشلونة أمام ريال سوسيداد، ويوفنتوس في ضيافة روما، والأنصار يواجه النجمة في بطولة فانتازيا",
+  "date": "2026-12-22",
+  "final": false,
+  "updated": "23:30",
+  "headline": "إنتر يواجه لاتسيو في نهائي كأس السوبر الإيطالي على ملعب سان سيرو",
   "groups": [
     {
-      "scope": "محلية",
-      "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى",
-      "matches": [
-        {
-          "time": "16:00",
-          "home": "الأنصار",
-          "away": "النجمة",
-          "status": "finished",
-          "venue": "",
-          "channel": "",
-          "note": "",
-          "home_score": 2,
-          "away_score": 5
-        }
-      ]
-    },
-    {
       "scope": "دولية",
-      "competition": "الدوري الإنجليزي الممتاز",
-      "matches": [
-        {
-          "time": "17:00",
-          "home": "مانشستر سيتي",
-          "away": "هال سيتي",
-          "status": "finished",
-          "venue": "",
-          "channel": "",
-          "note": "إيرلينغ هالاند (2) لسيتي وأنسا لهال",
-          "home_score": 2,
-          "away_score": 1
-        },
-        {
-          "time": "19:30",
-          "home": "ليفربول",
-          "away": "توتنهام",
-          "status": "finished",
-          "venue": "",
-          "channel": "",
-          "note": "كودي غاكبو (37 و83) لليفربول وجيمس ماديسون (55) لتوتنهام",
-          "home_score": 2,
-          "away_score": 1
-        }
-      ]
-    },
-    {
-      "scope": "دولية",
-      "competition": "الدوري الألماني",
-      "matches": [
-        {
-          "time": "19:30",
-          "home": "لايبزيغ",
-          "away": "بوروسيا دورتموند",
-          "status": "unknown",
-          "venue": "",
-          "channel": "",
-          "note": "النتيجة النهائية غير مؤكدة"
-        }
-      ]
-    },
-    {
-      "scope": "دولية",
-      "competition": "الدوري الإيطالي",
-      "matches": [
-        {
-          "time": "19:00",
-          "home": "ميلان",
-          "away": "كومو",
-          "status": "unknown",
-          "venue": "",
-          "channel": "",
-          "note": "النتيجة النهائية غير مؤكدة"
-        },
-        {
-          "time": "21:45",
-          "home": "روما",
-          "away": "يوفنتوس",
-          "status": "unknown",
-          "venue": "",
-          "channel": "",
-          "note": "النتيجة النهائية غير مؤكدة"
-        }
-      ]
-    },
-    {
-      "scope": "دولية",
-      "competition": "الدوري الإسباني",
+      "competition": "كأس السوبر الإيطالي – النهائي",
       "matches": [
         {
           "time": "22:00",
-          "home": "برشلونة",
-          "away": "ريال سوسيداد",
-          "status": "unknown",
+          "home": "إنتر ميلان",
+          "away": "لاتسيو",
+          "status": "upcoming",
+          "venue": "ملعب سان سيرو – ميلانو",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري البرتغالي",
+      "matches": [
+        {
+          "time": "20:45",
+          "home": "براغا",
+          "away": "أكاديميكو فيزيو",
+          "status": "upcoming",
           "venue": "",
           "channel": "",
-          "note": "النتيجة النهائية غير مؤكدة"
+          "note": ""
+        },
+        {
+          "time": "22:45",
+          "home": "سبورتينغ لشبونة",
+          "away": "إشتوريل",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
         }
       ]
     }
   ],
   "sources": [
     {
-      "name": "Sky Sports – Fixtures 19 Dec",
-      "url": "https://www.skysports.com/football-scores-fixtures/2026-12-19"
+      "name": "إنتر – موعد كأس السوبر الإيطالي",
+      "url": "https://www.inter.it/en/news/supercoppa-italiana-inter-lazio-22-december-2026-san-siro"
     },
     {
-      "name": "Sport News Africa – Serie A fixtures",
-      "url": "https://sportnewsafrica.com/en/news/serie-a-fixtures-weekend-schedule-and-kick-off-times-18-20-december-2026/"
-    },
-    {
-      "name": "Sport News Africa – LaLiga fixtures",
-      "url": "https://sportnewsafrica.com/en/news/laliga-fixtures-weekend-schedule-and-kick-off-times-19-21-december-2026/"
-    },
-    {
-      "name": "ESPN – ليفربول 2-1 توتنهام",
-      "url": "https://www.espn.com.au/football/report/_/gameId/401879200"
-    },
-    {
-      "name": "Sportytrader – مانشستر سيتي وهال سيتي",
-      "url": "https://www.sportytrader.com/en/results-live/manchester-city-hull-8558970/"
+      "name": "بطولات – مباريات الثلاثاء 22-12-2026",
+      "url": "https://www.btolat.com/match-score?d=12.22.2026"
     }
   ],
   "post_url": "",
-  "title": "نتائج مباريات السبت 19 كانون الأول 2026",
-  "phase": "results"
+  "title": "مباريات اليوم الثلاثاء 22 كانون الأول 2026",
+  "phase": "fixtures"
 }
