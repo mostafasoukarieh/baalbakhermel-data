@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-22",
+  "final": false,
+  "updated": "23:30",
+  "headline": "إنتر يواجه لاتسيو في نهائي كأس السوبر الإيطالي على ملعب سان سيرو",
+  "groups": [
+    {
+      "scope": "دولية",
+      "competition": "كأس السوبر الإيطالي – النهائي",
+      "matches": [
+        {"time": "22:00", "home": "إنتر ميلان", "away": "لاتسيو", "status": "upcoming", "venue": "ملعب سان سيرو – ميلانو", "channel": "", "note": ""}
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري البرتغالي",
+      "matches": [
+        {"time": "20:45", "home": "براغا", "away": "أكاديميكو فيزيو", "status": "upcoming", "venue": "", "channel": "", "note": ""},
+        {"time": "22:45", "home": "سبورتينغ لشبونة", "away": "إشتوريل", "status": "upcoming", "venue": "", "channel": "", "note": ""}
+      ]
+    }
+  ],
+  "sources": [
+    {"name": "إنتر – موعد كأس السوبر الإيطالي", "url": "https://www.inter.it/en/news/supercoppa-italiana-inter-lazio-22-december-2026-san-siro"},
+    {"name": "بطولات – مباريات الثلاثاء 22-12-2026", "url": "https://www.btolat.com/match-score?d=12.22.2026"}
+  ]
+}
