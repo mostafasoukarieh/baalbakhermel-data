@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-23",
+  "final": false,
+  "updated": "23:40",
+  "headline": "الأنصار يلاقي الرياضي العباسية في مباراة مؤجلة من المرحلة الثانية، وغلطة سراي في كأس تركيا",
+  "groups": [
+    {
+      "scope": "محلية",
+      "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى",
+      "matches": [
+        {
+          "time": "14:15",
+          "home": "الأنصار",
+          "away": "الرياضي العباسية",
+          "status": "upcoming",
+          "venue": "ملعب عباس ناصر – العباسية",
+          "channel": "",
+          "note": "مؤجلة من المرحلة الثانية"
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "كأس تركيا",
+      "matches": [
+        {
+          "time": "14:00",
+          "home": "سيفاس سبور",
+          "away": "سامسون سبور",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "18:00",
+          "home": "ألانيا سبور",
+          "away": "طرابزون سبور",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "19:30",
+          "home": "غلطة سراي",
+          "away": "موش مندريس سبور",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري المصري",
+      "matches": [
+        {
+          "time": "20:00",
+          "home": "سموحة",
+          "away": "بيراميدز",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "20:00",
+          "home": "الزمالك",
+          "away": "الجيش",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري المغربي",
+      "matches": [
+        {
+          "time": "22:00",
+          "home": "الجيش الملكي",
+          "away": "أمل تزنيت",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "بطولات – مباريات 23-12-2026",
+      "url": "https://www.btolat.com/match-score?d=12.23.2026"
+    },
+    {
+      "name": "MTV – النجمة والأنصار يوم السبت في جونية من دون جمهور",
+      "url": "https://www.mtv.com.lb/news/1768738"
+    }
+  ]
+}
