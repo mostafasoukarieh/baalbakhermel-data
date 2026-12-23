@@ -1,8 +1,8 @@
 {
   "date": "2026-12-23",
-  "final": false,
-  "updated": "23:40",
-  "headline": "الأنصار يلاقي الرياضي العباسية في مباراة مؤجلة من المرحلة الثانية، وغلطة سراي في كأس تركيا",
+  "final": true,
+  "updated": "23:30",
+  "headline": "الأنصار يتغلب على الرياضي العباسية 2-1 في المباراة المؤجلة",
   "groups": [
     {
       "scope": "محلية",
@@ -12,10 +12,12 @@
           "time": "14:15",
           "home": "الأنصار",
           "away": "الرياضي العباسية",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "ملعب عباس ناصر – العباسية",
           "channel": "",
-          "note": "مؤجلة من المرحلة الثانية"
+          "note": "مؤجلة من المرحلة الثانية",
+          "home_score": 2,
+          "away_score": 1
         }
       ]
     },
@@ -27,7 +29,7 @@
           "time": "14:00",
           "home": "سيفاس سبور",
           "away": "سامسون سبور",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
           "note": ""
@@ -36,7 +38,7 @@
           "time": "18:00",
           "home": "ألانيا سبور",
           "away": "طرابزون سبور",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
           "note": ""
@@ -45,7 +47,7 @@
           "time": "19:30",
           "home": "غلطة سراي",
           "away": "موش مندريس سبور",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
           "note": ""
@@ -60,7 +62,7 @@
           "time": "20:00",
           "home": "سموحة",
           "away": "بيراميدز",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
           "note": ""
@@ -69,7 +71,7 @@
           "time": "20:00",
           "home": "الزمالك",
           "away": "الجيش",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
           "note": ""
@@ -84,7 +86,7 @@
           "time": "22:00",
           "home": "الجيش الملكي",
           "away": "أمل تزنيت",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
           "note": ""

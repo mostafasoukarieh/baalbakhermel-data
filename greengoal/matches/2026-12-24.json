@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-24",
+  "final": false,
+  "updated": "23:30",
+  "headline": "الكلاسيكو المغربي بين الرجاء والوداد وقمة الأهلي في الدوري المصري",
+  "groups": [
+    {
+      "scope": "دولية",
+      "competition": "الدوري المغربي",
+      "matches": [
+        {
+          "time": "20:00",
+          "home": "الرجاء",
+          "away": "الوداد",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري المصري",
+      "matches": [
+        {
+          "time": "20:00",
+          "home": "سيراميكا كليوباترا",
+          "away": "الأهلي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "كأس تركيا",
+      "matches": [
+        {
+          "time": "16:00",
+          "home": "غوزتيبه",
+          "away": "تشوروم بلدية سبور",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "18:00",
+          "home": "طرابزون سبور",
+          "away": "سباط جنجليك سبور",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "19:30",
+          "home": "بشيكتاش",
+          "away": "أسكيشهير سبور",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "بطولات – مباريات 24-12-2026",
+      "url": "https://www.btolat.com/match-score?d=12.24.2026"
+    }
+  ]
+}
