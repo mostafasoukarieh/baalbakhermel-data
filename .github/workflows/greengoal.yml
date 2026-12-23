@@ -47,7 +47,7 @@ jobs:
           git config user.name "greengoal-bot"
           git config user.email "actions@users.noreply.github.com"
           if [ -n "$(git status --porcelain -- greengoal/state.json)" ]; then
-            git add greengoal/state.json && git commit -m "تدوينات المباريات: مسودات" && git pull --rebase -q && git push
+            git add greengoal/state.json && git commit -m "تدوينات المباريات: مسودات" && for i in 1 2 3 4 5 6; do git pull --rebase -q && git push && break; sleep $((i*7)); done
           fi
 
       - name: فحص الملفات
@@ -62,7 +62,7 @@ jobs:
           git config user.name "greengoal-bot"
           git config user.email "actions@users.noreply.github.com"
           if [ -n "$(git status --porcelain -- greengoal/state.json)" ]; then
-            git add greengoal/state.json && git commit -m "صفحة الدوري اللبناني" && git pull --rebase -q && git push
+            git add greengoal/state.json && git commit -m "صفحة الدوري اللبناني" && for i in 1 2 3 4 5 6; do git pull --rebase -q && git push && break; sleep $((i*7)); done
           fi
 
       - name: تثبيت المتصفح لتصميم الأغلفة
@@ -83,7 +83,7 @@ jobs:
           if [ -n "$(git status --porcelain -- greengoal/posts greengoal/matches)" ]; then
             git add greengoal/posts greengoal/matches
             git commit -m "أغلفة Green Goal"
-            git pull --rebase -q && git push
+            for i in 1 2 3 4 5 6; do git pull --rebase -q && git push && break; sleep $((i*7)); done
           fi
           echo "COMMIT_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
 
@@ -97,7 +97,7 @@ jobs:
           [ -z "$(git status --porcelain -- greengoal/state.json greengoal/today.json)" ] && exit 0
           git add greengoal/state.json greengoal/today.json
           git commit -m "نشر Green Goal"
-          git pull --rebase -q && git push
+          for i in 1 2 3 4 5 6; do git pull --rebase -q && git push && break; sleep $((i*7)); done
 
       # فيسبوك: منشور واحد على الأكثر في كل تشغيل، والفشل لا يوقف الموقع
       - name: النشر على صفحة Green Goal في فيسبوك
@@ -112,4 +112,4 @@ jobs:
           [ -z "$(git status --porcelain -- greengoal/fb.json)" ] && exit 0
           git add greengoal/fb.json
           git commit -m "فيسبوك Green Goal"
-          git pull --rebase -q && git push
+          for i in 1 2 3 4 5 6; do git pull --rebase -q && git push && break; sleep $((i*7)); done
