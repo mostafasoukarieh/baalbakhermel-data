@@ -1,50 +1,17 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "final": false,
-  "updated": "23:40",
-  "headline": "الأنصار يلاقي الرياضي العباسية في مباراة مؤجلة من المرحلة الثانية، وغلطة سراي في كأس تركيا",
+  "updated": "23:30",
+  "headline": "الكلاسيكو المغربي بين الرجاء والوداد وقمة الأهلي في الدوري المصري",
   "groups": [
     {
-      "scope": "محلية",
-      "competition": "بطولة فانتازيا لكرة القدم – الدرجة الأولى",
-      "matches": [
-        {
-          "time": "14:15",
-          "home": "الأنصار",
-          "away": "الرياضي العباسية",
-          "status": "upcoming",
-          "venue": "ملعب عباس ناصر – العباسية",
-          "channel": "",
-          "note": "مؤجلة من المرحلة الثانية"
-        }
-      ]
-    },
-    {
       "scope": "دولية",
-      "competition": "كأس تركيا",
+      "competition": "الدوري المغربي",
       "matches": [
         {
-          "time": "14:00",
-          "home": "سيفاس سبور",
-          "away": "سامسون سبور",
-          "status": "upcoming",
-          "venue": "",
-          "channel": "",
-          "note": ""
-        },
-        {
-          "time": "18:00",
-          "home": "ألانيا سبور",
-          "away": "طرابزون سبور",
-          "status": "upcoming",
-          "venue": "",
-          "channel": "",
-          "note": ""
-        },
-        {
-          "time": "19:30",
-          "home": "غلطة سراي",
-          "away": "موش مندريس سبور",
+          "time": "20:00",
+          "home": "الرجاء",
+          "away": "الوداد",
           "status": "upcoming",
           "venue": "",
           "channel": "",
@@ -58,17 +25,8 @@
       "matches": [
         {
           "time": "20:00",
-          "home": "سموحة",
-          "away": "بيراميدز",
-          "status": "upcoming",
-          "venue": "",
-          "channel": "",
-          "note": ""
-        },
-        {
-          "time": "20:00",
-          "home": "الزمالك",
-          "away": "الجيش",
+          "home": "سيراميكا كليوباترا",
+          "away": "الأهلي",
           "status": "upcoming",
           "venue": "",
           "channel": "",
@@ -78,12 +36,30 @@
     },
     {
       "scope": "دولية",
-      "competition": "الدوري المغربي",
+      "competition": "كأس تركيا",
       "matches": [
         {
-          "time": "22:00",
-          "home": "الجيش الملكي",
-          "away": "أمل تزنيت",
+          "time": "16:00",
+          "home": "غوزتيبه",
+          "away": "تشوروم بلدية سبور",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "18:00",
+          "home": "طرابزون سبور",
+          "away": "سباط جنجليك سبور",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "19:30",
+          "home": "بشيكتاش",
+          "away": "أسكيشهير سبور",
           "status": "upcoming",
           "venue": "",
           "channel": "",
@@ -94,15 +70,11 @@
   ],
   "sources": [
     {
-      "name": "بطولات – مباريات 23-12-2026",
-      "url": "https://www.btolat.com/match-score?d=12.23.2026"
-    },
-    {
-      "name": "MTV – النجمة والأنصار يوم السبت في جونية من دون جمهور",
-      "url": "https://www.mtv.com.lb/news/1768738"
+      "name": "بطولات – مباريات 24-12-2026",
+      "url": "https://www.btolat.com/match-score?d=12.24.2026"
     }
   ],
   "post_url": "",
-  "title": "مباريات اليوم الأربعاء 23 كانون الأول 2026",
+  "title": "مباريات اليوم الخميس 24 كانون الأول 2026",
   "phase": "fixtures"
 }
