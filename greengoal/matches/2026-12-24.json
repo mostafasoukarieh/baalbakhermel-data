@@ -1,8 +1,8 @@
 {
   "date": "2026-12-24",
-  "final": false,
-  "updated": "23:30",
-  "headline": "الكلاسيكو المغربي بين الرجاء والوداد وقمة الأهلي في الدوري المصري",
+  "final": true,
+  "updated": "23:45",
+  "headline": "الرجاء يحسم ديربي الدار البيضاء 3-2 بركلة جزاء في الدقيقة الأخيرة، والأهلي ينقذ تعادلاً من 0-2 أمام سيراميكا",
   "groups": [
     {
       "scope": "دولية",
@@ -12,10 +12,12 @@
           "time": "20:00",
           "home": "الرجاء",
           "away": "الوداد",
-          "status": "upcoming",
-          "venue": "",
+          "status": "finished",
+          "venue": "ملعب محمد الخامس",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 3,
+          "away_score": 2
         }
       ]
     },
@@ -27,10 +29,12 @@
           "time": "20:00",
           "home": "سيراميكا كليوباترا",
           "away": "الأهلي",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 2
         }
       ]
     },
@@ -42,28 +46,28 @@
           "time": "16:00",
           "home": "غوزتيبه",
           "away": "تشوروم بلدية سبور",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "النتيجة غير مؤكدة"
         },
         {
           "time": "18:00",
           "home": "طرابزون سبور",
           "away": "سباط جنجليك سبور",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "النتيجة غير مؤكدة"
         },
         {
           "time": "19:30",
           "home": "بشيكتاش",
           "away": "أسكيشهير سبور",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "النتيجة غير مؤكدة"
         }
       ]
     }
@@ -72,6 +76,18 @@
     {
       "name": "بطولات – مباريات 24-12-2026",
       "url": "https://www.btolat.com/match-score?d=12.24.2026"
+    },
+    {
+      "name": "القاهرة مباشر – الرجاء والوداد",
+      "url": "https://www.cairomubasher.com/286716"
+    },
+    {
+      "name": "سبورت ليب – الرجاء والوداد",
+      "url": "https://www.sports-leb.com/news/%D8%A7%D9%84%D8%B1%D8%AC%D8%A7%D8%A1-%D9%8A%D9%87%D8%B2%D9%85-%D8%A7%D9%84%D9%88%D8%AF%D8%A7%D8%AF-3-2-%D9%81%D9%8A-my20iim4fb"
+    },
+    {
+      "name": "إيجيبت تلغراف – الأهلي وسيراميكا",
+      "url": "https://www.egypttelegraph.com/news/308328"
     }
   ]
 }

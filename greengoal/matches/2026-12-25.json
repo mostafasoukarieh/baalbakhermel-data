@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-25",
+  "final": false,
+  "updated": "23:45",
+  "headline": "قمة الجزائر بين اتحاد العاصمة ومولودية الجزائر، وديربي الأردن بين الرمثا والوحدات",
+  "groups": [
+    {
+      "scope": "دولية",
+      "competition": "الدوري الجزائري",
+      "matches": [
+        {
+          "time": "19:00",
+          "home": "اتحاد العاصمة",
+          "away": "مولودية الجزائر",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الأردني",
+      "matches": [
+        {
+          "time": "16:00",
+          "home": "الرمثا",
+          "away": "الوحدات",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري المغربي",
+      "matches": [
+        {
+          "time": "22:00",
+          "home": "الكوكب المراكشي",
+          "away": "الفتح الرباطي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري التونسي",
+      "matches": [
+        {
+          "time": "15:00",
+          "home": "البنزرتي",
+          "away": "بروغريس ساكيت",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "15:00",
+          "home": "الملعب التونسي",
+          "away": "الشبيبة الرياضية بالعمران",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري العراقي",
+      "matches": [
+        {
+          "time": "15:30",
+          "home": "الزوراء",
+          "away": "الكرمة",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "بطولات – مباريات 25-12-2026",
+      "url": "https://www.btolat.com/match-score?d=12.25.2026"
+    }
+  ]
+}
