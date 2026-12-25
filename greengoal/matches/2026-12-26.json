@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-26",
+  "final": false,
+  "updated": "23:30",
+  "headline": "نيوكاسل يستضيف مانشستر سيتي وهال سيتي يستقبل ليفربول في «بوكسينغ داي»",
+  "groups": [
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإنكليزي الممتاز",
+      "matches": [
+        {
+          "time": "14:30",
+          "home": "أستون فيلا",
+          "away": "ليدز يونايتد",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "17:00",
+          "home": "إيفرتون",
+          "away": "سندرلاند",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "17:00",
+          "home": "فولهام",
+          "away": "برايتون",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "17:00",
+          "home": "توتنهام",
+          "away": "بورنموث",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "19:30",
+          "home": "هال سيتي",
+          "away": "ليفربول",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "نيوكاسل يونايتد",
+          "away": "مانشستر سيتي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الجزائري",
+      "matches": [
+        {
+          "time": "19:00",
+          "home": "شباب بلوزداد",
+          "away": "أولمبيك أقبو",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري التونسي",
+      "matches": [
+        {
+          "time": "15:00",
+          "home": "بن قردان",
+          "away": "الترجي التونسي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "بطولات – مباريات 26-12-2026",
+      "url": "https://www.btolat.com/match-score?d=12.26.2026"
+    }
+  ]
+}

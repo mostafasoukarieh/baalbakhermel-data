@@ -1,8 +1,8 @@
 {
   "date": "2026-12-25",
-  "final": false,
-  "updated": "23:45",
-  "headline": "قمة الجزائر بين اتحاد العاصمة ومولودية الجزائر، وديربي الأردن بين الرمثا والوحدات",
+  "final": true,
+  "updated": "23:30",
+  "headline": "اتحاد العاصمة يتفوق على مولودية الجزائر 2-0 في ديربي العاصمة، والرمثا يتعادل مع الوحدات 2-2",
   "groups": [
     {
       "scope": "دولية",
@@ -12,10 +12,12 @@
           "time": "19:00",
           "home": "اتحاد العاصمة",
           "away": "مولودية الجزائر",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 0
         }
       ]
     },
@@ -27,10 +29,12 @@
           "time": "16:00",
           "home": "الرمثا",
           "away": "الوحدات",
-          "status": "upcoming",
+          "status": "finished",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "",
+          "home_score": 2,
+          "away_score": 2
         }
       ]
     },
@@ -42,7 +46,7 @@
           "time": "22:00",
           "home": "الكوكب المراكشي",
           "away": "الفتح الرباطي",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
           "note": ""
@@ -57,7 +61,7 @@
           "time": "15:00",
           "home": "البنزرتي",
           "away": "بروغريس ساكيت",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
           "note": ""
@@ -66,7 +70,7 @@
           "time": "15:00",
           "home": "الملعب التونسي",
           "away": "الشبيبة الرياضية بالعمران",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
           "note": ""
@@ -81,7 +85,7 @@
           "time": "15:30",
           "home": "الزوراء",
           "away": "الكرمة",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
           "note": ""
@@ -93,6 +97,18 @@
     {
       "name": "بطولات – مباريات 25-12-2026",
       "url": "https://www.btolat.com/match-score?d=12.25.2026"
+    },
+    {
+      "name": "مدار – اتحاد العاصمة يهزم المولودية 2-0",
+      "url": "https://madar.mr/news/algeria-usm-alger-beat-mc-alger-2-0-algiers-derby-khaldi-boulaya-20261225"
+    },
+    {
+      "name": "المصري اليوم – تعادل الوحدات والرمثا",
+      "url": "https://www.masrawy.com/sports/sports_news/details/2026/12/25/3099286/"
+    },
+    {
+      "name": "جو 24 – الرمثا يخطف تعادلاً من الوحدات 2-2",
+      "url": "https://jo24.net/article/587169"
     }
   ]
 }
