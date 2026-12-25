@@ -1,47 +1,77 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "final": false,
-  "updated": "23:45",
-  "headline": "قمة الجزائر بين اتحاد العاصمة ومولودية الجزائر، وديربي الأردن بين الرمثا والوحدات",
+  "updated": "23:30",
+  "headline": "نيوكاسل يستضيف مانشستر سيتي وهال سيتي يستقبل ليفربول في «بوكسينغ داي»",
   "groups": [
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإنكليزي الممتاز",
+      "matches": [
+        {
+          "time": "14:30",
+          "home": "أستون فيلا",
+          "away": "ليدز يونايتد",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "17:00",
+          "home": "إيفرتون",
+          "away": "سندرلاند",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "17:00",
+          "home": "فولهام",
+          "away": "برايتون",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "17:00",
+          "home": "توتنهام",
+          "away": "بورنموث",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "19:30",
+          "home": "هال سيتي",
+          "away": "ليفربول",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "نيوكاسل يونايتد",
+          "away": "مانشستر سيتي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
     {
       "scope": "دولية",
       "competition": "الدوري الجزائري",
       "matches": [
         {
           "time": "19:00",
-          "home": "اتحاد العاصمة",
-          "away": "مولودية الجزائر",
-          "status": "upcoming",
-          "venue": "",
-          "channel": "",
-          "note": ""
-        }
-      ]
-    },
-    {
-      "scope": "دولية",
-      "competition": "الدوري الأردني",
-      "matches": [
-        {
-          "time": "16:00",
-          "home": "الرمثا",
-          "away": "الوحدات",
-          "status": "upcoming",
-          "venue": "",
-          "channel": "",
-          "note": ""
-        }
-      ]
-    },
-    {
-      "scope": "دولية",
-      "competition": "الدوري المغربي",
-      "matches": [
-        {
-          "time": "22:00",
-          "home": "الكوكب المراكشي",
-          "away": "الفتح الرباطي",
+          "home": "شباب بلوزداد",
+          "away": "أولمبيك أقبو",
           "status": "upcoming",
           "venue": "",
           "channel": "",
@@ -55,32 +85,8 @@
       "matches": [
         {
           "time": "15:00",
-          "home": "البنزرتي",
-          "away": "بروغريس ساكيت",
-          "status": "upcoming",
-          "venue": "",
-          "channel": "",
-          "note": ""
-        },
-        {
-          "time": "15:00",
-          "home": "الملعب التونسي",
-          "away": "الشبيبة الرياضية بالعمران",
-          "status": "upcoming",
-          "venue": "",
-          "channel": "",
-          "note": ""
-        }
-      ]
-    },
-    {
-      "scope": "دولية",
-      "competition": "الدوري العراقي",
-      "matches": [
-        {
-          "time": "15:30",
-          "home": "الزوراء",
-          "away": "الكرمة",
+          "home": "بن قردان",
+          "away": "الترجي التونسي",
           "status": "upcoming",
           "venue": "",
           "channel": "",
@@ -91,11 +97,11 @@
   ],
   "sources": [
     {
-      "name": "بطولات – مباريات 25-12-2026",
-      "url": "https://www.btolat.com/match-score?d=12.25.2026"
+      "name": "بطولات – مباريات 26-12-2026",
+      "url": "https://www.btolat.com/match-score?d=12.26.2026"
     }
   ],
   "post_url": "",
-  "title": "مباريات اليوم الجمعة 25 كانون الأول 2026",
+  "title": "مباريات اليوم السبت 26 كانون الأول 2026",
   "phase": "fixtures"
 }
