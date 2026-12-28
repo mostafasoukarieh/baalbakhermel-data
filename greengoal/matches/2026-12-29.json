@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-29",
+  "final": false,
+  "updated": "23:30",
+  "headline": "إيفرتون يستضيف مانشستر سيتي في ختام مباريات الثلاثاء بالدوري الإنكليزي",
+  "groups": [
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإنكليزي الممتاز",
+      "matches": [
+        {
+          "time": "21:30",
+          "home": "هال سيتي",
+          "away": "ليدز يونايتد",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "21:30",
+          "home": "توتنهام",
+          "away": "برايتون",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:15",
+          "home": "إيفرتون",
+          "away": "مانشستر سيتي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Football Web Pages – Premier League 29 Dec 2026",
+      "url": "https://www.footballwebpages.co.uk/premier-league/20261229"
+    },
+    {
+      "name": "Sports Illustrated – Premier League 2026-27 festive schedule",
+      "url": "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"
+    }
+  ]
+}
