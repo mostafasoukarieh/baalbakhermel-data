@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-29",
   "final": false,
   "updated": "23:30",
-  "headline": "نيوكاسل يستضيف مانشستر سيتي وهال سيتي يستقبل ليفربول في «بوكسينغ داي»",
+  "headline": "إيفرتون يستضيف مانشستر سيتي في ختام مباريات الثلاثاء بالدوري الإنكليزي",
   "groups": [
     {
       "scope": "دولية",
       "competition": "الدوري الإنكليزي الممتاز",
       "matches": [
         {
-          "time": "14:30",
-          "home": "أستون فيلا",
+          "time": "21:30",
+          "home": "هال سيتي",
           "away": "ليدز يونايتد",
           "status": "upcoming",
           "venue": "",
@@ -18,17 +18,8 @@
           "note": ""
         },
         {
-          "time": "17:00",
-          "home": "إيفرتون",
-          "away": "سندرلاند",
-          "status": "upcoming",
-          "venue": "",
-          "channel": "",
-          "note": ""
-        },
-        {
-          "time": "17:00",
-          "home": "فولهام",
+          "time": "21:30",
+          "home": "توتنهام",
           "away": "برايتون",
           "status": "upcoming",
           "venue": "",
@@ -36,57 +27,9 @@
           "note": ""
         },
         {
-          "time": "17:00",
-          "home": "توتنهام",
-          "away": "بورنموث",
-          "status": "upcoming",
-          "venue": "",
-          "channel": "",
-          "note": ""
-        },
-        {
-          "time": "19:30",
-          "home": "هال سيتي",
-          "away": "ليفربول",
-          "status": "upcoming",
-          "venue": "",
-          "channel": "",
-          "note": ""
-        },
-        {
-          "time": "22:00",
-          "home": "نيوكاسل يونايتد",
+          "time": "22:15",
+          "home": "إيفرتون",
           "away": "مانشستر سيتي",
-          "status": "upcoming",
-          "venue": "",
-          "channel": "",
-          "note": ""
-        }
-      ]
-    },
-    {
-      "scope": "دولية",
-      "competition": "الدوري الجزائري",
-      "matches": [
-        {
-          "time": "19:00",
-          "home": "شباب بلوزداد",
-          "away": "أولمبيك أقبو",
-          "status": "upcoming",
-          "venue": "",
-          "channel": "",
-          "note": ""
-        }
-      ]
-    },
-    {
-      "scope": "دولية",
-      "competition": "الدوري التونسي",
-      "matches": [
-        {
-          "time": "15:00",
-          "home": "بن قردان",
-          "away": "الترجي التونسي",
           "status": "upcoming",
           "venue": "",
           "channel": "",
@@ -97,11 +40,15 @@
   ],
   "sources": [
     {
-      "name": "بطولات – مباريات 26-12-2026",
-      "url": "https://www.btolat.com/match-score?d=12.26.2026"
+      "name": "Football Web Pages – Premier League 29 Dec 2026",
+      "url": "https://www.footballwebpages.co.uk/premier-league/20261229"
+    },
+    {
+      "name": "Sports Illustrated – Premier League 2026-27 festive schedule",
+      "url": "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"
     }
   ],
   "post_url": "",
-  "title": "مباريات اليوم السبت 26 كانون الأول 2026",
+  "title": "مباريات اليوم الثلاثاء 29 كانون الأول 2026",
   "phase": "fixtures"
 }
