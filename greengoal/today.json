@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "final": false,
   "updated": "23:30",
-  "headline": "إيفرتون يستضيف مانشستر سيتي في ختام مباريات الثلاثاء بالدوري الإنكليزي",
+  "headline": "فولهام يستقبل أرسنال وأستون فيلا يواجه ليفربول في الجولة الثامنة عشرة",
   "groups": [
     {
       "scope": "دولية",
@@ -10,17 +10,8 @@
       "matches": [
         {
           "time": "21:30",
-          "home": "هال سيتي",
-          "away": "ليدز يونايتد",
-          "status": "upcoming",
-          "venue": "",
-          "channel": "",
-          "note": ""
-        },
-        {
-          "time": "21:30",
-          "home": "توتنهام",
-          "away": "برايتون",
+          "home": "فولهام",
+          "away": "أرسنال",
           "status": "upcoming",
           "venue": "",
           "channel": "",
@@ -28,8 +19,53 @@
         },
         {
           "time": "22:15",
-          "home": "إيفرتون",
-          "away": "مانشستر سيتي",
+          "home": "أستون فيلا",
+          "away": "ليفربول",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:15",
+          "home": "إيبسويتش تاون",
+          "away": "تشيلسي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "21:30",
+          "home": "مانشستر يونايتد",
+          "away": "سندرلاند",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "21:30",
+          "home": "نيوكاسل يونايتد",
+          "away": "نوتنغهام فورست",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "21:30",
+          "home": "كريستال بالاس",
+          "away": "بورنموث",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "21:30",
+          "home": "كوفنتري سيتي",
+          "away": "برينتفورد",
           "status": "upcoming",
           "venue": "",
           "channel": "",
@@ -40,15 +76,11 @@
   ],
   "sources": [
     {
-      "name": "Football Web Pages – Premier League 29 Dec 2026",
-      "url": "https://www.footballwebpages.co.uk/premier-league/20261229"
-    },
-    {
-      "name": "Sports Illustrated – Premier League 2026-27 festive schedule",
-      "url": "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"
+      "name": "Football Web Pages – Premier League 30 Dec 2026",
+      "url": "https://www.footballwebpages.co.uk/premier-league/20261230"
     }
   ],
   "post_url": "",
-  "title": "مباريات اليوم الثلاثاء 29 كانون الأول 2026",
+  "title": "مباريات اليوم الأربعاء 30 كانون الأول 2026",
   "phase": "fixtures"
 }
