@@ -12,28 +12,28 @@
           "time": "21:30",
           "home": "هال سيتي",
           "away": "ليدز يونايتد",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "لم تُؤكَّد النتيجة النهائية وقت التحديث"
         },
         {
           "time": "21:30",
           "home": "توتنهام",
           "away": "برايتون",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "لم تُؤكَّد النتيجة النهائية وقت التحديث"
         },
         {
           "time": "22:15",
           "home": "إيفرتون",
           "away": "مانشستر سيتي",
-          "status": "upcoming",
+          "status": "unknown",
           "venue": "",
           "channel": "",
-          "note": ""
+          "note": "لم تُؤكَّد النتيجة النهائية وقت التحديث"
         }
       ]
     }
