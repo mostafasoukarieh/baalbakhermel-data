@@ -816,6 +816,12 @@
       "hash": "64acbae6f6c7",
       "phase": "fixtures",
       "title": "مباريات اليوم الأربعاء 30 كانون الأول 2026"
+    },
+    "2026-12-31": {
+      "status": "SITE",
+      "hash": "5ad3dde9efe0",
+      "phase": "fixtures",
+      "title": "مباريات اليوم الخميس 31 كانون الأول 2026"
     }
   },
   "league_page": {

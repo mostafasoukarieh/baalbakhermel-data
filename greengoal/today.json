@@ -1,71 +1,35 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "final": false,
   "updated": "23:30",
-  "headline": "فولهام يستقبل أرسنال وأستون فيلا يواجه ليفربول في الجولة الثامنة عشرة",
+  "headline": "الاتحاد يستضيف التعاون في ختام عام 2026 بالدوري السعودي",
   "groups": [
     {
       "scope": "دولية",
-      "competition": "الدوري الإنكليزي الممتاز",
+      "competition": "الدوري السعودي للمحترفين",
       "matches": [
         {
-          "time": "21:30",
-          "home": "فولهام",
-          "away": "أرسنال",
+          "time": "15:10",
+          "home": "الاتفاق",
+          "away": "الفيحاء",
           "status": "upcoming",
           "venue": "",
           "channel": "",
           "note": ""
         },
         {
-          "time": "22:15",
-          "home": "أستون فيلا",
-          "away": "ليفربول",
+          "time": "17:10",
+          "home": "الخلود",
+          "away": "الحزم",
           "status": "upcoming",
           "venue": "",
           "channel": "",
           "note": ""
         },
         {
-          "time": "22:15",
-          "home": "إيبسويتش تاون",
-          "away": "تشيلسي",
-          "status": "upcoming",
-          "venue": "",
-          "channel": "",
-          "note": ""
-        },
-        {
-          "time": "21:30",
-          "home": "مانشستر يونايتد",
-          "away": "سندرلاند",
-          "status": "upcoming",
-          "venue": "",
-          "channel": "",
-          "note": ""
-        },
-        {
-          "time": "21:30",
-          "home": "نيوكاسل يونايتد",
-          "away": "نوتنغهام فورست",
-          "status": "upcoming",
-          "venue": "",
-          "channel": "",
-          "note": ""
-        },
-        {
-          "time": "21:30",
-          "home": "كريستال بالاس",
-          "away": "بورنموث",
-          "status": "upcoming",
-          "venue": "",
-          "channel": "",
-          "note": ""
-        },
-        {
-          "time": "21:30",
-          "home": "كوفنتري سيتي",
-          "away": "برينتفورد",
+          "time": "19:00",
+          "home": "الاتحاد",
+          "away": "التعاون",
           "status": "upcoming",
           "venue": "",
           "channel": "",
@@ -76,11 +40,15 @@
   ],
   "sources": [
     {
-      "name": "Football Web Pages – Premier League 30 Dec 2026",
-      "url": "https://www.footballwebpages.co.uk/premier-league/20261230"
+      "name": "Betfred – مباريات 31 كانون الأول 2026",
+      "url": "https://insights.betfred.com/football/fixtures/31-12-2026/"
+    },
+    {
+      "name": "BetExplorer – الدوري السعودي",
+      "url": "https://www.betexplorer.com/football/saudi-arabia/saudi-professional-league/fixtures/"
     }
   ],
   "post_url": "",
-  "title": "مباريات اليوم الأربعاء 30 كانون الأول 2026",
+  "title": "مباريات اليوم الخميس 31 كانون الأول 2026",
   "phase": "fixtures"
 }
