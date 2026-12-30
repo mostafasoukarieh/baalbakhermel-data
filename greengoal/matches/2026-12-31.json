@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-31",
+  "final": false,
+  "updated": "23:30",
+  "headline": "الاتحاد يستضيف التعاون في ختام عام 2026 بالدوري السعودي",
+  "groups": [
+    {
+      "scope": "دولية",
+      "competition": "الدوري السعودي للمحترفين",
+      "matches": [
+        {"time": "15:10", "home": "الاتفاق", "away": "الفيحاء", "status": "upcoming", "venue": "", "channel": "", "note": ""},
+        {"time": "17:10", "home": "الخلود", "away": "الحزم", "status": "upcoming", "venue": "", "channel": "", "note": ""},
+        {"time": "19:00", "home": "الاتحاد", "away": "التعاون", "status": "upcoming", "venue": "", "channel": "", "note": ""}
+      ]
+    }
+  ],
+  "sources": [
+    {"name": "Betfred – مباريات 31 كانون الأول 2026", "url": "https://insights.betfred.com/football/fixtures/31-12-2026/"},
+    {"name": "BetExplorer – الدوري السعودي", "url": "https://www.betexplorer.com/football/saudi-arabia/saudi-professional-league/fixtures/"}
+  ]
+}
