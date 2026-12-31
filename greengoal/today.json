@@ -1,35 +1,17 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "final": false,
   "updated": "23:30",
-  "headline": "الاتحاد يستضيف التعاون في ختام عام 2026 بالدوري السعودي",
+  "headline": "ليدز يونايتد يستضيف إيفرتون في مطلع العام الجديد",
   "groups": [
     {
       "scope": "دولية",
-      "competition": "الدوري السعودي للمحترفين",
+      "competition": "الدوري الإنجليزي الممتاز",
       "matches": [
         {
-          "time": "15:10",
-          "home": "الاتفاق",
-          "away": "الفيحاء",
-          "status": "upcoming",
-          "venue": "",
-          "channel": "",
-          "note": ""
-        },
-        {
-          "time": "17:10",
-          "home": "الخلود",
-          "away": "الحزم",
-          "status": "upcoming",
-          "venue": "",
-          "channel": "",
-          "note": ""
-        },
-        {
-          "time": "19:00",
-          "home": "الاتحاد",
-          "away": "التعاون",
+          "time": "22:00",
+          "home": "ليدز يونايتد",
+          "away": "إيفرتون",
           "status": "upcoming",
           "venue": "",
           "channel": "",
@@ -40,15 +22,11 @@
   ],
   "sources": [
     {
-      "name": "Betfred – مباريات 31 كانون الأول 2026",
-      "url": "https://insights.betfred.com/football/fixtures/31-12-2026/"
-    },
-    {
-      "name": "BetExplorer – الدوري السعودي",
-      "url": "https://www.betexplorer.com/football/saudi-arabia/saudi-professional-league/fixtures/"
+      "name": "Football Web Pages – مباريات كانون الثاني",
+      "url": "https://www.footballwebpages.co.uk/premier-league/fixtures-results/january"
     }
   ],
   "post_url": "",
-  "title": "مباريات اليوم الخميس 31 كانون الأول 2026",
+  "title": "مباريات اليوم الجمعة 1 كانون الثاني 2027",
   "phase": "fixtures"
 }
