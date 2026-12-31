@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-01",
+  "final": false,
+  "updated": "23:30",
+  "headline": "ليدز يونايتد يستضيف إيفرتون في مطلع العام الجديد",
+  "groups": [
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإنجليزي الممتاز",
+      "matches": [
+        {
+          "time": "22:00",
+          "home": "ليدز يونايتد",
+          "away": "إيفرتون",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Football Web Pages – مباريات كانون الثاني",
+      "url": "https://www.footballwebpages.co.uk/premier-league/fixtures-results/january"
+    }
+  ]
+}
