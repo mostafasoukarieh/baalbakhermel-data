@@ -1,0 +1,114 @@
+{
+  "date": "2027-01-02",
+  "final": false,
+  "updated": "23:40",
+  "headline": "برشلونة ضيف إسبانيول ومانشستر يونايتد في برايتون في سبت حافل",
+  "groups": [
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإنجليزي الممتاز",
+      "matches": [
+        {
+          "time": "14:30",
+          "home": "برايتون",
+          "away": "مانشستر يونايتد",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "17:00",
+          "home": "آرسنال",
+          "away": "إبسويتش تاون",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "17:00",
+          "home": "ليفربول",
+          "away": "كوفنتري سيتي",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "19:30",
+          "home": "بورنموث",
+          "away": "أستون فيلا",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإسباني",
+      "matches": [
+        {
+          "time": "15:00",
+          "home": "رايو فاليكانو",
+          "away": "أتلتيكو مدريد",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        },
+        {
+          "time": "22:00",
+          "home": "إسبانيول",
+          "away": "برشلونة",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري الإيطالي",
+      "matches": [
+        {
+          "time": "21:45",
+          "home": "مونزا",
+          "away": "ميلان",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "scope": "دولية",
+      "competition": "الدوري السعودي",
+      "matches": [
+        {
+          "time": "18:30",
+          "home": "القادسية",
+          "away": "الخليج",
+          "status": "upcoming",
+          "venue": "",
+          "channel": "",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "بطولات – مباريات السبت 2 يناير",
+      "url": "https://www.btolat.com/match-score?d=1.2.2027"
+    },
+    {
+      "name": "Betfred – 2nd January 2027 Football Fixtures",
+      "url": "https://insights.betfred.com/football/fixtures/02-01-2027/"
+    }
+  ]
+}
